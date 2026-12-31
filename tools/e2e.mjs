@@ -129,7 +129,7 @@ const T = {
   },
   async sarki() {
     const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64'); const asked = [];
-    const p = await page({ music: r => { const u = r.request().url(); asked.push(u); if (u.includes('oembed')) return r.fulfill({ json: { title: 'Yellow <b>x</b>', thumbnail_url: 'data:image/png;base64,' + png.toString('base64') }, headers: { 'access-control-allow-origin': '*' } }); return r.fulfill({ json: { results: [{ trackName: 'Lose Yourself', artistName: 'Eminem' }, { trackName: 'Lose Yourself', artistName: 'Eminem' }, { trackName: 'Stan', artistName: 'Eminem' }] }, headers: { 'access-control-allow-origin': '*' } }) } });
+    const p = await page({ music: r => { const u = r.request().url(); asked.push(u); if (u.includes('oembed')) return r.fulfill({ json: { title: 'Yellow <b>x</b>', thumbnail_url: 'data:image/png;base64,' + png.toString('base64') }, headers: { 'access-control-allow-origin': '*' } }); if (u.includes('media=music')) return r.abort(); if (u.includes('/search') && asked.filter(x => x.includes('/search')).length === 1) return r.fulfill({ status: 403, headers: { 'access-control-allow-origin': '*' } }); return r.fulfill({ json: { results: [{ trackName: 'Lose Yourself', artistName: 'Eminem' }, { trackName: 'Lose Yourself', artistName: 'Eminem' }, { trackName: 'Stan', artistName: 'Eminem' }] }, headers: { 'access-control-allow-origin': '*' } }) } });
     await begin(p); await btn(p, 'Add songs').click(); await settle(p); const q = p.locator('.sheet textarea'); await q.fill('eminem'); await p.waitForSelector('.sheet .song >> text=/^Stan$/'); eq(await p.getByText('Lose Yourself').count(), 1, 'tekrarlar ayıklanmalı'); await p.getByText('Stan', { exact: true }).click();
     await q.fill('https://open.spotify.com/track/abc?si=1\nTarkan - Kuzu Kuzu\n3. Sezen Aksu – Gülümse'); await btn(p, 'Add 3 songs').click(); await p.waitForFunction(() => JSON.parse(localStorage.getItem('lyeq-active')).w.songs.length === 4);
     const s = (await live(p)).w.songs; eq(s.map(x => [x.artist, x.title]), [['Eminem', 'Stan'], ['Spotify', 'Yellow <b>x</b>'], ['Tarkan', 'Kuzu Kuzu'], ['Sezen Aksu', 'Gülümse']], 'şarkılar');
@@ -137,7 +137,7 @@ const T = {
     await p.locator('.sheet input[type=file]').setInputFiles([{ name: 'a.txt', mimeType: 'image/png', buffer: Buffer.from('bozuk') }]); await p.waitForSelector('text=Couldn’t add this image');
     await btn(p, 'Done').click(); await settle(p); await p.locator('.shots button').click(); await settle(p); ok(await p.locator('.viewer img').isVisible(), 'görsel büyütme'); await btn(p, 'Close').click(); await settle(p);
     await btn(p, 'Remove Stan').click(); eq((await live(p)).w.songs.length, 3, 'şarkı çıkar'); await btn(p, 'Undo').click(); eq((await live(p)).w.songs[0].title, 'Stan', 'şarkı geri al');
-    ok(asked.every(u => !/@|lyeq/.test(u)), 'arama dışında veri gitmemeli'); return p;
+    ok(asked.filter(u => u.includes('/search')).length === 2 && !asked.some(u => u.includes('media=music')), 'red gelince yeniden dener, iPhone yönlendirmesine takılmaz'); ok(asked.every(u => !/@|lyeq/.test(u)), 'arama dışında veri gitmemeli'); return p;
   },
   async yedek() {
     const p = await page(); await load(p, 6); await btn(p, 'Settings').click(); await settle(p); const [d] = await Promise.all([p.waitForEvent('download'), btn(p, 'Back up').click()]); ok(/^lyeq-backup-\d{4}-\d\d-\d\d\.json$/.test(d.suggestedFilename()), 'yedek adı');

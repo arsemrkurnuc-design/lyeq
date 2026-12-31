@@ -8,11 +8,20 @@ import { shrink, uid } from '../util';
 
 type Hit = Omit<Song, 'id'>;
 
+/** Apple arada bir rastgele 403 döner: kısa beklemelerle iki kez daha dene */
+async function appleJson(url: string, signal?: AbortSignal): Promise<any> {
+  for (let i = 0; ; i++) {
+    const r = await fetch(url, { signal }); if (r.ok) return r.json();
+    if (i === 2) throw new Error(`${r.status}`);
+    await new Promise(ok => setTimeout(ok, 350 * (i + 1))); signal?.throwIfAborted();
+  }
+}
 /** Apple'ın açık arama servisi: anahtar istemez, yalnızca aranan metni gönderir */
 export async function searchSongs(q: string, signal: AbortSignal): Promise<Hit[]> {
-  const url = `https://itunes.apple.com/search?media=music&entity=song&limit=12&country=TR&term=${encodeURIComponent(q)}`;
+  // media=music yazılırsa Apple, iPhone'dan gelen isteği musics:// adresine yönlendirir ve arama bozulur
+  const url = `https://itunes.apple.com/search?media=all&entity=song&limit=12&country=TR&term=${encodeURIComponent(q)}`;
   let d: any;
-  try { const r = await fetch(url, { signal }); if (!r.ok) throw 0; d = await r.json() }
+  try { d = await appleJson(url, signal) }
   catch (e) { if (signal.aborted) throw e; d = await jsonp(url, signal) }
   const seen = new Set<string>();
   return (d.results ?? []).filter((r: any) => r.trackName).map((r: any): Hit => ({ title: r.trackName, artist: r.artistName ?? '', art: r.artworkUrl100?.replace('100x100', '200x200'), url: r.trackViewUrl }))
@@ -38,7 +47,7 @@ export async function fromLink(url: string): Promise<Hit> {
   try {
     if (site === 'Apple Music') {
       const id = u.searchParams.get('i') ?? u.pathname.match(/\/song\/.*?(\d+)$/)?.[1];
-      if (id) { const d = await (await fetch(`https://itunes.apple.com/lookup?country=TR&id=${id}`)).json(), r = d.results?.[0]; if (r) return { title: r.trackName, artist: r.artistName, art: r.artworkUrl100, url } }
+      if (id) { const r = (await appleJson(`https://itunes.apple.com/lookup?country=TR&id=${id}`)).results?.[0]; if (r) return { title: r.trackName, artist: r.artistName, art: r.artworkUrl100, url } }
     } else if (o) {
       const r = await fetch(o + encodeURIComponent(url)); if (r.ok) { const d = await r.json(); if (d.title) return { title: d.title, artist: d.author_name ?? (/\/playlist\//.test(url) ? 'Spotify playlist' : /\/album\//.test(url) ? 'Spotify album' : 'Spotify'), art: d.thumbnail_url, url } }
     }
