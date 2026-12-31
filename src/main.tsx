@@ -3,7 +3,7 @@ import { render } from 'preact';
 import './style.css';
 import { tab, toast, workoutOpen, type Tab } from './nav';
 import { boot, ready, settings, workouts } from './store';
-import { initTimers } from './timer';
+import { clang, initTimers } from './timer';
 import { Layers, Toast } from './ui';
 import { Home } from './views/home';
 import { Library } from './views/library';
@@ -32,12 +32,30 @@ function App() {
   );
 }
 
+/** Açılış: plakalar oturunca ve veriler hazır olunca perde açılır. Dokununca beklemeden geçer. */
+const intro = signal(false);
+function playIntro() {
+  const el = document.getElementById('intro'); if (!el) return;
+  const run = el.getAnimations({ subtree: true }); if (!run.length) { el.remove(); return }
+  intro.value = true; let opened = false;
+  const open = () => {
+    if (opened || !ready.value) return; opened = true; el.classList.add('open'); intro.value = false;
+    Promise.allSettled(el.getAnimations({ subtree: true }).map(a => a.finished)).then(() => setTimeout(() => el.remove(), 150));
+  };
+  // Vuruşlar animasyonla aynı saatte: her plakanın oturma anı
+  effect(() => { if (!ready.value) return; const hit = run.filter(a => (a as CSSAnimation).animationName === 'i-p').slice(0, 3).map(a => performance.now() - Number(a.currentTime ?? 0) + Number(a.effect!.getComputedTiming().endTime)); if (hit.length === 3) clang(hit) });
+  let settled = false;
+  Promise.allSettled(run.map(a => a.finished)).then(() => { settled = true; open() });
+  el.addEventListener('pointerdown', () => { settled = true; open() });
+  effect(() => { if (ready.value && settled) queueMicrotask(open) });
+}
+
 effect(() => {
   const m = settings.value.theme, r = document.documentElement;
   if (m === 'auto') delete r.dataset.mode; else r.dataset.mode = m;
   const dark = m === 'dark' || (m === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   document.querySelectorAll('meta[name=theme-color]').forEach(x => x.remove());
-  const el = document.createElement('meta'); el.name = 'theme-color'; el.content = dark ? '#000000' : '#ffffff'; document.head.append(el);
+  const el = document.createElement('meta'); el.name = 'theme-color'; el.content = dark || intro.value ? '#000000' : '#ffffff'; document.head.append(el);
   try { localStorage.setItem('lyeq-theme', m) } catch { /* önemsiz */ }
 });
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { settings.value = { ...settings.value } });
@@ -45,6 +63,7 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { se
 initTimers();
 boot().catch(e => { console.error(e); ready.value = true; toast('Couldn’t open your data. Close the app and open it again.') });
 render(<App />, document.getElementById('app')!);
+playIntro();
 
 // İlk kayıttan sonra tarayıcıdan verileri kalıcı tutmasını iste
 effect(() => { if (workouts.value.length === 1) navigator.storage?.persist?.().catch(() => {}) });

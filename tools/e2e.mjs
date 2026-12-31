@@ -12,7 +12,7 @@ async function page(o = {}) {
   p.on('pageerror', e => p.errs.push(String(e))); p.on('console', m => m.type() === 'error' && !/Failed to load resource/.test(m.text()) && p.errs.push(m.text()));
   if (o.noroute); else if (o.music) await c.route(/itunes\.apple\.com|open\.spotify\.com/, o.music); else await c.route(/itunes\.apple\.com|open\.spotify\.com/, r => r.abort());
   if (o.clock) await p.clock.install(); if (o.init) await p.addInitScript(o.init);
-  await p.goto(URL0); await p.waitForSelector('.tabs'); return p;
+  await p.goto(URL0); await p.waitForSelector('.tabs'); if (!o.intro) await p.waitForSelector('#intro', { state: 'detached' }); return p;
 }
 const btn = (p, name, exact = true) => p.getByRole('button', { name, exact });
 const settle = p => p.waitForTimeout(420);
@@ -145,6 +145,13 @@ const T = {
     await btn(p, 'Settings').click(); await settle(p); const inp = p.locator('.page input[type=file]'); await inp.setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"a":1}') }); await p.waitForSelector('text=isn’t a Lyeq backup'); await inp.setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('bozuk') }); await p.waitForSelector('text=couldn’t be read');
     await inp.setInputFiles(f); await p.waitForSelector('text=restored'); await inp.setInputFiles(f); await settle(p); await back(p); await p.reload(); await p.waitForSelector('.tabs'); await tab(p, 'Progress'); const n = await p.locator('.wlist li').count(); eq(n, 3, 'geri yükleme'); const all = await p.getByText(/All \(\d+\)/).textContent(); ok(Number(all.match(/\d+/)[0]) < 20, `çift kayıt olmamalı: ${all}`); return p;
   },
+  async acilis() { // animasyon: oynar, kendini kaldırır, dokununca geçer, gerektiğinde hiç çıkmaz
+    const has = p => p.locator('#intro').count(), vis = p => p.locator('#intro').isVisible();
+    let p = await page({ intro: true }); ok(await vis(p), 'açılış görünmeli'); const t = Date.now(); await p.waitForSelector('#intro', { state: 'detached' }); ok(Date.now() - t < 3000, 'açılış kısa olmalı'); ok(await p.locator('.next-card').isVisible(), 'ana ekrana düşer');
+    await p.reload(); await p.waitForSelector('.tabs'); ok(!(await has(p)) || !(await vis(p)), 'yenilemede oynamaz'); await begin(p); await p.evaluate(() => sessionStorage.clear()); await p.reload(); await p.waitForSelector('.tabs'); ok(!(await has(p)) || !(await vis(p)), 'antrenman sürerken oynamaz'); eq(p.errs, [], 'konsol'); await p.context().close();
+    p = await page({ intro: true }); await p.mouse.click(200, 200); ok(await p.locator('#intro.open').count() || !(await has(p)), 'dokununca hemen açılır'); await p.waitForSelector('#intro', { state: 'detached' }); await p.context().close();
+    p = await page({ intro: true, reducedMotion: 'reduce' }); ok(!(await has(p)), 'hareketi azalt açıkken yok'); return p;
+  },
   async kaslar() { // figür: renkler, seçim, önce/arka
     const p = await page(); await tab(p, 'Exercises'); await p.locator('.exrow').first().click(); await settle(p);
     eq(await p.locator('.body svg').count(), 2, 'ön ve arka'); eq(await p.locator('.mlist li').first().textContent(), 'Mid chestMain', 'ana bölge'); const fill = await p.locator('.mu.l5').first().evaluate(e => getComputedStyle(e).fill); eq(fill, 'rgb(221, 51, 39)', 'ana bölge kırmızı');
@@ -156,7 +163,7 @@ const T = {
   },
   async ses() { // ses kapalıyken hiçbir ses oturumu açılmaz; açıkken 'ambient'
     const init = () => { window.__a = []; const s = { set type(v) { __a.push(v) } }; Object.defineProperty(navigator, 'audioSession', { value: s }); const O = window.AudioContext; window.AudioContext = class extends O { constructor() { super(); __a.push('ctx') } }; const pl = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { __a.push('play'); return pl.call(this) } };
-    const p = await page({ init }); await load(p, 6); await begin(p); await p.locator('.tick').first().click(); await btn(p, 'Skip').click(); await btn(p, 'Start set').click(); eq(await p.evaluate(() => __a), [], 'ses kapalıyken oturum açılmamalı'); await btn(p, 'Minimize').click(); await settle(p);
+    const p = await page({ init }); eq(await p.evaluate(() => __a), ['ambient', 'ctx'], 'plaka sesi de ambient ile, medya öğesi yok'); await btn(p, 'Settings').click(); await settle(p); await p.getByRole('switch', { name: /Plates/ }).click(); await back(p); await p.evaluate(() => sessionStorage.clear()); await p.reload(); await p.waitForSelector('.tabs'); await p.waitForSelector('#intro', { state: 'detached' }); await load(p, 6); await begin(p); await p.locator('.tick').first().click(); await btn(p, 'Skip').click(); await btn(p, 'Start set').click(); eq(await p.evaluate(() => __a), [], 'ses kapalıyken oturum açılmamalı'); await btn(p, 'Minimize').click(); await settle(p);
     await btn(p, 'Settings').click(); await settle(p); await p.getByRole('switch', { name: /Beep/ }).click(); await back(p); await p.locator('.mini').click(); await settle(p); await btn(p, 'Finish set').click(); eq(await p.evaluate(() => __a), ['ambient', 'ctx'], 'önce ambient, sonra bağlam'); return p;
   },
   async olcu() { // dar ve geniş ekran, uzun yazılar

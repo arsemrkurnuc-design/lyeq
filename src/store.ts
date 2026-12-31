@@ -6,7 +6,7 @@ import type { Active, Entry, Exercise, ModeId, Settings, Template, TplItem, Work
 import { clone, uid } from './util';
 import { toast } from './nav';
 
-const DEFAULTS: Settings = { theme: 'auto', autoRest: true, rest: 90, sound: false, awake: true, lastBackup: 0, hideInstall: false };
+const DEFAULTS: Settings = { theme: 'auto', autoRest: true, rest: 90, sound: false, clang: true, awake: true, lastBackup: 0, hideInstall: false };
 export const ready = signal(false);
 export const settings = signal<Settings>(DEFAULTS);
 export const workouts = signal<Workout[]>([]);       // yeniden eskiye

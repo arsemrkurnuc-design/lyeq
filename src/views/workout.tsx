@@ -5,7 +5,7 @@ import { guide, MODES, modeName, SMALL, SOURCES } from '../data';
 import { FIELDS, LABEL, nextSet, newSet, plates, setCount, setNo, setText, near, pickPrev, work, type Item } from '../logic';
 import { close, layers, open, openWorkout, toast, workoutOpen } from '../nav';
 import { active, exOf, finish, histOf, itemOf, makeEntry, mutActive, plan, setActive, setMode, start, type Modes } from '../store';
-import { flash, now } from '../timer';
+import { clangNow, flash, now } from '../timer';
 import type { Entry, Field, ModeId, SetRow, SetType, Template, Workout } from '../types';
 import { ask, Icon, IconBtn, menu, Page, prompt, reorder, Sheet, Stepper, Thumb } from '../ui';
 import { clock, clone, num, plural } from '../util';
@@ -237,8 +237,8 @@ const openSources = () => open('page', () => (
 /** Başlamadan önce: her kas bölgesi için tarz */
 export function startSheet(tpl: Template | null) {
   if (active.value) { ask('You have a workout in progress', `“${active.value.w.name}” is still open. Finish it before starting a new one.`, 'Back to workout', openWorkout); return }
-  if (!tpl) { start(null, {}); openWorkout(); return }
-  const id = open('sheet', () => <StartView tpl={tpl} go={m => { close(id); start(tpl, m); openWorkout() }} />);
+  if (!tpl) { clangNow(); start(null, {}); openWorkout(); return }
+  const id = open('sheet', () => <StartView tpl={tpl} go={m => { close(id); clangNow(); start(tpl, m); openWorkout() }} />);
 }
 function StartView({ tpl, go }: { tpl: Template; go: (m: Modes) => void }) {
   const [m, setM] = useState<Modes>({}), groups = [...new Set(tpl.items.map(i => exOf(i.ex).group))].filter(Boolean), all = groups.filter(g => g !== 'Cardio');

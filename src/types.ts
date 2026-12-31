@@ -27,6 +27,6 @@ export type Timer =
   | { k: 'rest'; t0: number; end: number; rung?: boolean; sid: string };
 export interface Active { w: Workout; timer: Timer | null }
 export interface Settings {
-  theme: 'auto' | 'light' | 'dark'; autoRest: boolean; rest: number; sound: boolean; awake: boolean;
+  theme: 'auto' | 'light' | 'dark'; autoRest: boolean; rest: number; sound: boolean; clang: boolean; awake: boolean;
   lastBackup: number; hideInstall: boolean;
 }

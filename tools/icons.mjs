@@ -11,9 +11,8 @@ for (const [n, s, k] of [['icon-192', 192, 1], ['icon-512', 512, 1], ['apple-tou
 // CSS genişlik × yükseklik × ölçek
 const D = [[375, 667, 2], [375, 812, 3], [390, 844, 3], [393, 852, 3], [402, 874, 3], [414, 896, 2], [414, 896, 3], [420, 912, 3], [428, 926, 3], [430, 932, 3], [440, 956, 3]];
 let out = '';
-for (const [w, h, r] of D) for (const m of ['light', 'dark']) {
-  const bg = m === 'dark' ? '#000' : '#fff', c = m === 'dark' ? '#fff' : '#000', f = `splash/${w}x${h}@${r}-${m}.png`, W = w * r, H = h * r, s = 96 * r;
-  await shot(W, H, `<div style="background:${bg};width:${W}px;height:${H}px;display:grid;place-items:center"><svg viewBox="140 90 300 332" width="${s}" height="${s}">${mark(c)}</svg></div>`, `public/${f}`);
-  out += `<link rel="apple-touch-startup-image" media="(device-width:${w}px) and (device-height:${h}px) and (-webkit-device-pixel-ratio:${r}) and (orientation:portrait) and (prefers-color-scheme:${m})" href="./${f}">\n`;
+for (const [w, h, r] of D) { // düz siyah: açılış animasyonu buradan sıçramadan başlar
+  const f = `splash/${w}x${h}@${r}.png`; await shot(w * r, h * r, '', `public/${f}`);
+  out += `<link rel="apple-touch-startup-image" media="(device-width:${w}px) and (device-height:${h}px) and (-webkit-device-pixel-ratio:${r}) and (orientation:portrait)" href="./${f}">\n`;
 }
 writeFileSync('tools/splash.html', out); await b.close();

@@ -43,11 +43,14 @@ function SettingsView() {
         <Toggle label="Keep screen on during workouts" sub="If the phone locks, the countdown keeps going but can’t alert you" on={s.awake} set={awake => setSettings({ awake })} />
         <Toggle label="Beep when rest ends" sub="Plays over your music without stopping it. Silent mode mutes it." on={s.sound} set={sound => setSettings({ sound })} />
       </section>
+      <section class="block"><h3>Sound</h3>
+        <Toggle label="Plates clang" sub="When the app opens and when you start a workout. Mixes with your music." on={s.clang} set={clang => setSettings({ clang })} />
+      </section>
       <section class="block"><h3>Backup</h3><p class="hint">Your workouts live only on this phone. Back up once a month, and restore if you change phones.{s.lastBackup ? ` Last backup ${ago(s.lastBackup)}.` : ''}</p>
         <div class="two"><button type="button" class="btn" onClick={backup}>Back up</button><label class="btn line">Restore<input type="file" accept=".json,application/json" hidden onChange={e => { restore(e.currentTarget.files?.[0]); e.currentTarget.value = '' }} /></label></div>
       </section>
       <button type="button" class="link center" onClick={() => ask('Delete everything?', `This deletes ${workouts.value.length} workouts, your templates and your own exercises. It can’t be undone.`, 'Delete all', () => { wipe().then(() => toast('Deleted')) })}>Delete all data</button>
-      <p class="credit">Lyeq {__VERSION__}<br />Photos: Free Exercise DB (public domain). Typeface: Mona Sans (OFL).</p>
+      <p class="credit">Lyeq {__VERSION__}<br />Photos: Free Exercise DB (public domain). Sounds: Kenney (CC0). Typeface: Mona Sans (OFL).</p>
     </Page>
   );
 }

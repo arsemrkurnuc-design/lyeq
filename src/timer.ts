@@ -1,6 +1,9 @@
 import { effect, signal } from '@preact/signals';
 import { active, mutActive, settings } from './store';
 import { workoutOpen } from './nav';
+import p1 from './sounds/plate1.mp3';
+import p2 from './sounds/plate2.mp3';
+import p3 from './sounds/plate3.mp3';
 
 /** Yalnızca antrenman sürerken akan saat */
 export const now = signal(Date.now());
@@ -8,18 +11,43 @@ export const flash = signal(false);
 let iv: ReturnType<typeof setInterval> | undefined;
 
 /**
- * Bip sesi. iOS'ta 'ambient' oturumu başka uygulamanın sesiyle karışır, onu durdurmaz.
- * Medya öğesi ya da Media Session kullanılmaz; ses ayarı kapalıyken hiç ses oturumu açılmaz.
+ * Sesler. iOS'ta 'ambient' oturumu başka uygulamanın sesiyle karışır, onu durdurmaz.
+ * Medya öğesi ya da Media Session kullanılmaz. Sesler kapalıyken hiç ses oturumu açılmaz;
+ * müziği kesmeyeceği garanti edilemeyen eski iOS sürümlerinde de hiç çalmaz.
  */
 let ctx: AudioContext | null = null;
+const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+function audio() {
+  const s = (navigator as any).audioSession; if (!s && ios) return null;
+  try { if (s && !ctx) s.type = 'ambient'; return ctx ??= new AudioContext() } catch { return ctx = null }
+}
 export function primeAudio() {
   if (!settings.value.sound) return;
-  try {
-    const s = (navigator as any).audioSession; if (s) s.type = 'ambient';
-    ctx ??= new AudioContext();
-    if (ctx.state !== 'running') ctx.resume().catch(() => {});
-  } catch { ctx = null }
+  const c = audio(); if (c && c.state !== 'running') c.resume().catch(() => {});
 }
+let hits: Promise<AudioBuffer[]> | null = null;
+const loadHits = (c: AudioContext) => hits ??= Promise.all([p1, p2, p3].map(async u => c.decodeAudioData(await (await fetch(u)).arrayBuffer()))).catch(e => { hits = null; throw e });
+/** Baştaki sessizliği atla ki vuruş tam plaka otururken duyulsun */
+const lead = (b: AudioBuffer) => { const d = b.getChannelData(0); let i = 0; while (i < d.length && Math.abs(d[i]) < .04) i++; return Math.max(0, i / b.sampleRate - .002) };
+/**
+ * Üç plakanın bara oturma sesi. at: her vuruşun performance.now() anı.
+ * Tarayıcı dokunuş olmadan sese izin vermiyorsa sessizce geçer; geç kalan vuruşlar atlanır.
+ */
+export async function clang(at: number[]) {
+  if (!settings.value.clang) return;
+  const c = audio(); if (!c) return;
+  try {
+    const [bufs] = await Promise.all([loadHits(c), c.state === 'running' ? null : Promise.race([c.resume(), new Promise((_, no) => setTimeout(no, 900))])]);
+    if (c.state !== 'running') return;
+    bufs.forEach((b, i) => {
+      const dt = (at[i] - performance.now()) / 1000; if (dt < -.05) return;
+      const n = c.createBufferSource(), g = c.createGain(); n.buffer = b; g.gain.value = .8; n.connect(g).connect(c.destination); n.start(c.currentTime + Math.max(0, dt), lead(b));
+    });
+    // Bip açık değilse ses oturumunu iş bitince bırak
+    setTimeout(() => { if (!settings.value.sound) c.suspend().catch(() => {}) }, Math.max(0, at[2] - performance.now()) + 1100);
+  } catch { /* ses olmadan devam */ }
+}
+export const clangNow = () => { const t = performance.now() + 60; clang([t, t + 170, t + 340]) };
 export function beep() {
   if (!settings.value.sound || !ctx || ctx.state !== 'running') return;
   [0, .18, .36].forEach((d, i) => {

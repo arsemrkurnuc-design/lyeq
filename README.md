@@ -12,3 +12,5 @@ and a training style per muscle (standard, failure, volume, strength, light).
     npm run preview   # then: npm run e2e
 
 Data stays in the browser (IndexedDB). Photos: Free Exercise DB (public domain). Typeface: Mona Sans (OFL).
+
+Plate sounds: made from Kenney "Impact Sounds" (CC0) with `tools/sounds.sh`.
