@@ -1,0 +1,152 @@
+# hareket: alt bölge + yük (5 ana, 4 yüksek, 3 orta, 2 biraz, 1 hafif). Kodlar src/muscles.ts içinde.
+bench-press: cm5 cl4 cu3 tt4 df3 tl2 se1
+incline-bench-press: cu5 df4 cm3 tt3 tl2 cl1 se1
+decline-bench-press: cl5 cm4 tt4 df2 tl2 cu1
+db-bench-press: cm5 cl4 cu3 df3 tt3 tl2 bs1
+incline-db-press: cu5 df4 cm3 tt3 tl2 cl1
+decline-db-press: cl5 cm4 tt3 df2 tl2 cu1
+db-fly: cm5 cl4 cu3 df2 bs1
+incline-db-fly: cu5 cm3 df3 cl1 bs1
+pec-deck: cm5 cl4 cu3 df2
+cable-crossover: cl5 cm4 cu2 df2
+low-cable-fly: cu5 cm3 df3 bs1
+chest-press-machine: cm5 cl4 cu3 df3 tt3 tl2
+incline-machine-press: cu5 df4 cm3 tt3 tl2
+smith-incline: cu5 df4 cm3 tt3 tl2 cl1
+push-up: cm5 cl4 tt4 df3 se3 cu2 tl2 au2 al1
+incline-push-up: cl5 cm4 tt3 df2 se2 cu1 tl1 au1
+chest-dip: cl5 cm4 tt4 tl3 df3 cu1
+pull-up: lu5 ll4 bs3 bl3 br3 tw3 tm3 dr2 fb2 au2
+chin-up: ll5 lu4 bs4 bl4 br2 tm2 tw2 cl1 fb1
+lat-pulldown: lu5 ll4 tw3 bs3 bl2 br2 tm2 dr2
+close-lat-pulldown: ll5 lu4 tm3 bs3 bl3 br3 tw2 fb2
+underhand-pulldown: ll5 lu4 bs4 bl4 br2 tm2 tw2
+one-arm-pulldown: ll5 lu4 bs3 bl3 br2 tw2 ob1
+seated-row: tm5 lu4 ll4 tw3 dr3 bs3 bl2 br2 er1
+barbell-row: tm5 lu5 ll4 tw3 dr3 er3 bs3 bl2 br2 ho1 hi1
+db-row: ll5 lu4 tm3 dr3 bs3 bl3 tw2 br2 ob1
+t-bar-row: tm5 lu5 ll3 tw3 dr3 br3 er3 bs2 bl2
+chest-supported-row: tm5 lu4 dr4 tw4 ll3 bs2 bl2 br2
+high-row-machine: lu5 ll4 tw4 tm3 bs3 bl2 dr2
+row-machine: tm5 lu4 ll4 tw3 dr3 bs2 bl2 br2
+inverted-row: tm5 lu4 ll3 tw3 dr3 bs3 bl2 br2 au1 gx1
+straight-arm-pulldown: ll5 lu5 tl2 dr1 au1 se1
+pullover: ll5 lu4 cl4 cm3 se3 tl2
+deadlift: er5 gx5 ho4 hi4 tu3 tm3 ad3 vl3 vm3 ff3 ll2 rf1
+rack-pull: er5 gx4 tu4 tm4 ho3 hi3 ff3 ll2
+trap-bar-deadlift: gx5 vl4 vm4 er4 ho3 hi3 ad3 tu3 tm3 ff3 rf2
+back-extension: er5 gx4 ho3 hi3
+barbell-shrug: tu5 tm3 ff3
+db-shrug: tu5 tm3 ff3
+overhead-press: df5 ds4 tt4 tl3 tu3 cu2 se2 tw2 au1
+seated-barbell-press: df5 ds4 tt4 tl3 cu2 tu2
+db-shoulder-press: df5 ds4 tt3 tl3 tu2 cu1
+arnold-press: df5 ds4 tt3 tl2 cu2 tu2
+shoulder-press-machine: df5 ds3 tt3 tl2 tu2 cu1
+push-press: df5 ds4 tt4 tl3 tu3 vl2 vm2 gx2 ga1 au1
+lateral-raise: ds5 df2 tu2 rc2 dr1
+seated-lateral-raise: ds5 df2 tu2 rc2 dr1
+cable-lateral-raise: ds5 dr2 tu2 rc2 df1
+front-raise: df5 cu3 ds2 tu1 se1
+plate-raise: df5 cu3 ds2 tu2
+reverse-pec-deck: dr5 tm4 rc3 tw2 ds1
+rear-delt-fly: dr5 tm4 tw3 rc3 ds2
+cable-rear-fly: dr5 tm3 rc3 tw2 ds1
+face-pull: dr5 rc4 tm4 tw3 ds1 bs1 br1
+upright-row: ds5 tu4 df3 br2 bs2 tm2
+barbell-curl: bs5 bl4 br3 fb2 ff2
+ez-curl: bs5 bl4 br3 fb3 ff1
+db-curl: bl5 bs5 br3 fb2 ff1
+alternate-curl: bl5 bs5 br3 fb2 ff1
+hammer-curl: br5 bl4 fb4 bs2 fe1
+incline-curl: bl5 bs3 br2 fb2
+preacher-curl: bs5 br4 bl3 fb2
+preacher-machine: bs5 br4 bl3 fb2
+concentration-curl: bs5 br4 bl3 fb1
+cable-curl: bs5 bl4 br3 fb2 ff1
+rope-hammer-curl: br5 bl4 fb4 bs2
+overhead-cable-curl: bs5 bl3 br2 fb1
+spider-curl: bs5 br4 bl2 fb2
+reverse-curl: fb5 br4 fe4 bl2 bs2
+wrist-curl: ff5 fb1
+triceps-pushdown: tt5 tl3
+rope-pushdown: tt5 tl4
+overhead-rope-extension: tl5 tt4
+one-arm-pushdown: tt5 tl3
+skull-crusher: tl5 tt4
+close-grip-bench: tt5 cm4 tl3 cl3 df3 cu2
+db-overhead-extension: tl5 tt4
+one-arm-overhead-extension: tl5 tt3
+kickback: tt5 tl4
+triceps-dip: tt5 tl4 cl4 df3 cm2
+bench-dip: tt5 tl4 df3 cl2
+dip-machine: tt5 tl4 cl3 df2
+squat: vl5 vm5 gx4 ad4 rf3 er3 gm2 ho1 hi1 so1
+front-squat: vl5 vm5 rf3 gx3 ad3 er3 au2 tm2
+goblet-squat: vl5 vm5 rf3 gx3 ad3 er1 au1 bs1
+smith-squat: vl5 vm5 gx4 rf3 ad3
+hack-squat: vl5 vm5 rf3 gx3 ad2
+leg-press: vl5 vm5 rf3 gx3 ad3 ho1 hi1
+leg-extension: rf5 vl5 vm5
+db-lunge: vl5 vm5 gx4 rf3 gm3 ad3 ho2 hi2 ga1
+walking-lunge: gx5 vl4 vm4 gm3 ad3 rf2 ho2 hi2
+reverse-lunge: gx5 vl4 vm4 gm3 ad3 rf2 ho2 hi2
+bulgarian-split-squat: vl5 vm5 gx5 rf3 gm3 ad3 ho2 hi2
+step-up: vl5 vm4 gx4 gm3 rf2 ad2 ho2 hi2 ga1
+bodyweight-squat: vl5 vm5 rf3 gx3 ad2
+romanian-deadlift: ho5 hi5 gx4 er4 ad3 ff2 ll1 tm1
+db-rdl: ho5 hi5 gx4 er3 ad3 ff2
+lying-leg-curl: ho5 hi4 ga2
+seated-leg-curl: hi5 ho4 ga2
+good-morning: ho5 hi5 er5 gx4 ad2
+glute-ham-raise: ho5 hi5 gx3 ga3 er2
+sumo-deadlift: gx5 ho4 hi4 ad4 vl4 vm4 er4 tu3 ff3 tm2
+hip-thrust: gx5 gm3 ho3 hi3 ad2 vl2 vm1 er1
+glute-bridge: gx5 ho3 hi3 gm2 ad1
+single-leg-bridge: gx5 gm4 ho3 hi3 er1 ob1
+cable-pull-through: gx5 ho3 hi3 er2 ad2
+cable-kickback: gx5 gm3 ho2 hi2
+glute-kickback: gx5 gm3 ho2 hi2 er1
+hip-abduction: gm5 gx3
+hip-adduction: ad5 hi1
+kettlebell-swing: gx5 ho4 hi4 er3 df2 ff2 au1
+standing-calf-raise: ga5 so3
+seated-calf-raise: so5 ga2
+leg-press-calf: ga5 so3
+db-calf-raise: ga5 so3
+plank: au5 al4 ob3 se2 hf1 gx1 df1
+side-plank: ob5 gm3 au2 al2 ds1
+crunch: au5 al3 ob2
+cable-crunch: au5 al3 ob2
+hanging-leg-raise: al5 hf5 au3 ob3 rf2 ff2
+knee-raise: al5 hf4 au3 ob2 rf1
+ab-wheel: au5 al5 ob3 ll3 lu2 se2 tl1 hf1
+russian-twist: ob5 au3 hf3 al2
+reverse-crunch: al5 au3 hf3 ob2
+dead-bug: al5 au4 ob3 hf2
+decline-crunch: au5 al3 hf3 ob2
+bicycle-crunch: ob5 au4 al4 hf3
+lying-leg-raise: al5 hf4 au2 ob2 rf2
+pallof-press: ob5 au3 al3 df1
+mountain-climber: al5 hf4 au3 ob3 df2 se2 vl1
+crunch-machine: au5 al3 ob2
+wood-chop: ob5 au3 al2 df2 gm1
+treadmill: ga4 so4 vl3 vm3 gx3 ho3 hi3 hf3 rf2 ta2
+incline-walk: gx4 ga4 so4 ho3 hi3 vl3 vm2 gm2 ta2
+bike: vl4 vm4 rf3 gx3 ho2 hi2 ga2 so1
+elliptical: vl3 vm3 gx3 rf2 ho2 hi2 ga2 tm1 cm1
+rowing: vl4 vm4 lu4 ll4 tm4 gx3 er3 rf2 ho2 hi2 dr2 bs2 bl2 fb1
+stairmaster: gx4 vl4 vm4 gm3 ga3 so3 rf2 ho2 hi2
+jump-rope: ga4 so4 vl2 vm2 df1 fe1
+farmers-walk: ff5 tu4 tm3 ob3 er2 gm2 fe2 ga1
+# kendi eklediğin hareketler: grubun geneli
+@Chest: cu4 cm4 cl4
+@Back: lu4 ll4 tm4 tw3
+@Shoulders: df4 ds4 dr3
+@Biceps: bl4 bs4 br3
+@Triceps: tl4 tt4
+@Quads: vl4 rf4 vm4
+@Hamstrings: ho4 hi4
+@Glutes: gx4 gm3
+@Calves: ga4 so4
+@Abs: au4 al4 ob3
