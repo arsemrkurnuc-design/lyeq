@@ -1,0 +1,568 @@
+# ad | türkçe | italyanca | porsiyon (gram, ya da "birim gram x adet") | içindekiler (=anahtar ya da "anahtar gram ...") | fotoğraf tarifi ("-" = fotoğrafla aranmaz)
+@ Pasta & rice
+Spaghetti with tomato sauce | domates soslu spagetti makarna | spaghetti al pomodoro pasta | 320 | pasta 220 sauce 80 paste 8 oil 9 parmesan 5
+Spaghetti bolognese | kıymalı spagetti bolonez makarna | spaghetti al ragù bolognese pasta | 370 | pasta 220 mince 50 sauce 60 paste 8 onion 12 carrot 8 oil 9 parmesan 7
+Spaghetti carbonara | karbonara makarna | spaghetti alla carbonara pasta | 300 | pasta 225 bacon 25 yolk 25 egg 10 pecorino 20
+Cacio e pepe | peynirli karabiberli makarna | cacio e pepe pasta pecorino | 280 | pasta 230 pecorino 42 oil 3 water 10 | cacio e pepe, spaghetti with cheese and black pepper
+Pasta amatriciana | amatriciana makarna | bucatini all'amatriciana pasta | 340 | pasta 220 bacon 22 sauce 75 paste 6 pecorino 14 oil 5 | bucatini all'amatriciana
+Penne arrabbiata | acılı domatesli makarna | penne all'arrabbiata pasta | 310 | pasta 220 sauce 80 paste 6 oil 13 garlic 2
+Pasta with pesto | pestolu makarna | pasta al pesto genovese trofie | 280 | pasta 230 pesto 42 water 10 | pasta with green pesto
+Pasta with clams | deniz taraklı makarna | spaghetti alle vongole pasta | 320 | pasta 220 clam 55 oil 15 wine 20 garlic 3 | spaghetti with clams
+Seafood pasta | deniz mahsullü makarna | pasta allo scoglio frutti di mare | 340 | pasta 215 shrimp 25 mussel 25 squid 20 sauce 40 oil 14
+Pasta with tuna | ton balıklı makarna | pasta al tonno | 300 | pasta 215 tuna 40 sauce 40 oil 8
+Pasta alla norma | patlıcanlı makarna | pasta alla norma melanzane | 330 | pasta 210 eggplant 55 sauce 55 oil 17 ricotta 10 | pasta alla norma with eggplant
+Creamy pasta | kremalı makarna alfredo mantarlı | pasta alla panna funghi | 310 | pasta 220 cream 50 parmesan 10 mushroom 30 butter 5 | creamy white sauce pasta
+Creamy chicken pasta | tavuklu kremalı makarna | pasta panna e pollo | 350 | pasta 210 chicken 60 cream 45 parmesan 8 mushroom 20 oil 5
+Baked pasta | fırın makarna | pasta al forno | 320 | pasta 190 mince 30 sauce 45 mozz 25 parmesan 8 milk 25 butter 5 flour 4
+Pasta salad | makarna salatası | insalata di pasta fredda | 260 | pasta 160 tomato 30 mozz 25 olive 10 tuna 15 corn 10 oil 9
+Pasta with chickpeas or beans | nohutlu fasulyeli makarna | pasta e fagioli pasta e ceci | 350 | pasta 90 whitebeans 95 sauce 30 onion 10 carrot 10 oil 9 water 100 | pasta e fagioli, pasta and bean soup
+Plain pasta | sade makarna | pasta in bianco all'olio | 230 | pasta 215 oil 9 parmesan 5 | plain pasta with olive oil
+Wholemeal pasta, cooked | tam buğday makarna haşlanmış | pasta integrale | 220 | =wpasta | -
+Lasagne | lazanya | lasagne alla bolognese | 300 | fpasta 100 mince 45 sauce 50 milk 60 butter 6 flour 6 parmesan 14 mozz 12 oil 4 | lasagna
+Ravioli | peynirli ıspanaklı mantı ravioli | ravioli ricotta e spinaci | 280 | flour 75 egg 35 ricotta 55 spinach 35 parmesan 12 butter 12 water 55 | ravioli
+Tortellini | tortellini | tortellini cappelletti tortelloni | 270 | flour 75 egg 35 mortadella 22 pork 18 parmesan 22 cream 20 water 70 | tortellini
+Gnocchi | gnocchi patates makarnası | gnocchi al pomodoro alla sorrentina | 300 | potato 170 flour 42 sauce 60 mozz 15 parmesan 6 oil 6 | gnocchi with sauce
+Risotto | risotto | risotto alla milanese | 320 | riceM 210 butter 13 parmesan 14 onion 12 wine 15 oil 4 water 50 | risotto
+Mushroom risotto | mantarlı risotto | risotto ai funghi porcini | 330 | riceM 205 mushroom 45 butter 12 parmesan 13 onion 10 oil 4 water 40 | mushroom risotto
+Seafood risotto | deniz mahsullü risotto | risotto ai frutti di mare alla pescatora | 340 | riceM 200 shrimp 25 mussel 20 squid 20 oil 12 onion 10 water 50 | seafood risotto
+Polenta | polenta mısır lapası | polenta | 250 | semolina 45 water 200 butter 5
+Turkish rice pilaf | pirinç pilavı pilav | riso pilaf turco | 180 | rice 165 butter 9 oil 3 | turkish rice pilaf
+Rice with chickpeas | nohutlu pilav | riso pilaf con ceci | 230 | rice 170 chickpeas 45 butter 10 | rice pilaf with chickpeas
+Rice pilaf with chicken | tavuklu pilav | riso con pollo | 280 | rice 180 chicken 65 butter 9 chickpeas 20 | shredded chicken on rice pilaf
+Bulgur pilaf | bulgur pilavı | pilaf di bulgur | 200 | bulgur 160 sauce 15 onion 10 pepper 8 oil 9 | bulgur pilaf
+Plain rice | sade pirinç haşlanmış | riso bianco bollito | 180 | =rice | plain white rice
+Brown rice, cooked | esmer pirinç | riso integrale | 180 | =brownrice | -
+Fried rice | kızarmış pirinç çin pilavı | riso alla cantonese fritto | 300 | rice 210 egg 25 peas 15 ccarrot 15 ham 15 frying 12 soy 7 | fried rice
+Paella | paella | paella valenciana | 350 | rice 205 shrimp 30 mussel 20 squid 15 chicken 30 peas 10 redpepper 15 oil 14
+Biryani | biryani hint pilavı | biryani indiano | 350 | rice 220 thigh 75 onion 20 yogurt 15 frying 13 | biryani
+Rice salad | pirinç salatası | insalata di riso | 260 | rice 160 tuna 20 mozz 15 olive 10 corn 15 peas 12 tomato 20 oil 9 | rice salad with vegetables
+Couscous with vegetables | sebzeli kuskus | cous cous con verdure | 260 | couscous 165 zucchini 25 ccarrot 15 chickpeas 25 redpepper 15 oil 11 | couscous with vegetables
+Couscous, plain | kuskus | cous cous | 160 | =couscous | plain couscous
+Quinoa | kinoa | quinoa | 160 | =quinoa | cooked quinoa
+Arancini | pirinç topu arancini | arancino arancina supplì | piece 150x1 | riceM 85 mince 15 mozz 10 peas 5 crumbs 13 flour 5 frying 11 sauce 8 | arancini rice balls
+Risi e bisi | bezelyeli pilav | risi e bisi riso e piselli | 320 | riceM 190 peas 65 butter 10 parmesan 10 ham 10 water 35 | -
+Manti | mantı kayseri mantısı | manti ravioli turchi con yogurt | 300 | flour 65 beefraw 38 egg 8 onion 12 yogurt 95 butter 11 paste 4 water 67 | turkish manti dumplings with yogurt
+Mac and cheese | peynirli makarna mac and cheese | maccheroni al formaggio | 280 | pasta 170 cheddar 38 milk 55 butter 9 flour 6 | macaroni and cheese
+Homemade Turkish noodles | erişte ev makarnası | erişte tagliatelle turche | 220 | eggnoodle 190 butter 9 feta 14 walnut 5 | -
+@ Pizza, bread & sandwiches
+Pizza margherita | margarita pizza | pizza margherita | whole 330x1 | flour 160 mozz 80 sauce 65 oil 9 basil 2 water 14 | margherita pizza
+Pizza with salami | sucuklu salamlı pizza pepperoni | pizza diavola salame piccante | whole 350x1 | flour 160 mozz 80 sauce 60 salami 32 oil 8 water 10 | pepperoni pizza
+Pizza with vegetables | sebzeli pizza | pizza vegetariana ortolana verdure | whole 370x1 | flour 160 mozz 70 sauce 55 zucchini 25 eggplant 25 redpepper 20 oil 10 water 5 | vegetable pizza
+Pizza with ham & mushrooms | jambonlu mantarlı pizza | pizza prosciutto e funghi | whole 370x1 | flour 160 mozz 80 sauce 55 ham 35 mushroom 30 oil 8 water 5 | pizza with ham and mushrooms
+Four cheese pizza | dört peynirli pizza | pizza quattro formaggi | whole 330x1 | flour 160 mozz 70 gorgonzola 25 fontina 22 parmesan 12 oil 7 water 34 | four cheese white pizza
+Pizza marinara | peynirsiz pizza marinara | pizza marinara | whole 280x1 | flour 160 sauce 90 oil 13 garlic 4 water 13 | -
+Pizza by the slice | dilim pizza | pizza al taglio trancio | slice 150x1 | flour 74 mozz 33 sauce 25 oil 7 water 11 | rectangular slice of pizza al taglio
+Calzone | kapalı pizza kalzone | calzone | piece 330x1 | flour 155 mozz 65 ricotta 35 ham 35 sauce 25 oil 9 water 6 | calzone
+Focaccia | focaccia ekmek | focaccia genovese | piece 100x1 | =foc | focaccia bread
+Piadina | piadina italyan dürüm | piadina romagnola prosciutto squacquerone | piece 230x1 | flour 85 lard 9 country 45 goatch 25 mozz 25 arugula 12 water 29 | piadina, folded italian flatbread sandwich
+Panino | italyan sandviçi | panino imbottito | piece 200x1 | loaf 105 country 40 mozz 40 tomato 20 oil 4 | italian panini sandwich
+Tramezzino | üçgen sandviç | tramezzino | piece 120x1 | bread 55 tuna 25 mayo 15 egg 15 lettuce 6 | tramezzino, triangle white bread sandwich
+Bruschetta | bruschetta domatesli ekmek | bruschetta al pomodoro | piece 70x2 | loaf 35 tomato 30 oil 5 basil 1
+Toast with ham & cheese | karışık tost | toast prosciutto e formaggio | piece 140x1 | bread 65 ham 32 kasar 35 butter 6 | grilled ham and cheese toast
+Cheese toast | kaşarlı tost peynirli | toast al formaggio | piece 120x1 | bread 65 kasar 45 butter 7 | grilled cheese sandwich
+Toast with sucuk & cheese | sucuklu kaşarlı tost | toast con sucuk salsiccia turca | piece 150x1 | bread 70 sucuk 32 kasar 38 butter 6 | -
+Bread | ekmek beyaz ekmek francala | pane bianco | slice 30x1 | =loaf | slices of bread
+Wholemeal bread | tam buğday kepekli ekmek | pane integrale | slice 32x1 | =whole | slices of whole wheat bread
+Pita bread | pide ekmek lavaş | pane pita arabo | piece 60x1 | =pita | pita flatbread
+Lavash | lavaş yufka ekmeği | lavash pane sottile | piece 60x1 | =pita | -
+Breadsticks | grissini galeta | grissini | piece 5x5 | flour 4.6 oil 0.6 | grissini breadsticks
+Simit | simit gevrek | simit ciambella turca al sesamo | piece 100x1 | flour 66 sesame 13 sugar 6 oil 3 water 12 | simit, turkish sesame bread ring
+Açma | açma | açma panino soffice turco | piece 90x1 | flour 50 butter 9 oil 7 sugar 5 milk 15 egg 4 | açma, soft turkish bun
+Poğaça | poğaça peynirli | poğaça panino ripieno | piece 80x1 | flour 41 oil 8 butter 5 feta 12 egg 5 yogurt 9 | pogaca, turkish savory pastry bun
+Börek with cheese | peynirli börek su böreği | börek al formaggio torta salata turca | slice 150x1 | flour 60 feta 35 egg 14 milk 16 butter 10 oil 6 water 9 | borek, layered cheese pastry
+Börek with minced meat | kıymalı börek kol böreği | börek con carne macinata | slice 150x1 | flour 62 beefraw 38 onion 18 oil 12 egg 7 yogurt 8 water 5 | borek with meat filling
+Börek with spinach | ıspanaklı börek | börek con spinaci | slice 150x1 | flour 60 spinach 45 feta 15 oil 13 egg 8 milk 9 | -
+Cigarette börek | sigara böreği | sigara börek involtini fritti al formaggio | piece 35x3 | phyllo 17 feta 14 frying 5 | sigara borek, fried cheese rolls
+Çiğ börek | çiğ börek çibörek | çibörek fagottino fritto di carne | piece 120x1 | flour 48 beefraw 33 onion 14 frying 13 water 12 | cig borek, fried half-moon meat pastry
+Gözleme | gözleme peynirli ıspanaklı | gözleme piadina turca ripiena | piece 220x1 | flour 95 feta 42 spinach 28 butter 9 water 46 | gozleme, filled turkish flatbread
+Lahmacun | lahmacun | lahmacun pizza turca | piece 140x1 | flour 60 beefraw 40 onion 14 tomato 12 redpepper 8 paste 3 oil 3
+Pide with minced meat | kıymalı pide | pide con carne pizza turca a barca | piece 280x1 | flour 125 beefraw 75 onion 25 tomato 20 pepper 12 butter 8 water 15 | pide, boat shaped turkish flatbread with meat
+Pide with cheese | kaşarlı peynirli pide | pide al formaggio | piece 270x1 | flour 125 kasar 75 egg 22 butter 9 water 39 | pide, boat shaped turkish flatbread with cheese
+Pide with sucuk | sucuklu kaşarlı pide | pide con salsiccia turca | piece 290x1 | flour 125 kasar 55 sucuk 45 egg 20 butter 7 water 38 | -
+Khachapuri | haçapuri gürcü pidesi | khachapuri georgiano | piece 350x1 | flour 135 mozz 70 feta 60 egg 45 butter 14 water 26 | khachapuri with egg
+Hamburger | hamburger | hamburger panino | piece 220x1 | bun 65 beef 95 lettuce 12 tomato 20 onion 8 ketchup 10 mayo 7 | hamburger
+Cheeseburger | çizburger cheeseburger | cheeseburger | piece 240x1 | bun 65 beef 95 cheddar 25 lettuce 12 tomato 18 onion 8 ketchup 10 mayo 7 | cheeseburger
+Double cheeseburger | duble çizburger | doppio cheeseburger | piece 330x1 | bun 70 beef 170 cheddar 45 lettuce 12 onion 10 ketchup 12 mayo 10 | -
+Chicken burger | tavuk burger | panino con pollo fritto burger | piece 220x1 | bun 65 fchicken 105 lettuce 15 tomato 15 mayo 16 | crispy chicken burger
+Hot dog | sosisli sandviç hot dog | hot dog | piece 140x1 | bun 50 frank 65 ketchup 12 mayo 5 onion 8 | hot dog
+Club sandwich | kulüp sandviç | club sandwich | piece 260x1 | bread 90 chicken 65 bacon 18 egg 22 tomato 25 lettuce 15 mayo 20 | club sandwich
+Döner in bread | ekmek arası döner tavuk et | panino kebab döner | piece 330x1 | loaf 125 lamb 60 lambfat 40 tomato 35 lettuce 30 onion 15 mayo 14 yogurt 10 | doner kebab sandwich
+Döner wrap | döner dürüm | piadina kebab dürüm | piece 320x1 | pita 95 lamb 60 lambfat 45 tomato 35 lettuce 30 onion 15 mayo 14 yogurt 10 | doner kebab wrap durum
+Chicken wrap | tavuk dürüm | wrap di pollo piadina con pollo | piece 270x1 | tortilla 75 chicken 95 lettuce 30 tomato 35 mayo 17 onion 10 | chicken wrap
+Kokoreç | kokoreç yarım ekmek | kokoreç interiora d'agnello | piece 220x1 | loaf 110 lambfat 75 tomato 20 pepper 10 lard 7 | kokorec sandwich
+Fish sandwich | balık ekmek | panino con pesce | piece 280x1 | loaf 125 mackerel 95 onion 25 lettuce 20 lemon 5 oil 6 | turkish fish sandwich balik ekmek
+Wet burger | ıslak hamburger | hamburger turco al sugo | piece 110x1 | bun 50 beef 40 sauce 18 butter 4 | -
+Kumpir | kumpir | kumpir patata al forno ripiena | piece 480x1 | baked 300 kasar 40 butter 18 mayo 22 corn 25 frank 25 olive 15 pickle 20 | kumpir, loaded baked potato
+Falafel | falafel | falafel | piece 17x5 | =falafel | falafel
+Falafel wrap | falafel dürüm | piadina con falafel | piece 290x1 | pita 85 falafel 90 tahini 14 lettuce 35 tomato 35 pickle 15 yogurt 14 | falafel wrap
+Tacos | tako taco | tacos messicani | piece 100x2 | taco 14 beef 33 lettuce 14 tomato 15 cheddar 11 salsa 13 | tacos
+Burrito | burrito | burrito | piece 380x1 | tortilla 80 rice 90 beef 70 blackbeans 55 cheddar 25 salsa 35 sour 20 | burrito
+Quesadilla | kesadilya quesadilla | quesadilla | piece 200x1 | tortilla 90 cheddar 60 chicken 45 salsa 10 | quesadilla
+Nachos | naços nachos peynirli cips | nachos con formaggio | 220 | tortchips 100 cheddar 45 salsa 40 sour 20 beef 20 | nachos with cheese
+Avocado toast | avokadolu ekmek tost | toast all'avocado | piece 130x1 | whole 45 avocado 60 oil 4 tomato 18 lemon 3 | avocado toast
+French toast | yumurtalı ekmek | french toast pane fritto | slice 65x2 | bread 38 egg 15 milk 9 butter 4 sugar 2 | french toast
+@ Meat & fish
+Grilled chicken breast | ızgara tavuk göğsü | petto di pollo alla griglia | 150 | =chicken | grilled chicken breast
+Roast chicken | fırın tavuk piliç | pollo arrosto al forno | 180 | =rchicken | roast chicken
+Chicken thigh | tavuk but pirzola | coscia di pollo | 130 | =thigh | -
+Fried chicken | kızarmış tavuk | pollo fritto | piece 90x2 | =fchicken | fried chicken
+Chicken wings | tavuk kanat | ali di pollo alette | piece 35x6 | =wing | chicken wings
+Chicken nuggets | tavuk nugget | crocchette di pollo nuggets | piece 17x6 | =nuggets | chicken nuggets
+Chicken schnitzel | tavuk şinitzel | cotoletta di pollo | piece 160x1 | chicken 100 crumbs 22 flour 6 egg 14 frying 14 | breaded chicken schnitzel
+Chicken sauté | tavuk sote | bocconcini di pollo in padella con verdure | 250 | chicken 125 pepper 35 tomato 45 onion 25 mushroom 15 oil 13 | chicken saute with peppers and tomatoes
+Chicken shish | tavuk şiş çöp şiş | spiedini di pollo | 160 | chicken 145 oil 7 yogurt 8 | chicken shish kebab skewers
+Chicken cordon bleu | cordon bleu | cordon bleu | piece 180x1 | chicken 95 ham 20 kasar 22 crumbs 18 egg 10 frying 14 | -
+Turkey slices | hindi füme | fesa di tacchino affettata | slice 20x3 | =tslices | -
+Vitello tonnato | ton balıklı dana | vitello tonnato | 180 | veal 105 tuna 28 mayo 32 capers 5 anchovy 3 lemon 5 | vitello tonnato
+Saltimbocca | saltimbocca dana | saltimbocca alla romana | 160 | veal 115 country 22 butter 9 oil 4 wine 10 | saltimbocca alla romana
+Cotoletta alla milanese | milano usulü dana şinitzel | cotoletta alla milanese impanata | piece 200x1 | veal 130 crumbs 26 egg 18 butter 20 flour 5 | cotoletta alla milanese, breaded veal cutlet
+Ossobuco | osso buko dana incik | ossobuco alla milanese | 260 | osso 175 sauce 30 onion 15 carrot 12 butter 8 oil 5 flour 5 wine 12 | ossobuco
+Tagliata | dilimlenmiş biftek roka | tagliata di manzo rucola e grana | 220 | steak 175 arugula 25 parmesan 12 oil 8 | tagliata, sliced steak with arugula and parmesan
+Beef steak | biftek bonfile | bistecca di manzo filetto | 200 | =steak | beef steak
+Ribeye steak | antrikot | entrecôte costata bistecca alla fiorentina | 250 | =rib | grilled ribeye steak
+Beef carpaccio | dana karpaçyo | carpaccio di manzo | 140 | rawbeef 100 arugula 15 parmesan 13 oil 11 lemon 4 | beef carpaccio
+Steak tartare | çiğ et tartar | tartare di manzo battuta | 170 | rawbeef 140 yolk 15 oil 6 capers 4 onion 7 | steak tartare
+Meatballs in tomato sauce | sulu köfte domates soslu | polpette al sugo | piece 45x5 | mince 23 crumbs 4 egg 3 parmesan 1 sauce 13 oil 1.5 | meatballs in tomato sauce
+Köfte | köfte ızgara köfte inegöl | köfte polpette turche alla griglia | piece 30x6 | beef 27 onion 2 crumbs 2 | grilled turkish kofte meatballs
+İzmir köfte | izmir köfte patatesli fırın köfte | polpette turche al forno con patate | 320 | mince 105 potato 110 sauce 55 tomato 20 crumbs 9 oil 11 pepper 10 | izmir kofte, meatballs with potatoes in tomato sauce
+Adana kebab | adana urfa kebap | adana kebab spiedino di carne macinata piccante | 260 | lambmince 145 pita 50 tomato 30 onion 20 pepper 15 | adana kebab
+İskender kebab | iskender kebap | iskender kebab con yogurt e burro | 400 | lamb 75 lambfat 60 pita 85 yogurt 90 sauce 55 butter 20 tomato 15 | iskender kebab with yogurt and tomato sauce
+Döner plate | porsiyon döner et döner | piatto kebab döner | 280 | lamb 80 lambfat 70 rice 90 tomato 25 onion 15 | doner kebab meat on a plate
+Beyti kebab | beyti kebap | beyti kebab | 330 | lambmince 140 pita 65 yogurt 70 sauce 40 butter 10 kasar 5 | beyti kebab
+Lamb shish | kuzu şiş et şiş | spiedini di agnello shish kebab | 160 | lamb 145 oil 7 onion 8 | lamb shish kebab
+Lamb chops | kuzu pirzola | costolette d'agnello scottadito | piece 55x4 | =lchop | lamb chops
+Roast lamb | kuzu tandır fırın kuzu | agnello arrosto al forno | 180 | =lambfat | roast lamb
+Hünkar beğendi | hünkar beğendi | hünkar beğendi stufato su crema di melanzane | 330 | lambstew 95 eggplant 115 milk 50 butter 13 flour 7 kasar 12 sauce 30 onion 10 | hunkar begendi, lamb stew on eggplant puree
+Beef stew | et sote tas kebabı dana güveç | spezzatino di manzo stufato | 300 | stew 120 potato 60 ccarrot 30 onion 25 sauce 40 oil 9 water 25 | beef stew
+Beef sauté | et sote dana sote | straccetti di manzo bocconcini in padella | 250 | steak 125 pepper 35 tomato 45 onion 28 oil 13 | sauteed beef cubes with peppers and tomato
+Kavurma | kavurma | kavurma carne stufata nel suo grasso | 120 | stew 108 lard 10 | -
+Goulash | gulaş | gulasch ungherese | 320 | stew 125 onion 45 sauce 30 pepper 25 oil 12 water 85 | goulash
+Liver with onions | arnavut ciğeri ciğer kızartma | fegato alla veneziana con cipolle | 190 | liver 120 conion 50 frying 14 flour 7 | fried liver with onions
+Roast pork | domuz rosto | arista arrosto di maiale | 160 | =pork | roast pork
+Porchetta | porçetta | porchetta di ariccia | 130 | =shoulder | porchetta
+Pork chop | domuz pirzola | braciola di maiale | piece 160x1 | =pork | pork chop
+Pork ribs | domuz kaburga | costine di maiale puntine ribs | 250 | ribs2 215 bbq 35 | barbecue pork ribs
+Pulled pork | tiftik domuz | pulled pork maiale sfilacciato | 170 | shoulder 140 bbq 30 | pulled pork
+Italian sausage | italyan sosisi | salsiccia alla griglia | piece 90x1 | =sausage | grilled italian sausage
+Cotechino with lentils | mercimekli cotechino | cotechino zampone con lenticchie | 260 | sausage 100 lentils 135 onion 10 oil 6 sauce 9 | cotechino sausage with lentils
+Prosciutto crudo | parma jambonu | prosciutto crudo di parma san daniele | slice 14x4 | =country | prosciutto crudo slices
+Cooked ham | pişmiş jambon | prosciutto cotto | slice 25x3 | =ham | cooked ham slices
+Salami | salam | salame | slice 8x5 | =salami | salami slices
+Mortadella | mortadella | mortadella bologna | slice 20x3 | =mortadella | mortadella slices
+Bresaola | bresaola kurutulmuş dana | bresaola | slice 10x6 | =bresaola | bresaola slices with arugula
+Pastırma | pastırma | pastırma pastrami turca | slice 10x5 | =pastrami | -
+Sucuk | sucuk kızarmış | sucuk salsiccia turca | slice 10x6 | =sucuk | fried sucuk sausage slices
+Speck | tütsülenmiş jambon speck | speck alto adige | slice 12x4 | =country | -
+Bacon | bacon pastırma domuz | pancetta croccante bacon | slice 9x3 | =bacon | bacon strips
+Frankfurter | sosis | wurstel | piece 50x2 | =frank | -
+Mixed cold cuts & cheese | şarküteri peynir tabağı | tagliere di salumi e formaggi | 200 | country 40 salami 30 mortadella 25 parmesan 20 provolone 30 pecorino 15 greenolive 15 loaf 25 | charcuterie and cheese board
+Duck | ördek | anatra petto d'anatra arrosto | 180 | =duck | roast duck breast
+Rabbit stew | tavşan yahni | coniglio alla cacciatora in umido | 250 | rabbit 150 sauce 40 olive 12 onion 20 oil 10 wine 18 | -
+Grilled salmon | ızgara somon | salmone alla griglia al forno | 160 | =salmon | grilled salmon
+Smoked salmon | somon füme | salmone affumicato | slice 25x3 | =smoked | smoked salmon
+Grilled fish | ızgara balık levrek çipura | pesce alla griglia branzino orata | 200 | bass 185 oil 9 lemon 6 | whole grilled fish
+Fried anchovies | hamsi tava | alici fritte acciughe hamsi | 160 | rawanchovy 118 flour 24 frying 18 | fried anchovies
+Mackerel | uskumru | sgombro | 150 | =mackerel | -
+Cod | morina mezgit | merluzzo nasello | 180 | =cod | baked cod fillet
+Baccalà | tuzlu morina | baccalà in umido mantecato | 220 | cod 135 sauce 45 oil 18 olive 8 potato 14 | -
+Fish and chips | balık patates kızartması | fish and chips | 380 | cod 145 flour 38 frying 22 fries 160 mayo 12 | fish and chips
+Breaded fish | balık kroket çıtır balık | bastoncini di pesce impanato | piece 28x5 | =fishsticks | breaded fish sticks
+Tuna, canned in oil | ton balığı yağlı konserve | tonno sott'olio in scatola | can 60x1 | =tuna | canned tuna
+Tuna, canned in water | ton balığı light suda | tonno al naturale | can 60x1 | =tunaw | -
+Grilled tuna steak | ızgara taze ton balığı | tagliata di tonno | 170 | =cookedtuna | seared tuna steak
+Sardines in oil | sardalya konserve | sardine sott'olio | piece 20x4 | =sardine | -
+Fried calamari | kalamar tava | calamari fritti | 180 | squid 160 frying 9 lemon 5 | fried calamari
+Mixed fried seafood | karışık deniz kızartma | fritto misto di mare | 250 | squid 125 shrimp 50 rawanchovy 30 flour 18 frying 20 | fritto misto, mixed fried seafood
+Shrimp | karides ızgara haşlama | gamberi gamberoni alla griglia | 140 | shrimp 130 oil 6 lemon 4 | grilled shrimp
+Shrimp casserole | karides güveç | gamberi al forno in casseruola turca | 230 | shrimp 110 tomato 50 pepper 20 kasar 25 butter 10 mushroom 12 | karides guvec, shrimp casserole with cheese
+Steamed mussels | midye haşlama | cozze alla marinara impepata | 300 | mussel 130 oil 12 wine 35 sauce 25 garlic 3 water 95 | steamed mussels
+Stuffed mussels | midye dolma | cozze ripiene di riso turche | piece 25x8 | rice 14 mussel 6 oil 2.2 onion 2 pine 0.4 raisin 0.4 | midye dolma, turkish stuffed mussels with rice
+Fried mussels | midye tava | cozze fritte | 140 | mussel 95 flour 28 frying 18 | -
+Octopus salad | ahtapot salatası | insalata di polpo e patate | 220 | octopus 110 potato 75 oil 13 celery 12 lemon 8 parsley 2 | octopus salad
+Seafood salad | deniz mahsulleri salatası | insalata di mare | 200 | octopus 45 shrimp 50 squid2 40 mussel 25 oil 13 lemon 9 celery 15 | seafood salad
+Lobster | ıstakoz | aragosta astice | 170 | =lobster | lobster
+Crab cakes | yengeç köftesi | polpette di granchio | piece 64x2 | crab 42 crumbs 7 mayo 6 egg 5 frying 4 | crab cakes
+Oysters | istiridye | ostriche | piece 25x6 | =oyster | raw oysters
+Ceviche | seviçe | ceviche | 200 | bassraw 130 onion 22 lemon 25 avocado 15 tomato 10 | ceviche
+Scallops | deniz tarağı | capesante | 120 | scallop 108 butter 8 oil 2 | seared scallops
+@ Eggs & breakfast
+Fried egg | sahanda yumurta | uovo al tegamino fritto | piece 48x2 | =eggfried | fried eggs
+Boiled egg | haşlanmış yumurta | uovo sodo | piece 50x2 | =eggboiled | boiled eggs
+Scrambled eggs | çırpılmış yumurta | uova strapazzate | 130 | egg 115 butter 8 milk 10 | scrambled eggs
+Omelette | omlet | frittata omelette | 150 | egg 125 oil 7 kasar 15 | omelette
+Frittata with vegetables | sebzeli omlet frittata | frittata di verdure zucchine | 180 | egg 110 zucchini 35 onion 12 parmesan 9 oil 9 | italian vegetable frittata
+Menemen | menemen | menemen uova con pomodoro e peperoni | 280 | egg 105 tomato 105 pepper 40 onion 15 oil 12 | menemen, turkish scrambled eggs with tomato and peppers
+Shakshuka | şakşuka yumurtalı | shakshuka | 300 | egg 100 sauce 105 tomato 30 redpepper 35 onion 18 oil 12 | shakshuka eggs in tomato sauce
+Sucuklu yumurta | sucuklu yumurta | uova con sucuk salsiccia turca | 170 | eggfried 105 sucuk 60 butter 4 | sucuklu yumurta, fried eggs with sausage slices
+Çılbır | çılbır yoğurtlu yumurta | çılbır uova in camicia con yogurt | 260 | egg 100 yogurt 140 butter 14 | cilbir, poached eggs on yogurt
+Eggs Benedict | benedict yumurta | uova alla benedict | 250 | egg 105 emuffin 55 ham 40 butter 25 yolk 14 lemon 5 | eggs benedict
+Turkish breakfast plate | serpme kahvaltı tabağı | colazione turca | 420 | eggboiled 50 feta 50 kasar 25 greenolive 25 tomato 70 cucumber 60 loaf 80 butter 10 honey 20 jam 15 | turkish breakfast plate
+English breakfast | ingiliz kahvaltısı | colazione inglese | 480 | eggfried 95 bacon 40 frank 60 bakedbeans 130 bread 55 tomato 60 mushroom 40 | full english breakfast
+Pancakes | pankek | pancake | piece 45x3 | pancake 40 maple 6 | pancakes with syrup
+Crêpe with chocolate spread | çikolatalı krep nutellalı | crêpe alla nutella | piece 140x1 | flour 32 egg 18 milk 48 butter 4 nutella 38 | chocolate crepe
+Plain crêpe | sade krep | crêpe crespella | piece 70x1 | flour 21 egg 12 milk 32 butter 3 sugar 1 | plain crepes
+Savoury crêpe | peynirli jambonlu krep | crêpe salata prosciutto e formaggio | piece 180x1 | flour 36 egg 22 milk 55 butter 6 ham 32 kasar 32 | -
+Waffle | waffle | waffle gaufre | piece 180x1 | waffle 105 nutella 28 banana 25 strawberry 25 | waffles with toppings
+Granola with yogurt | yoğurtlu granola | yogurt con granola | 250 | yogurt 180 granola 42 blueberry 20 honey 8 | granola and yogurt bowl
+Oatmeal | yulaf lapası | porridge di avena | 280 | oats 45 milk 150 water 60 banana 25 | oatmeal porridge
+Muesli with milk | müsli sütlü | muesli con latte | 250 | oats 40 raisin 9 almond 6 milk 195 | muesli with milk
+Corn flakes with milk | mısır gevreği sütlü | corn flakes cereali con latte | 230 | cornflakes 35 milk 195 | breakfast cereal with milk
+Oats, dry | yulaf ezmesi kuru | fiocchi d'avena secchi | spoon 10x4 | =oats | -
+Granola, dry | granola kuru | granola | spoon 12x4 | =granola | -
+Corn flakes, dry | mısır gevreği kuru | corn flakes cereali | 35 | =cornflakes | -
+Chia pudding | chia puding | chia pudding | 200 | chia 28 milk 150 honey 8 strawberry 14 | chia pudding
+Açaí bowl | acai kasesi | açaí bowl | 350 | banana 110 blueberry 110 milk 60 granola 35 strawberry 30 coconut 5 | acai bowl
+@ Soups
+Lentil soup | mercimek çorbası | zuppa di lenticchie rosse turca | bowl 280x1 | lentils 105 onion 12 carrot 10 flour 3 butter 5 oil 3 water 142 | lentil soup
+Ezogelin soup | ezogelin çorbası | zuppa ezogelin lenticchie e bulgur | bowl 280x1 | lentils 80 bulgur 25 rice 12 paste 8 butter 7 onion 12 water 136 | ezogelin soup
+Tarhana soup | tarhana çorbası | zuppa tarhana | bowl 280x1 | flour 18 yogurt 32 paste 6 butter 7 water 217 | tarhana soup
+Yogurt soup | yayla çorbası yoğurt çorbası | zuppa di yogurt e riso | bowl 280x1 | yogurt 95 rice 38 flour 4 yolk 4 butter 6 water 133 | yayla yogurt soup
+Tomato soup | domates çorbası | crema vellutata di pomodoro | bowl 280x1 | sauce 125 flour 6 butter 8 milk 40 kasar 6 water 95 | tomato soup
+Chicken soup | tavuk suyu çorbası şehriyeli | brodo di pollo zuppa | bowl 300x1 | chicken 38 eggnoodle 35 ccarrot 15 celery 8 oil 4 water 200 | chicken noodle soup
+Tripe soup | işkembe çorbası | zuppa di trippa | bowl 300x1 | =tripesoup | tripe soup
+Beyran | beyran çorbası | beyran zuppa di agnello e riso | bowl 350x1 | lambstew 70 rice 50 lard 10 garlic 4 water 216 | -
+Mushroom soup | mantar çorbası | crema vellutata di funghi | bowl 280x1 | mushroom 80 cream 20 milk 45 butter 6 flour 7 onion 10 water 112 | cream of mushroom soup
+Pumpkin soup | balkabağı çorbası | vellutata di zucca | bowl 280x1 | squash 170 onion 15 cream 12 oil 7 water 76 | pumpkin soup
+Vegetable soup | sebze çorbası | zuppa di verdure minestra passato | bowl 300x1 | potato 40 ccarrot 35 zucchini 35 cabbage 25 peas 15 leek 15 oil 6 water 129 | vegetable soup
+Minestrone | minestrone italyan sebze çorbası | minestrone | bowl 330x1 | borlotti 35 pasta 30 potato 35 ccarrot 30 zucchini 30 sauce 25 oil 7 parmesan 5 water 133 | minestrone soup
+Ribollita | ribollita toskana çorbası | ribollita toscana | bowl 330x1 | whitebeans 85 cabbage 65 loaf 45 ccarrot 20 onion 15 sauce 25 oil 14 water 61 | ribollita, tuscan bread and bean soup
+Lentil stew | yeşil mercimek yemeği | lenticchie in umido | bowl 280x1 | lentils 175 ccarrot 20 onion 18 sauce 25 oil 9 water 33 | green lentil stew
+Tortellini in broth | suda tortellini | tortellini cappelletti in brodo | bowl 330x1 | flour 45 egg 22 mortadella 14 pork 12 parmesan 12 water 225 | tortellini in brodo
+Onion soup | soğan çorbası | zuppa di cipolle | bowl 300x1 | conion 120 loaf 28 gruyere 22 butter 10 water 120 | french onion soup
+Fish soup | balık çorbası | zuppa di pesce cacciucco | bowl 330x1 | cod 70 shrimp 25 mussel 20 sauce 50 potato 20 oil 11 water 134 | fish soup
+Clam chowder | deniz tarağı çorbası | clam chowder zuppa di vongole | bowl 300x1 | clam 38 potato 60 milk 90 cream 18 bacon 7 flour 7 butter 5 water 75 | clam chowder
+Lobster bisque | ıstakoz çorbası | bisque di aragosta | bowl 250x1 | lobster 30 cream 38 butter 7 sauce 25 flour 5 onion 12 water 133 | lobster bisque
+Gazpacho | gazpacho soğuk çorba | gazpacho | bowl 280x1 | tomato 165 cucumber 35 pepper 20 loaf 10 oil 13 water 37 | gazpacho
+Miso soup | miso çorbası | zuppa di miso | bowl 220x1 | misopaste 14 tofu 22 seaweed 4 water 180 | miso soup
+Hot and sour soup | acılı ekşili çin çorbası | zuppa agropiccante | bowl 280x1 | tofu 30 egg 15 mushroom 25 pork 10 starch 8 soy 8 frying 3 water 181 | hot and sour soup
+Ramen | ramen | ramen | bowl 550x1 | eggnoodle 190 porkbelly2 45 eggboiled 25 soy 12 misopaste 10 oil 6 seaweed 3 corn 10 water 249 | ramen
+Pho | pho vietnam çorbası | pho zuppa vietnamita | bowl 550x1 | ricenoodle 180 steak 70 onion 15 soy 8 sprouts 20 oil 4 water 253 | pho noodle soup
+Borscht | borş çorbası | borscht barbabietola | bowl 320x1 | beet 60 cabbage 35 potato 35 stew 25 ccarrot 15 sour 15 oil 4 water 131 | borscht
+@ Vegetables, beans & sides
+Bean stew | kuru fasulye | fagioli in umido alla turca | bowl 280x1 | whitebeans 170 onion 18 paste 9 sauce 15 oil 11 water 57 | kuru fasulye, white bean stew in tomato sauce
+Chickpea stew | nohut yemeği | ceci in umido | bowl 280x1 | chickpeas 150 onion 18 paste 9 oil 10 stew 18 water 75 | chickpea stew
+Barbunya | barbunya pilaki | fagioli borlotti in umido freddi | bowl 240x1 | borlotti 135 ccarrot 20 onion 15 sauce 30 oil 13 water 27 | barbunya pilaki, borlotti beans in olive oil
+Green beans in olive oil | zeytinyağlı taze fasulye | fagiolini in umido al pomodoro | 220 | greenbeans 140 tomato 45 onion 15 oil 14 sugar 1 | green beans in tomato and olive oil
+Stuffed vine leaves | yaprak sarma zeytinyağlı | dolma involtini di foglie di vite | piece 20x6 | vineleaf 4 rice 11.5 onion 2 oil 1.9 pine 0.2 raisin 0.2 | stuffed vine leaves dolma
+Stuffed vine leaves with meat | etli yaprak sarma | foglie di vite ripiene di carne | piece 25x6 | vineleaf 5 beefraw 7 rice 9 onion 2 oil 1 sauce 1 | -
+Stuffed peppers | biber dolması | peperoni ripieni | piece 170x2 | pepper 70 beefraw 32 rice 45 onion 12 oil 5 sauce 10 | stuffed peppers
+Stuffed cabbage | lahana sarması | involtini di verza | piece 45x4 | cabbage 18 beefraw 10 rice 13 onion 3 oil 1.3 | stuffed cabbage rolls
+Karnıyarık | karnıyarık | karnıyarık melanzane ripiene di carne | piece 230x1 | eggplant 130 beefraw 45 onion 15 tomato 20 pepper 8 oil 16 | karniyarik, eggplant stuffed with minced meat
+İmam bayıldı | imam bayıldı | imam bayildi melanzane ripiene di cipolla | piece 230x1 | eggplant 135 conion 40 tomato 32 garlic 3 oil 21 | imam bayildi, eggplant stuffed with onion and tomato
+Moussaka | musakka | moussaka | 300 | eggplant 95 lambmince 50 potato 45 milk 45 sauce 28 butter 7 flour 6 kasar 9 oil 14 | moussaka
+Eggplant parmigiana | patlıcan parmesan | parmigiana di melanzane | 280 | eggplant 135 sauce 55 mozz 38 parmesan 14 oil 22 flour 7 egg 7 | eggplant parmigiana
+Caponata | caponata sicilya patlıcan | caponata siciliana | 200 | eggplant 100 sauce 28 onion 18 celery 18 olive 11 oil 17 sugar 4 capers 4 | caponata
+Ratatouille | türlü sebze yemeği | ratatouille ciambotta | 250 | eggplant 65 zucchini 65 redpepper 40 tomato 45 onion 20 oil 13 | ratatouille
+Fried aubergine & peppers | patlıcan biber kızartma yoğurtlu | melanzane e peperoni fritti | 220 | eggplant 95 pepper 45 zucchini 25 frying 22 yogurt 30 | fried eggplant and peppers with yogurt
+Okra | bamya yemeği | gombo okra in umido | 220 | okra 145 tomato 40 onion 15 oil 11 lemon 4 | okra stew
+Artichokes in olive oil | zeytinyağlı enginar | carciofi all'olio | piece 150x1 | artichoke 95 peas 18 ccarrot 14 potato 13 oil 11 | artichoke hearts with peas and carrots
+Artichokes alla romana | roma usulü enginar | carciofi alla romana alla giudia | piece 110x1 | artichoke 97 oil 12 garlic 1 | carciofi alla romana
+Leeks in olive oil | zeytinyağlı pırasa | porri in umido | 220 | leek 145 ccarrot 28 rice 20 oil 14 lemon 5 | braised leeks with carrots
+Celeriac in olive oil | zeytinyağlı kereviz | sedano rapa in umido | 220 | celeriac 140 ccarrot 25 potato 25 oil 13 lemon 8 | -
+Spinach stew | ıspanak yemeği | spinaci in umido con riso | 230 | spinach 170 rice 18 onion 18 oil 10 paste 4 | cooked spinach
+Mücver | mücver kabak | frittelle di zucchine turche | piece 45x4 | zucchini 21 flour 7 egg 7 feta 3 frying 5 | mucver, zucchini fritters
+Kısır | kısır | kısır insalata di bulgur | 200 | bulgur 125 tomato 20 parsley 10 paste 9 oil 15 lemon 8 lettuce 10 | kisir, turkish red bulgur salad
+Tabbouleh | tabule | tabulè tabbouleh | 200 | bulgur 60 parsley 45 tomato 60 onion 10 oil 14 lemon 12 | tabbouleh
+Çiğ köfte | çiğ köfte etsiz | çiğ köfte polpette di bulgur piccanti | piece 20x6 | bulgur 13 paste 2.3 onion 1.5 oil 1.2 walnut 0.5 water 1 | cig kofte, spicy raw bulgur patties with lettuce
+İçli köfte | içli köfte | kibbeh polpette di bulgur ripiene | piece 75x2 | bulgur 38 beefraw 17 onion 8 walnut 3 flour 3 frying 6 | icli kofte, fried stuffed bulgur balls
+Potato salad | patates salatası | insalata di patate | 200 | potato 160 onion 14 oil 12 parsley 4 lemon 8 | potato salad
+Russian salad | rus salatası amerikan | insalata russa | 150 | potato 60 ccarrot 22 peas 22 pickle 12 mayo 32 | russian salad with mayonnaise
+French fries | patates kızartması | patatine fritte | 130 | =fries | french fries
+Mashed potatoes | patates püresi | purè di patate | 200 | =mash | mashed potatoes
+Roast potatoes | fırın patates | patate al forno arrosto | 180 | baked 168 oil 11 | roasted potatoes
+Boiled potatoes | haşlanmış patates | patate lesse bollite | 180 | =potato | boiled potatoes
+Sweet potato | tatlı patates | patata dolce | 150 | =sweetpotato | baked sweet potato
+Potato croquettes | patates kroket | crocchette di patate crocchè | piece 40x4 | potato 26 kasar 3 crumbs 5 egg 2 frying 4 | potato croquettes
+Grilled vegetables | ızgara sebze | verdure grigliate | 200 | zucchini 65 eggplant 65 redpepper 55 oil 11 | grilled vegetables
+Steamed vegetables | buharda sebze | verdure al vapore | 200 | broccoli 80 ccarrot 60 cauliflower 60 | steamed mixed vegetables
+Broccoli | brokoli | broccoli | 150 | =broccoli | broccoli
+Cauliflower | karnabahar | cavolfiore | 150 | =cauliflower | cauliflower
+Carrots | havuç | carote | piece 70x1 | =carrot | raw carrots
+Green beans | haşlanmış taze fasulye | fagiolini | 150 | =greenbeans | boiled green beans
+Peas | bezelye | piselli | 150 | =peas | green peas
+Asparagus | kuşkonmaz | asparagi | 150 | =asparagus | asparagus
+Mushrooms, sautéed | mantar sote | funghi trifolati | 150 | mushroom 138 oil 10 garlic 2 | sauteed mushrooms
+Corn on the cob | mısır haşlanmış közlenmiş | pannocchia mais | piece 130x1 | =corn | corn on the cob
+Onion rings | soğan halkası | anelli di cipolla | piece 14x7 | =onionrings | onion rings
+Fried courgette flowers | kabak çiçeği | fiori di zucca fritti | piece 45x3 | zucchini 16 mozz 11 anchovy 2 flour 9 frying 6 | fried zucchini flowers
+Baked beans | kuru fasulye konserve ingiliz | fagioli in salsa baked beans | 200 | =bakedbeans | -
+Chickpeas, cooked | haşlanmış nohut | ceci lessati | 120 | =chickpeas | boiled chickpeas
+Beans, cooked | haşlanmış fasulye | fagioli cannellini lessati | 120 | =whitebeans | -
+Lentils, cooked | haşlanmış mercimek | lenticchie lessate | 150 | =lentils | -
+Edamame | edamame soya | edamame | 120 | =edamame | edamame
+Tofu | tofu | tofu | 120 | =tofu | tofu
+Poutine | poutine soslu patates | poutine | 350 | fries 220 mozz 60 butter 5 flour 6 water 59 | poutine
+@ Salads & starters
+Green salad | yeşil salata | insalata verde | 120 | lettuce 105 oil 9 lemon 6 | green salad
+Mixed salad | mevsim salata | insalata mista | 200 | lettuce 75 tomato 60 cucumber 30 carrot 22 oil 10 lemon 5 | mixed salad
+Shepherd's salad | çoban salata | insalata del pastore turca pomodori e cetrioli | 220 | tomato 90 cucumber 65 pepper 20 onion 20 parsley 5 oil 13 lemon 7 | turkish shepherd salad, diced tomato cucumber onion
+Greek salad | yunan salatası | insalata greca | 260 | tomato 95 cucumber 65 onion 15 olive 18 feta 48 oil 14 pepper 5 | greek salad
+Caesar salad | sezar salata | caesar salad insalata di pollo | 280 | lettuce 110 chicken 80 croutons 22 parmesan 15 mayo 25 oil 6 lemon 8 | caesar salad
+Chicken salad | tavuklu salata | insalatona con pollo | 300 | lettuce 105 chicken 100 tomato 45 cucumber 25 corn 12 oil 12 | chicken salad
+Tuna salad | ton balıklı salata | insalata con tonno insalatona nizzarda | 300 | lettuce 110 tuna 65 tomato 60 corn 18 olive 15 eggboiled 20 oil 10 | tuna salad
+Caprese salad | kapreze salata | caprese insalata | 230 | mozz2 110 tomato 105 oil 12 basil 3 | caprese salad
+Beetroot salad | pancar salatası | insalata di barbabietole | 180 | beet 150 walnut 9 oil 8 lemon 5 goatch 10 | beet salad
+Seaweed salad | yosun salatası | insalata di alghe wakame goma | 100 | seaweed 80 sesame 5 sesameoil 5 sugar 5 soy 6 | seaweed salad
+Coleslaw | lahana salatası mayonezli | coleslaw insalata di cavolo | 130 | =coleslaw | coleslaw
+Hummus | humus | hummus | 100 | =hummus | hummus
+Haydari | haydari yoğurtlu meze | haydari crema di yogurt turca | 80 | greek 70 feta 8 oil 3 | haydari, thick yogurt dip with herbs
+Tzatziki | cacık | tzatziki cacık yogurt e cetrioli | 150 | yogurt 105 cucumber 40 oil 4 garlic 1 | tzatziki
+Baba ganoush | közlenmiş patlıcan mezesi babagannuş | baba ganoush crema di melanzane | 120 | eggplant 95 tahini 14 oil 8 lemon 5 | baba ganoush
+Acılı ezme | acılı ezme | ezme salsa piccante turca | 80 | tomato 42 pepper 14 onion 10 paste 4 oil 6 parsley 3 | acili ezme, spicy tomato dip
+Guacamole | guacamole avokado ezmesi | guacamole | 80 | avocado 66 tomato 8 onion 4 lemon 4 | guacamole
+Mixed antipasto | karışık meze tabağı | antipasto misto | 200 | country 35 salami 20 mozz 40 greenolive 25 sundried 18 artichoke 35 eggplant 25 oil 6 | italian antipasto platter
+Crostini | crostini toskana | crostini toscani | piece 35x3 | loaf 18 pate 14 oil 1.5 | crostini
+Olives | zeytin | olive | piece 4x8 | =greenolive | olives
+Pickles | turşu | sottaceti cetriolini | 60 | =pickle | pickles
+Burrata | burrata | burrata | piece 125x1 | mozz2 80 cream 28 water 17 | burrata cheese
+Bean salad | piyaz | insalata di fagioli e cipolla piyaz | 200 | whitebeans 125 onion 25 tomato 25 oil 12 eggboiled 12 | piyaz, white bean salad with onion
+@ Asian & world
+Sushi rolls | suşi rulo maki uramaki | sushi maki uramaki | piece 28x8 | rice 18.5 rawsalmon 4 avocado 2.5 seaweed 0.4 sesame 0.3 sugar 0.7 mayo 0.5 cucumber 1 | sushi rolls
+Nigiri | nigiri suşi | nigiri sushi | piece 32x6 | rice 19 rawsalmon 12 sugar 0.6 | nigiri sushi
+Sashimi | saşimi | sashimi | piece 14x9 | rawsalmon 9 rawtuna 5 | sashimi
+Poke bowl | poke kasesi | poke bowl | bowl 450x1 | rice 190 rawsalmon 95 avocado 45 cucumber 35 edamame 35 mango 25 soy 12 mayo 8 sesame 3 | poke bowl
+Pad thai | pad thai | pad thai | 380 | ricenoodle 210 shrimp 45 egg 32 tofu 25 sprouts 25 peanut 12 frying 14 sugar 9 soy 10 | pad thai
+Chow mein | çin noodle sebzeli erişte | spaghetti di soia noodles saltati chow mein | 330 | eggnoodle 210 chicken 40 cabbage 30 ccarrot 18 sprouts 12 frying 14 soy 12 | stir fried noodles
+Sweet & sour chicken | tatlı ekşi tavuk | pollo in agrodolce | 280 | fchicken 140 pineapple 40 pepper 30 sugar 20 ketchup 25 frying 8 starch 5 | sweet and sour chicken
+Kung pao chicken | bademli fıstıklı çin tavuğu | pollo alle mandorle kung pao | 280 | chicken 130 pepper 40 onion 25 almond 22 soy 14 frying 14 starch 5 water 30 | chicken with almonds or peanuts stir fry
+Spring rolls | çin böreği | involtini primavera | piece 60x2 | =springroll | spring rolls
+Fresh summer rolls | pirinç kağıdı rulo | involtini estivi vietnamiti | piece 87x2 | ricenoodle 32 shrimp 16 lettuce 14 carrot 9 cucumber 9 riceflour 7 | fresh vietnamese summer rolls
+Gyoza | gyoza çin mantısı | gyoza ravioli alla griglia | piece 25x6 | flour 9 porkmince 6.5 cabbage 5 frying 1 soy 0.6 water 3 | gyoza dumplings
+Steamed dumplings | buharda çin mantısı | ravioli al vapore dim sum | piece 25x6 | flour 9 porkmince 6.5 cabbage 5 water 4.5 | steamed dumplings
+Bao bun | bao | bao panino al vapore | piece 110x2 | flour 44 sugar 4 porkbelly2 28 hoisin 9 cucumber 8 water 18 | bao bun
+Takoyaki | takoyaki | takoyaki | piece 30x6 | flour 7 octopus 4 egg 4 mayo 2 frying 1.4 water 12 | takoyaki
+Tempura | tempura | tempura | 180 | shrimp 70 zucchini 30 ccarrot 15 flour 35 frying 22 water 10 | tempura
+Teriyaki salmon or chicken | teriyaki | teriyaki pollo salmone | 220 | thigh 170 teriyaki 38 sugar 6 frying 5 | teriyaki chicken
+Bibimbap | bibimbap | bibimbap | bowl 450x1 | rice 215 steak 65 eggfried 46 spinach 35 ccarrot 28 sprouts 28 kimchi 15 sesameoil 9 sugar 5 | bibimbap
+Peking duck | pekin ördeği | anatra alla pechinese | 220 | duck 130 tortilla 45 hoisin 20 cucumber 20 | peking duck
+Chicken curry | köri soslu tavuk | pollo al curry | 300 | thigh 140 coconutmilk 60 onion 35 tomato 30 frying 9 yogurt 25 | chicken curry
+Tikka masala | tikka masala | chicken tikka masala | 320 | thigh 145 sauce 65 cream 32 yogurt 28 onion 28 butter 11 | chicken tikka masala
+Dal | hint mercimek | dal lenticchie indiane | 260 | lentils 185 onion 20 tomato 25 butter 11 water 18 | indian dal
+Samosa | samosa hint böreği | samosa | piece 90x2 | flour 32 potato 36 peas 8 frying 14 | samosas
+Naan | naan hint ekmeği | naan | piece 90x1 | flour 56 yogurt 14 butter 6 sugar 2 water 12 | naan bread
+Chili con carne | meksika fasulyesi chili | chili con carne | bowl 320x1 | beef 85 kidney 90 sauce 80 onion 25 oil 8 water 32 | chili con carne
+Enchiladas | enchilada | enchiladas | 300 | tortilla 85 chicken 75 cheddar 40 salsa 80 sour 18 | enchiladas
+Huevos rancheros | meksika usulü yumurta | huevos rancheros | 300 | eggfried 95 tortilla 55 blackbeans 60 salsa 65 avocado 25 | huevos rancheros
+Shrimp and grits | mısır lapalı karides | gamberi e polenta | 320 | semolina 32 water 150 shrimp 85 butter 14 cheddar 20 bacon 9 | shrimp and grits
+Cheese fondue | peynir fondü | fonduta di formaggio | 220 | gruyere 105 wine 40 loaf 75 | cheese fondue
+Quiche | kiş | quiche lorraine torta salata | slice 150x1 | flour 28 butter 18 egg 33 cream 28 milk 12 bacon 12 gruyere 16 | quiche
+Tortilla de patatas | ispanyol omleti | tortilla di patate spagnola | slice 150x1 | egg 58 potato 72 conion 10 oil 12 | spanish omelette
+Escargots | salyangoz | lumache escargot | piece 15x6 | squid2 8 butter 6 parsley 1 | escargots
+Foie gras | kaz ciğeri | foie gras | 60 | =foie | foie gras
+@ Cheese & dairy
+Feta / beyaz peynir | beyaz peynir | feta | slice 30x1 | =feta | white feta cheese
+Kaşar | kaşar peyniri | formaggio kaşar a pasta semidura | slice 25x1 | =kasar | sliced yellow cheese
+Halloumi, grilled | hellim ızgara | halloumi alla griglia | slice 30x3 | =halloumi | grilled halloumi
+Mozzarella | mozzarella | mozzarella | ball 125x1 | =mozz2 | mozzarella ball
+Parmesan | parmesan | parmigiano reggiano grana padano | spoon 5x2 | =parmesan | -
+Pecorino | koyun peyniri pecorino | pecorino romano | piece 30x1 | =pecorino | -
+Ricotta | lor peyniri ricotta | ricotta | 100 | =ricotta | ricotta cheese
+Lor / çökelek | lor çökelek | ricotta magra fiocchi | 60 | =cottage | -
+Cottage cheese | süzme cottage peynir | fiocchi di latte | 125 | =cottage | cottage cheese
+Cream cheese | krem peynir labne | formaggio spalmabile philadelphia | spoon 15x2 | =creamch | -
+Gorgonzola | küflü peynir rokfor gorgonzola | gorgonzola | piece 30x1 | =gorgonzola | blue cheese
+Provolone / scamorza | scamorza provolone peyniri | scamorza provolone caciocavallo | slice 30x1 | =provolone | -
+Brie | brie peyniri | brie camembert | piece 30x1 | =brie | brie cheese
+Goat cheese | keçi peyniri | caprino formaggio di capra | piece 30x1 | =goatch | -
+Stracchino / crescenza | yumuşak italyan peyniri | stracchino crescenza squacquerone | 50 | =goatch | -
+Yogurt | yoğurt | yogurt bianco intero | bowl 150x1 | =yogurt | bowl of plain yogurt
+Greek yogurt | süzme yoğurt yunan yoğurdu | yogurt greco intero | 170 | =greek | -
+Greek yogurt 0% | yağsız süzme yoğurt | yogurt greco 0% | 170 | =greek0 | -
+Fruit yogurt | meyveli yoğurt | yogurt alla frutta | 125 | yogurt 104 jam 15 sugar 6 | fruit yogurt
+Kefir | kefir | kefir | glass 200x1 | =kefir | -
+Milk, whole | süt tam yağlı | latte intero | glass 200x1 | =milk | glass of milk
+Milk, semi-skimmed | yarım yağlı süt | latte parzialmente scremato | glass 200x1 | =milk2 | -
+Milk, skimmed | yağsız süt | latte scremato | glass 200x1 | =milk0 | -
+Soy milk | soya sütü | latte di soia | glass 200x1 | =soymilk | -
+Almond milk | badem sütü | latte di mandorla senza zucchero | glass 200x1 | =almondmilk | -
+Butter | tereyağı | burro | spoon 10x1 | =butter | -
+Cream | krema | panna fresca | spoon 15x2 | =cream | -
+Whipped cream | krem şanti çırpılmış krema | panna montata | spoon 10x2 | =whipped | -
+Kaymak | kaymak | kaymak panna rappresa turca | spoon 15x2 | cream 90 butter 10 | -
+@ Fruit & nuts
+Apple | elma | mela | piece 180x1 | =apple | apple
+Banana | muz | banana | piece 118x1 | =banana | banana
+Orange | portakal | arancia | piece 140x1 | =orange | orange fruit
+Mandarin | mandalina | mandarino clementina | piece 80x1 | =mandarin | mandarins
+Pear | armut | pera | piece 170x1 | =pear | pear
+Peach | şeftali nektarin | pesca nettarina | piece 150x1 | =peach | peach
+Apricot | kayısı | albicocca | piece 35x3 | =apricot | apricots
+Plum | erik | prugna susina | piece 65x2 | =plum | plums
+Cherries | kiraz | ciliegie | piece 8x15 | =cherry | cherries
+Strawberries | çilek | fragole | piece 15x8 | =strawberry | strawberries
+Blueberries | yaban mersini | mirtilli | 100 | =blueberry | blueberries
+Raspberries | ahududu | lamponi | 100 | =raspberry | raspberries
+Grapes | üzüm | uva | 120 | =grape | grapes
+Watermelon | karpuz | anguria cocomero | slice 280x1 | =watermelon | watermelon
+Melon | kavun | melone | slice 160x1 | =melon | melon
+Prosciutto and melon | jambonlu kavun | prosciutto e melone | 230 | country 50 melon 180 | prosciutto and melon
+Kiwi | kivi | kiwi | piece 75x1 | =kiwi | kiwi fruit
+Pineapple | ananas | ananas | slice 85x2 | =pineapple | pineapple
+Mango | mango | mango | piece 200x1 | =mango | mango
+Fig | incir | fico | piece 50x2 | =fig | fresh figs
+Pomegranate | nar | melograno | 100 | =pomegranate | pomegranate
+Persimmon | trabzon hurması cennet hurması | cachi caco | piece 170x1 | =persimmon | persimmon
+Grapefruit | greyfurt | pompelmo | piece 230x1 | =grapefruit | grapefruit
+Avocado | avokado | avocado | half 70x1 | =avocado | avocado
+Fruit salad | meyve salatası | macedonia insalata di frutta | bowl 200x1 | apple 45 banana 35 orange 40 kiwi 30 strawberry 30 sugar 6 lemon 6 | fruit salad
+Tomato | domates | pomodoro | piece 120x1 | =tomato | raw tomatoes
+Cucumber | salatalık | cetriolo | piece 150x1 | =cucumber | cucumber
+Pepper, raw | biber çiğ | peperone crudo | piece 120x1 | =redpepper | raw bell pepper
+Almonds | badem | mandorle | handful 28x1 | =almond | almonds
+Walnuts | ceviz | noci | handful 28x1 | =walnut | walnuts
+Hazelnuts | fındık | nocciole | handful 28x1 | =hazelnut | hazelnuts
+Pistachios | antep fıstığı | pistacchi | handful 28x1 | =pistachio | pistachios
+Peanuts | yer fıstığı | arachidi noccioline | handful 28x1 | =peanut | peanuts
+Cashews | kaju | anacardi | handful 28x1 | =cashew | cashews
+Mixed nuts | karışık kuruyemiş | frutta secca mista | handful 28x1 | =mixednuts | mixed nuts
+Sunflower seeds | ay çekirdeği çekirdek | semi di girasole | handful 28x1 | =sunflower | -
+Chia seeds | chia tohumu | semi di chia | spoon 12x1 | =chia | -
+Chestnuts, roasted | kestane kebap | castagne caldarroste | piece 10x8 | =chestnut | roasted chestnuts
+Dates | hurma | datteri | piece 24x2 | =date | dates
+Dried figs | kuru incir | fichi secchi | piece 20x3 | =driedfig | dried figs
+Dried apricots | kuru kayısı | albicocche secche | piece 8x5 | =driedapricot | dried apricots
+Raisins | kuru üzüm | uvetta | handful 30x1 | =raisin | raisins
+Prunes | kuru erik | prugne secche | piece 9x5 | =prune | -
+@ Sweets
+Tiramisù | tiramisu | tiramisù | 150 | ladyfinger 28 cream 47 butter 8 yolk 10 eggwhite 12 sugar 15 espresso 27 cocoa 2 | tiramisu
+Panna cotta | panna cotta | panna cotta | piece 130x1 | cream 68 milk 28 sugar 16 gelatin 1 strawberry 17 | panna cotta
+Cannoli | cannoli sicilya | cannolo siciliano cannoli | piece 90x1 | flour 20 ricotta 45 sugar 14 lard 7 pistachio 2 milkchoc 2 | cannoli
+Gelato | dondurma gelato | gelato | scoop 60x2 | =icecream | gelato ice cream
+Ice cream bar | çubuk dondurma magnum | gelato stecco ricoperto | piece 80x1 | icecream 56 milkchoc 24 | chocolate covered ice cream bar
+Sorbet | sorbe | sorbetto granita | scoop 60x2 | =sorbet | -
+Granita | granita buzlu | granita siciliana | glass 200x1 | sugar 36 lemon 30 water 134 | granita
+Affogato | affogato kahveli dondurma | affogato al caffè | 110 | icecream 80 espresso 30 | affogato
+Cornetto, plain | italyan kruvasanı sade | cornetto vuoto brioche | piece 55x1 | =croissant | plain croissant
+Cornetto, filled | dolgulu kruvasan | cornetto alla crema al pistacchio alla nutella | piece 80x1 | croissant 57 nutella 23 | croissant with filling
+Pain au chocolat | çikolatalı kruvasan | saccottino pain au chocolat | piece 75x1 | croissant 62 darkchoc 13 | pain au chocolat
+Bombolone / doughnut | donut berliner bomboloni | bombolone ciambella krapfen | piece 80x1 | =donut | doughnuts
+Panettone | panettone | panettone | slice 100x1 | flour 42 butter 15 egg 10 yolk 5 sugar 15 raisin 13 water 3 | panettone
+Pandoro | pandoro | pandoro | slice 90x1 | flour 40 butter 21 egg 13 sugar 15 water 3 | pandoro
+Colomba | colomba paskalya keki | colomba pasquale | slice 100x1 | flour 42 butter 15 egg 14 sugar 19 almond 6 water 6 | -
+Panforte | panforte | panforte di siena | slice 50x1 | almond 14 hazelnut 6 honey 10 sugar 10 driedfig 7 flour 4 | -
+Torrone | nuga torrone | torrone | piece 25x1 | almond 11 honey 7 sugar 7 eggwhite 1 | torrone nougat
+Cantucci | cantuccini badem bisküvi | cantucci biscotti alle mandorle | piece 12x3 | flour 5.2 sugar 3.6 almond 2.6 egg 0.5 butter 0.3 | cantucci almond biscotti
+Amaretti | amaretti acıbadem kurabiyesi | amaretti | piece 10x4 | almond 4 sugar 5.2 eggwhite 0.8 | amaretti cookies
+Butter biscuits | bisküvi kurabiye | biscotti frollini | piece 10x4 | =shortbread | butter biscuits
+Dry biscuits | sade bisküvi petibör | biscotti secchi oro saiwa | piece 7x5 | =drybiscuit | -
+Chocolate chip cookie | çikolata parçalı kurabiye | cookie biscotto con gocce di cioccolato | piece 30x2 | =ccookie | chocolate chip cookies
+Turkish shortbread | un kurabiyesi | kurabiye biscotto di pasta frolla turco | piece 25x2 | flour 11 butter 8 sugar 5.5 | un kurabiyesi, powdered sugar cookies
+Sfogliatella | sfogliatella | sfogliatella napoletana | piece 100x1 | flour 36 lard 12 ricotta 25 sugar 16 semolina 5 egg 5 | sfogliatella
+Babà | baba tatlısı romlu | babà al rum | piece 100x1 | flour 22 egg 16 butter 7 sugar 28 rum 7 water 20 | baba al rum
+Crostata | reçelli tart | crostata alla marmellata | slice 110x1 | flour 42 butter 19 sugar 12 egg 9 jam 32 | crostata jam tart
+Apple cake | elmalı kek | torta di mele | slice 130x1 | flour 34 apple 48 sugar 20 butter 12 egg 16 milk 7 | apple cake
+Apple pie | elmalı turta | apple pie crostata di mele | slice 140x1 | =applepie | apple pie
+Strudel | elmalı strudel | strudel di mele | slice 130x1 | flour 26 apple 75 sugar 12 butter 9 raisin 7 crumbs 4 | apple strudel
+Chocolate cake | çikolatalı pasta yaş pasta | torta al cioccolato | slice 110x1 | =choccake | chocolate cake
+Torta caprese | bademli çikolatalı kek | torta caprese cioccolato e mandorle | slice 99x1 | almond 23 darkchoc 21 butter 17 sugar 17 egg 21 | -
+Plain cake | sade kek | ciambellone torta margherita plumcake | slice 80x1 | flour 28 sugar 18 egg 16 oil 11 milk 9 | plain bundt cake
+Carrot cake | havuçlu kek | torta di carote | slice 110x1 | flour 26 sugar 27 carrot 18 egg 14 oil 14 creamch 12 walnut 3 | carrot cake
+Red velvet cake | kırmızı kadife kek | red velvet | slice 120x1 | flour 29 sugar 36 egg 12 oil 12 creamch 20 butter 8 cocoa 1 milk 8 | red velvet cake
+Strawberry shortcake | çilekli pasta | torta alle fragole e panna | slice 140x1 | sponge 52 cream 32 sugar 6 strawberry 48 | strawberry cream cake
+Cheesecake | cheesecake | cheesecake | slice 125x1 | =cheesecake | cheesecake
+San Sebastian cheesecake | san sebastian cheesecake | cheesecake basca san sebastian | slice 145x1 | creamch 70 cream 28 sugar 20 egg 24 flour 2 | burnt basque cheesecake
+Brownie | brownie | brownie | piece 60x1 | =brownie | brownie
+Soufflé, chocolate | sufle çikolatalı | tortino al cioccolato cuore fondente soufflé | piece 107x1 | darkchoc 32 butter 22 egg 28 sugar 17 flour 8 | chocolate lava cake
+Chocolate mousse | çikolatalı mus | mousse al cioccolato | piece 110x1 | darkchoc 32 cream 42 eggwhite 18 yolk 7 sugar 10 | chocolate mousse
+Muffin | muffin kek | muffin | piece 110x1 | flour 38 sugar 24 egg 13 oil 14 milk 18 blueberry 7 | muffins
+Cupcake | cupcake | cupcake | piece 75x1 | flour 19 sugar 25 butter 15 egg 9 milk 9 | cup cakes
+Macarons | makaron | macaron | piece 18x3 | almond 5 sugar 8 eggwhite 2.6 butter 2 | macarons
+Eclair | ekler profiterol tek | éclair bignè alla crema | piece 80x1 | flour 11 egg 20 butter 9 milk 25 sugar 9 darkchoc 7 | eclair
+Profiteroles | profiterol | profiteroles | 160 | flour 16 egg 28 butter 13 cream 42 sugar 14 darkchoc 22 milk 25 | profiteroles with chocolate sauce
+Millefeuille | milföy pasta | millefoglie diplomatica | slice 130x1 | puff 48 milk 48 yolk 9 sugar 15 cream 10 | mille-feuille
+Crème brûlée | krem brule | crème brûlée | piece 130x1 | cream 80 yolk 20 sugar 20 milk 12 | creme brulee
+Crème caramel | krem karamel | crème caramel | piece 130x1 | =flan | creme caramel flan
+Bread pudding | ekmek tatlısı pudingi | bread pudding torta di pane | 180 | bread 60 milk 72 egg 24 sugar 18 butter 6 raisin 9 | bread pudding
+Beignets | bolet beignet lokma büyük | beignet frittelle di carnevale | piece 40x3 | flour 19 egg 4 milk 6 sugar 5 frying 6 | beignets with powdered sugar
+Chiacchiere | karnaval kızartması | chiacchiere frappe cenci crostoli | piece 21x3 | flour 11 egg 3 sugar 3 butter 1 frying 3.5 | chiacchiere, fried carnival pastry strips
+Churros | churros | churros | piece 35x3 | flour 14 water 8 frying 7 sugar 5 butter 1.5 | churros
+Baklava | baklava fıstıklı cevizli | baklava | piece 40x3 | phyllo 13 butter 7 pistachio 9 sugar 9 water 3 | baklava
+Künefe | künefe kadayıf peynirli | künefe kataifi con formaggio | piece 180x1 | phyllo 45 mozz 48 butter 24 sugar 40 pistachio 4 water 19 | kunefe, shredded pastry with cheese and syrup
+Kadayıf | kadayıf tatlısı cevizli | kadayıf kataifi con noci | piece 110x1 | phyllo 34 butter 14 walnut 14 sugar 32 water 16 | kadayif dessert
+Şekerpare | şekerpare | şekerpare biscotto allo sciroppo | piece 45x2 | flour 13 butter 6 sugar 14 semolina 3 egg 2 almond 1 water 7 | sekerpare, syrup soaked cookies
+Revani | revani irmik tatlısı | revani dolce di semolino | slice 110x1 | semolina 20 flour 9 sugar 34 egg 15 yogurt 9 oil 8 water 15 | revani semolina cake
+Lokma | lokma tatlısı | lokma struffoli fritti allo sciroppo | piece 14x8 | flour 5.2 frying 2 sugar 4 water 2.8 | lokma, fried dough balls in syrup
+Tulumba | tulumba tatlısı | tulumba dolce fritto allo sciroppo | piece 25x4 | flour 8 egg 2 frying 3.5 sugar 7.5 water 4 | tulumba dessert
+Sütlaç | sütlaç fırın | sütlaç budino di riso al latte | bowl 200x1 | milk 140 rice 32 sugar 22 riceflour 4 yolk 2 | sutlac, baked rice pudding
+Kazandibi | kazandibi | kazandibi budino di latte caramellato | piece 150x1 | milk 112 sugar 22 riceflour 10 starch 5 butter 1 | kazandibi, caramelized milk pudding
+Muhallebi / pudding | muhallebi puding | budino | bowl 170x1 | milk 132 sugar 20 starch 10 cocoa 3 butter 2 | pudding dessert
+Aşure | aşure | aşure dolce di grano e frutta secca | bowl 220x1 | barley 65 chickpeas 22 whitebeans 18 sugar 28 raisin 10 driedapricot 9 walnut 6 water 62 | asure, noah's pudding
+Trileçe | trileçe | trilece torta tre latti | slice 160x1 | sponge 52 milk 58 condensed 24 cream 20 sugar 8 | trilece, milk cake with caramel
+Ayva tatlısı | ayva tatlısı | mele cotogne sciroppate | piece 170x1 | quince 110 sugar 38 cream 14 walnut 3 water 5 | quince dessert with cream
+Semolina halva | irmik helvası | halva di semolino | 130 | semolina 38 butter 19 sugar 33 milk 32 pine 4 | irmik helvasi, semolina halva
+Tahini halva | tahin helvası | halva di sesamo | piece 40x1 | tahini 22 sugar 18 | tahini halva
+Turkish delight | lokum | lokum | piece 15x2 | sugar 11.5 starch 1.5 pistachio 1 water 1 | turkish delight
+Magnolia pudding | magnolia | magnolia pudding | 200 | milk 95 cream 28 sugar 20 starch 6 yolk 5 drybiscuit 22 strawberry 25 | magnolia pudding cup
+Mosaic cake | mozaik pasta | salame al cioccolato | slice 60x1 | drybiscuit 26 darkchoc 8 cocoa 3 butter 11 sugar 9 milk 5 | chocolate salami, mosaic biscuit cake
+Milk chocolate | sütlü çikolata | cioccolato al latte | square 10x3 | =milkchoc | chocolate bar
+Dark chocolate | bitter çikolata | cioccolato fondente | square 10x2 | =darkchoc | -
+White chocolate | beyaz çikolata | cioccolato bianco | square 10x2 | =whitechoc | -
+Chocolate praline | çikolata bonbon ferrero | cioccolatino praline ferrero rocher bacio | piece 12x2 | milkchoc 5 hazelnut 4 nutella 3 | chocolate pralines
+Chocolate wafer bar | gofret kitkat | wafer kitkat barretta | piece 40x1 | =kitkat | -
+Snickers-type bar | snickers çikolata bar | snickers mars barretta | piece 50x1 | =snickers | -
+Chocolate hazelnut spread | nutella fındık kreması | nutella crema di nocciole | spoon 15x1 | =nutella | -
+Jam | reçel | marmellata confettura | spoon 20x1 | =jam | -
+Honey | bal | miele | spoon 20x1 | =honey | -
+Sugar | şeker | zucchero | spoon 4x1 | =sugar | -
+Sweets | şekerleme jelibon | caramelle gommose | piece 5x5 | =candy | gummy candies
+Dondurma | maraş dondurması | gelato turco | scoop 60x2 | =icecream | -
+Frozen yogurt | donmuş yoğurt | frozen yogurt | 150 | =froyo | frozen yogurt
+Milkshake | milkshake | milkshake frappè | glass 300x1 | icecream 155 milk 140 sugar 5 | milkshake
+@ Snacks & extras
+Potato chips | patates cipsi | patatine in busta | bag 25x1 | =chips | potato chips
+Tortilla chips | mısır cipsi | tortilla chips | 30 | =tortchips | -
+Popcorn | patlamış mısır | popcorn | bowl 25x1 | =popcorn | popcorn
+Taralli | taralli | taralli pugliesi | piece 8x5 | flour 5.6 oil 1.5 wine 1.2 | taralli
+Crackers | kraker | cracker salati | piece 6x5 | =cracker | crackers
+Rice cakes | pirinç patlağı | gallette di riso | piece 9x2 | =ricecake | rice cakes
+Rusks | etimek peksimet | fette biscottate | piece 9x3 | =rusk | -
+Muesli bar | müsli bar yulaf bar | barretta ai cereali | piece 25x1 | =gbar | granola bar
+Protein bar | protein bar | barretta proteica | piece 60x1 | whey 21 oats 13 milkchoc 11 honey 9 almond 5 | -
+Whey protein | protein tozu whey | proteine in polvere whey | scoop 30x1 | =whey | -
+Protein shake with milk | sütlü protein shake | frullato proteico con latte | glass 330x1 | whey 30 milk 300 | -
+Olive oil | zeytinyağı | olio extravergine d'oliva | spoon 10x1 | =oil | -
+Mayonnaise | mayonez | maionese | spoon 14x1 | =mayo | -
+Ketchup | ketçap | ketchup | spoon 15x1 | =ketchup | -
+Pesto | pesto sos | pesto genovese | spoon 15x2 | =pesto | -
+Tahini & molasses | tahin pekmez | tahina e melassa d'uva | spoon 20x2 | tahini 10 molasses 10 | tahin pekmez
+Tahini | tahin | tahina | spoon 15x1 | =tahini | -
+Peanut butter | fıstık ezmesi | burro d'arachidi | spoon 16x1 | =peanutb | -
+Grated cheese | rendelenmiş peynir | formaggio grattugiato | spoon 5x2 | =parmesan | -
+Bread crumbs / croutons | kruton galeta unu | crostini di pane pangrattato | 20 | =croutons | -
+@ Drinks
+Water | su | acqua | glass 200x1 | =water | -
+Espresso | espresso | espresso caffè / caffè | cup 30x1 | =espresso | espresso
+Americano / filter coffee | americano filtre kahve | caffè americano lungo | cup 240x1 | =coffee | cup of black coffee
+Cappuccino | kapuçino | cappuccino | cup 170x1 | milk 138 espresso 32 | cappuccino
+Caffè latte | latte sütlü kahve | caffelatte latte | cup 260x1 | milk 225 espresso 35 | caffe latte
+Macchiato | macchiato | caffè macchiato | cup 45x1 | milk 15 espresso 30 | -
+Iced coffee | buzlu kahve soğuk latte | caffè freddo shakerato | glass 300x1 | milk 140 espresso 60 sugar 8 water 92 | iced coffee with milk
+Frappuccino | frappuccino kremalı soğuk kahve | frappuccino | glass 400x1 | milk 190 espresso 45 sugar 42 whipped 28 water 95 | frappuccino with whipped cream
+Turkish coffee | türk kahvesi sade | caffè turco | cup 70x1 | =coffee | turkish coffee
+Turkish coffee with sugar | türk kahvesi şekerli orta | caffè turco zuccherato | cup 70x1 | coffee 66 sugar 4 | -
+Tea | çay | tè | glass 110x1 | =tea | glass of turkish tea
+Tea with sugar | şekerli çay | tè zuccherato | glass 114x1 | tea 110 sugar 4 | -
+Hot chocolate | sıcak çikolata | cioccolata calda in tazza | cup 200x1 | milk 158 darkchoc 22 sugar 14 starch 6 | hot chocolate
+Salep | salep | salep bevanda calda al latte | cup 220x1 | milk 190 sugar 18 starch 8 | -
+Ayran | ayran | ayran bevanda di yogurt | glass 250x1 | yogurt 135 water 115 | ayran yogurt drink
+Orange juice | portakal suyu | spremuta succo d'arancia | glass 200x1 | =ojuice | orange juice
+Fruit juice | meyve suyu | succo di frutta | glass 200x1 | =ajuice | glass of fruit juice
+Şalgam | şalgam suyu | succo di rapa fermentato | glass 250x1 | turnip 60 water 190 | -
+Smoothie | smoothie meyveli | smoothie frullato di frutta | glass 300x1 | banana 95 strawberry 90 milk 115 | fruit smoothie
+Cola | kola | coca cola | can 330x1 | =cola | glass of cola
+Cola zero | kola zero light şekersiz | coca cola zero | can 330x1 | =water | -
+Orange soda | gazoz fanta | aranciata fanta | can 330x1 | =soda | -
+Lemonade | limonata | limonata | glass 250x1 | lemon 30 sugar 24 water 196 | lemonade
+Iced tea | soğuk çay ice tea | tè freddo alla pesca al limone | can 330x1 | =icetea | -
+Energy drink | enerji içeceği | energy drink red bull | can 250x1 | =energy | -
+Tonic water | tonik | acqua tonica | can 200x1 | =tonic | -
+Beer | bira | birra | can 330x1 | =beer | glass of beer
+Red wine | kırmızı şarap | vino rosso | glass 150x1 | =redwine | glass of red wine
+White wine / prosecco | beyaz şarap prosecco | vino bianco prosecco | glass 150x1 | =wine | glass of white wine
+Aperol spritz | aperol spritz | spritz aperol | glass 200x1 | wine 95 liqueur 35 water 70 | aperol spritz cocktail
+Negroni | negroni | negroni | glass 90x1 | gin 28 liqueur 30 sweetwine 30 | negroni cocktail
+Gin tonic | cin tonik | gin tonic | glass 200x1 | gin 45 tonic 155 | gin and tonic
+Mojito | mojito | mojito | glass 250x1 | rum 45 sugar 14 lemon 20 water 171 | mojito cocktail
+Rakı | rakı | raki liquore all'anice | shot 50x1 | =gin | -
+Spirits | viski votka rom cin | whisky vodka rum gin superalcolici | shot 40x1 | =gin | -
+Limoncello / amaro | likör limoncello | limoncello amaro liquore | shot 40x1 | =liqueur | -

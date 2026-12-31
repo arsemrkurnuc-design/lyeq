@@ -10,9 +10,9 @@ function useWidth() {
   return [ref, w] as const;
 }
 /** Tek seri sütun grafiği. Seçili sütunun değeri başlıkta yazar. */
-export function Bars({ data, sel, onSel, label }: { data: { x: string; v: number }[]; sel: number; onSel: (i: number) => void; label: (i: number) => string }) {
+export function Bars({ data, sel, onSel, label, line }: { data: { x: string; v: number }[]; sel: number; onSel: (i: number) => void; label: (i: number) => string; line?: number }) {
   const [ref, W] = useWidth(), H = 148, base = H - 22;
-  const max = Math.max(1, ...data.map(d => d.v)), slot = W / data.length, bw = Math.min(24, slot - 4);
+  const max = Math.max(1, line ?? 0, ...data.map(d => d.v)), slot = W / data.length, bw = Math.min(24, slot - 4);
   return (
     <div class="chart" ref={ref}>
       {W > 0 && <svg width={W} height={H}>
@@ -27,6 +27,7 @@ export function Bars({ data, sel, onSel, label }: { data: { x: string; v: number
                 visibility={i !== sel && Math.abs(i - sel) * slot < 58 ? 'hidden' : 'visible'}>{d.x}</text>}
             </g>);
         })}
+        {line && <line x1="0" x2={W} y1={base - line / max * (base - 8)} y2={base - line / max * (base - 8)} class="goalline" />}
       </svg>}
     </div>
   );

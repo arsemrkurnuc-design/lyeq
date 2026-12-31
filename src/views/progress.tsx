@@ -5,7 +5,8 @@ import { prCount, score, scoreText, setCount, volume, weeks, work } from '../log
 import { open } from '../nav';
 import { exOf, history, kindOf, workouts } from '../store';
 import type { Workout } from '../types';
-import { Empty, IconBtn, Page, Seg, Thumb } from '../ui';
+import { Thumb } from '../media';
+import { Empty, IconBtn, Page, Seg } from '../ui';
 import { dayKey, fmtDate, fmtMonth, fmtShort, mins, num, plural } from '../util';
 import { openDetail } from './detail';
 import { openExercise } from './library';

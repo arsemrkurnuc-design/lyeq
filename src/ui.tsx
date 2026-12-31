@@ -1,43 +1,19 @@
 import type { ComponentChildren } from 'preact';
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { ATLAS, PORTRAIT } from './data';
 import { back, close, layers, open, toastS, toast, type Layer } from './nav';
-import type { Exercise } from './types';
 
 const P: Record<string, string> = {
   back: 'M15 5l-7 7 7 7', down: 'M5 9l7 7 7-7', up: 'M5 15l7-7 7 7', right: 'M9 5l7 7-7 7', plus: 'M12 5v14M5 12h14', minus: 'M5 12h14',
   check: 'M5 12.5l4.5 4.5L19 7.5', x: 'M6 6l12 12M18 6L6 18', dots: 'M5.5 12h.01M12 12h.01M18.5 12h.01',
   search: 'M11 18a7 7 0 100-14 7 7 0 000 14zM16.2 16.2L20.5 20.5', tune: 'M4 8h9M17 8h3M4 16h3M11 16h9M15 5.8a2.2 2.2 0 100 4.4 2.2 2.2 0 000-4.4zM9 13.8a2.2 2.2 0 100 4.4 2.2 2.2 0 000-4.4z',
   note: 'M9 17.5a2.5 2 0 11-5 0 2.5 2 0 015 0zM20 15.5a2.5 2 0 11-5 0 2.5 2 0 015 0zM9 17.5V6l11-2v11.5', image: 'M4 5.5h16v13H4zM4 15.5l4.5-4.5 4 4 2.5-2.5 5 5M15.5 9.5h.01',
-  grip: 'M5 9h14M5 15h14', del: 'M9 6h11v12H9l-6-6zM12.5 9.5l5 5M17.5 9.5l-5 5', play: 'M8 5.5v13l10.5-6.5z', share: 'M12 15V4M8 7.5L12 3.5l4 4M6 11H5v9h14v-9h-1',
+  grip: 'M5 9h14M5 15h14', del: 'M9 6h11v12H9l-6-6zM12.5 9.5l5 5M17.5 9.5l-5 5', play: 'M8 5.5v13l10.5-6.5z', camera: 'M4 8h3.5L9 5.5h6L16.5 8H20v11H4zM12 16.5a3.4 3.4 0 100-6.8 3.4 3.4 0 000 6.8z', share: 'M12 15V4M8 7.5L12 3.5l4 4M6 11H5v9h14v-9h-1',
 };
 export const Icon = ({ n, s = 22 }: { n: string; s?: number }) => (
   <svg width={s} height={s} viewBox="0 0 24 24" fill={n === 'play' ? 'currentColor' : 'none'} stroke="currentColor" stroke-width={n === 'dots' ? 2.6 : 1.8} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={P[n]} /></svg>
 );
 export const IconBtn = ({ n, label, onClick, cls = '' }: { n: string; label: string; onClick: (e: MouseEvent) => void; cls?: string }) =>
   <button type="button" class={`ib ${cls}`} aria-label={label} onClick={onClick}><Icon n={n} /></button>;
-
-export function Thumb({ ex, size = 56 }: { ex: Exercise; size?: number }) {
-  if (ex.photo) return <span class="th" style={{ width: `${size}px`, height: `${size}px`, backgroundImage: `url(${ex.photo})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />;
-  if (ex.thumb == null) return <span class="th mono" style={{ width: `${size}px`, height: `${size}px` }}>{ex.name.slice(0, 1).toUpperCase()}</span>;
-  const { cols, rows } = ATLAS, x = ex.thumb % cols, y = Math.floor(ex.thumb / cols);
-  return <span class="th atlas" style={{ width: `${size}px`, height: `${size}px`, backgroundSize: `${cols * 100}% ${rows * 100}%`, backgroundPosition: `${x / (cols - 1) * 100}% ${y / (rows - 1) * 100}%` }} />;
-}
-export const photoUrl = (ex: Exercise) => (ex.photo ? ex.photo : ex.thumb == null ? '' : `img/${ex.id}.webp`);
-
-/** İki kareli fotoğraf: başlangıç ↔ bitiş arasında yumuşak geçiş */
-export function Motion({ ex }: { ex: Exercise }) {
-  const [ok, setOk] = useState(false), [play, setPlay] = useState(true), [err, setErr] = useState(false);
-  const src = photoUrl(ex);
-  if (!src || err) return <div class="motion empty"><Thumb ex={ex} size={120} /></div>;
-  if (ex.photo) return <div class="motion"><img class="solo" src={src} alt={ex.name} /></div>;
-  return (
-    <button type="button" class={`motion ${PORTRAIT.has(ex.id) ? 'tall' : ''} ${ok ? 'ok' : ''} ${play ? 'play' : ''}`} onClick={() => setPlay(!play)} aria-label={`${ex.name} photo, ${play ? 'pause' : 'play'}`}>
-      <img src={src} alt="" onLoad={() => setOk(true)} onError={() => setErr(true)} draggable={false} />
-      <img src={src} alt="" class="b" draggable={false} />
-    </button>
-  );
-}
 
 // —— Katmanlar ——
 function LayerView({ l }: { l: Layer }) {

@@ -6,7 +6,8 @@ import { score, scoreName, scoreText, setText, work } from '../logic';
 import { back, close, layers, open, openWorkout, toast } from '../nav';
 import { active, deleteExercise, exOf, histOf, history, library, makeEntry, mutActive, saveExercise } from '../store';
 import type { Exercise, Kind } from '../types';
-import { Empty, Icon, IconBtn, menu, ask, Motion, Page, Seg, Sheet, Thumb } from '../ui';
+import { Motion, Thumb } from '../media';
+import { Empty, Icon, IconBtn, menu, ask, Page, Seg, Sheet } from '../ui';
 import { ago, fmtShort, fmtDate, fold, num, shrink, uid } from '../util';
 import { openDetail } from './detail';
 

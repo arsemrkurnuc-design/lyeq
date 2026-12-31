@@ -19,7 +19,7 @@ async function fill() {
 self.addEventListener('message', e => { if (e.data === 'skip') self.skipWaiting(); if (e.data === 'images') e.waitUntil(fill()) });
 self.addEventListener('fetch', e => {
   const { request: q } = e; if (q.method !== 'GET') return;
-  const u = new URL(q.url);
+  const u = new URL(q.url); if (u.href.startsWith(self.registration.scope + 'lyew/')) return; // kardeş uygulamanın kendi katmanı var
   if (u.origin === location.origin && u.href.startsWith(self.registration.scope)) {
     e.respondWith((async () => {
       if (q.mode === 'navigate') return (await caches.match('./index.html', { cacheName: A, ignoreVary: true })) || fetch(q);

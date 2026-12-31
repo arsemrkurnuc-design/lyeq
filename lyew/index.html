@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lyew</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="description" content="A simple calorie log: take a photo, pick the portion, done.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lyew">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<!--splash-->
+<script>try{var m=localStorage.getItem('lyew-theme');if(m&&m!='auto')document.documentElement.dataset.mode=m;
+// Açılış yalnızca uygulama yeni açılınca oynar
+if(sessionStorage.getItem('lyew-intro'))document.documentElement.dataset.intro='off';sessionStorage.setItem('lyew-intro','1')}catch(e){}
+setTimeout(function(){var i=document.getElementById('intro');if(i)i.remove()},6000)</script>
+<style>
+#intro{position:fixed;inset:0;z-index:100;background:#000;overflow:hidden;touch-action:none}
+[data-intro=off] #intro{display:none}
+#intro div{position:absolute;inset:0;background:#000}
+#intro .i-t{clip-path:inset(0 0 calc(50% - .5px) 0)}#intro .i-b{clip-path:inset(50% 0 0 0)}
+.i-m{position:absolute;left:50%;top:50%;width:1px;height:1px;overflow:visible}
+.i-j{transform:scale(.4) translate(-256px,-262px)}
+.i-d{stroke-dasharray:1;animation:i-d .62s .05s cubic-bezier(.65,0,.25,1) both}
+.i-l{stroke-dasharray:140;animation:i-l .22s .55s cubic-bezier(.3,0,.3,1) both}
+.i-line{transform-origin:-3000px 0;animation:i-p .26s 1s cubic-bezier(.7,0,.4,1) both}
+.i-t .i-j{animation:i-c1 .3s 1.14s cubic-bezier(.2,.8,.2,1) both}.i-b .i-j{animation:i-c2 .3s 1.14s cubic-bezier(.2,.8,.2,1) both}
+.i-f{transform-origin:262px 132px;animation:i-f .28s .68s cubic-bezier(.2,1.3,.4,1) both}
+@keyframes i-f{0%{transform:scale(0)}100%{transform:none}}
+@keyframes i-d{0%{stroke-dashoffset:1;opacity:0}1%{opacity:1}100%{stroke-dashoffset:0}}
+@keyframes i-l{0%{stroke-dashoffset:140;opacity:0}1%{opacity:1}100%{stroke-dashoffset:0}}
+@keyframes i-p{0%{transform:scaleX(0)}100%{transform:none}}
+@keyframes i-c1{to{transform:scale(.4) translate(-250px,-267px)}}@keyframes i-c2{to{transform:scale(.4) translate(-262px,-257px)}}
+#intro.open{background:none;pointer-events:none}
+#intro.open .i-t{animation:i-up .62s cubic-bezier(.7,0,.2,1) forwards}#intro.open .i-b{animation:i-dn .62s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes i-up{to{transform:translateY(-52%)}}@keyframes i-dn{to{transform:translateY(52%)}}
+#intro.open+#app{animation:i-land .75s cubic-bezier(.2,.8,.2,1) both}
+@keyframes i-land{from{transform:scale(1.09)}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}}
+</style>
+</head>
+<body><div id="intro" aria-hidden="true"><div class="i-t"><!--mark--></div><div class="i-b"><!--mark--></div></div><div id="app"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>

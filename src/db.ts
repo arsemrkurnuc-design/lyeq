@@ -1,13 +1,15 @@
 /** Küçük IndexedDB sarmalayıcı. Erişim yoksa bellekte çalışır. */
-export type StoreName = 'workouts' | 'templates' | 'exercises' | 'images' | 'kv';
-const STORES: StoreName[] = ['workouts', 'templates', 'exercises', 'images', 'kv'];
+export type StoreName = string;
+let NAME = 'lyeq', STORES: StoreName[] = ['workouts', 'templates', 'exercises', 'images', 'kv'];
+/** Kardeş uygulama kendi veritabanını seçer; ilk okumadan önce çağrılmalı */
+export const useDb = (name: string, stores: StoreName[]) => { NAME = name; STORES = stores };
 let dbp: Promise<IDBDatabase | null> | null = null;
 export let persistent = true;
 
 function open() {
   return dbp ??= new Promise(res => {
     try {
-      const r = indexedDB.open('lyeq', 1);
+      const r = indexedDB.open(NAME, 1);
       r.onupgradeneeded = () => STORES.forEach(s => r.result.objectStoreNames.contains(s) || r.result.createObjectStore(s));
       r.onsuccess = () => { r.result.onclose = () => { dbp = null }; res(r.result) };
       r.onerror = () => { persistent = false; res(null) };
