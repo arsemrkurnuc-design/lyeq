@@ -41,7 +41,7 @@ const T = {
     const k0 = Number(await top(p).locator('.pkcal b').innerText()); await btn(p, 'More').click(); const k2 = Number(await top(p).locator('.pkcal b').innerText()); ok(Math.abs(k2 - k0 * 2) <= 1, 'iki kase');
     await top(p).getByRole('radio', { name: 'Lunch' }).click(); await btn(p, 'Add').click(); await settle(p);
     const e = (await all(p))[0]; eq([e.f, e.m, e.g], ['lentil-soup', 1, 560], 'kayıt'); eq(await p.locator('.sum p b').innerText(), (2800 - k2).toLocaleString('en-US'), 'kalan düşer');
-    await p.locator('.meal .frow').click(); await settle(p); await p.locator('.gram').click(); await settle(p); await type(p, '100'); await btn(p, 'OK').click(); await btn(p, 'Save').click(); await settle(p);
+    await p.locator('.meal .frow').click(); await settle(p); await p.locator('.gram').click(); await settle(p); ok((await p.locator('.gram b.old').innerText()) !== '0 g', 'eski gram soluk durur'); await type(p, '100'); eq(await p.locator('.gram b').innerText(), '100 g', 'yazılan gram'); await btn(p, 'OK').click(); await btn(p, 'Save').click(); await settle(p);
     eq((await all(p))[0].g, 100, 'gram düzeltme'); await p.locator('.meal .frow').click(); await settle(p); await btn(p, 'Delete').click(); await settle(p); eq((await all(p)).length, 0, 'silindi');
     await btn(p, 'Undo').click(); await settle(p); eq((await all(p)).length, 1, 'geri al'); await p.reload(); await p.waitForSelector('.meal .frow'); eq(await p.locator('.meal .frow').count(), 1, 'yenileyince durur'); return p;
   },
