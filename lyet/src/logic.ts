@@ -36,7 +36,7 @@ function dist(a: string, b: string) {
   for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) { c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1) } pp = p; p = c }
   return p[b.length];
 }
-export type Mark = 'ok' | 'accent' | 'typo' | 'order' | 'article' | 'no';
+export type Mark = 'twin' | 'self' | 'ok' | 'accent' | 'typo' | 'order' | 'article' | 'no';
 /**
  * Yazılan cevabı değerlendir. Aksan unutulması ve tek harf kayması bağışlanır; son harf bağışlanmaz,
  * çünkü İtalyancada anlamı son harf taşır (parlo / parla). known: yazılan başka bir gerçek kelimeyse yanlıştır.
@@ -57,7 +57,7 @@ export function check(got: string, want: string, o: { word?: boolean; known?: (w
   return bad <= (b.length > 5 ? 2 : 1) ? 'typo' : 'no';
 }
 export const passes = (m: Mark) => m !== 'no';
-export const soft = (m: Mark) => m === 'typo' || m === 'article';
+export const soft = (m: Mark) => m === 'typo' || m === 'article' || m === 'twin' || m === 'self';
 
 // —— Seçenekler ——
 const senses = (s: string) => low(s).replace(/\([^)]*\)/g, '').split(/[,;/]/).map(x => x.trim()).filter(Boolean);
@@ -65,6 +65,8 @@ const senses = (s: string) => low(s).replace(/\([^)]*\)/g, '').split(/[,;/]/).ma
 export const clash = (a: Word, b: Word) => low(a.it) === low(b.it) || low(a.tr) === low(b.tr) || senses(a.tr).some(x => senses(b.tr).includes(x)) || (!!a.en && !!b.en && senses(a.en).some(x => senses(b.en!).includes(x)));
 const shape = (w: string) => (/ \.\.\. |\?$/.test(w) ? 'q' : /^(il|lo|la|l'|i|gli|le) ?/.test(w) && !/^(lo|la|li|le|gli|i|il)$/.test(w) ? 'n' : /(are|ere|ire|arsi|ersi|irsi)( \S+)?$/.test(w) ? 'v' : w.includes(' ') ? 'p' : 'o');
 const all = (() => { let l: [string, Word][] | null = null; return () => l ??= steps.filter(s => !s.endsWith('.5')).flatMap(s => wordIds(s).map(id => [id, word(id)] as [string, Word])) })();
+/** Aynı anlama gelen başka bir kelime yazıldıysa o da doğrudur: dönmek = tornare, girare */
+export const twin = (got: string, id: string) => { const me = word(id), g = plain(clean(got)).replace(ART, ''); return all().some(([x, w]) => x !== id && senses(w.tr).some(s => senses(me.tr).includes(s)) && plain(clean(w.it)).replace(ART, '') === g) };
 /** Benzer biçimde, yakın derslerden, anlamı çakışmayan üç kelime */
 export function others(id: string, r: Rand, n = 3): string[] {
   const me = word(id), L = all(), at = L.findIndex(x => x[0] === id), from = Math.max(0, at - 90), near = L.slice(from, at + 12).filter(x => !clash(x[1], me));

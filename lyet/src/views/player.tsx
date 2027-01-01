@@ -3,7 +3,7 @@ import { back, open } from '../../../src/nav';
 import { Icon, IconBtn, Sheet } from '../../../src/ui';
 import { It, Rich, Speak } from '../bits';
 import { lesson, line, meaning, word } from '../course';
-import { check, clean, gapText, passes, shuffle, soft, tokens, type Mark } from '../logic';
+import { check, clean, gapText, passes, shuffle, soft, tokens, twin, type Mark } from '../logic';
 import { answered, finish, session, settings } from '../store';
 import type { Item } from '../types';
 import { chime, mute, playing, ready, rest, say, stop } from '../voice';
@@ -11,8 +11,8 @@ import { Result, type Summary } from './result';
 import { TalkView } from './talk';
 
 const PRAISE = ['Bravo!', 'Esatto!', 'Giusto!', 'Perfetto!', 'Ottimo!', 'Benissimo!'];
-const NOTE: Record<Mark, string> = { ok: '', no: '', accent: 'Doğru, yalnız aksana dikkat:', typo: 'Doğru sayıldı, yazımı şöyle:', order: 'Böyle de olur. Bizim cümlemiz:', article: 'Doğru. Artikeliyle birlikte:' };
-interface Verdict { good: boolean; mark?: Mark; it?: string; tr?: string; miss?: string[] }
+const NOTE: Record<Mark, string> = { twin: 'O da olur. Burada sorduğumuz:', self: 'Peki, doğru saydım. Bizim cümlemiz:', ok: '', no: '', accent: 'Doğru, yalnız aksana dikkat:', typo: 'Doğru sayıldı, yazımı şöyle:', order: 'Böyle de olur. Bizim cümlemiz:', article: 'Doğru. Artikeliyle birlikte:' };
+interface Verdict { good: boolean; mark?: Mark; it?: string; tr?: string; miss?: string[]; plea?: boolean }
 
 export function openPlayer() {
   const step = session.value?.step, kind = session.value?.kind;
@@ -44,17 +44,17 @@ function Player({ step, kind }: { step?: string; kind: string }) {
     <>
       <header class="pbar"><IconBtn n="x" label="Kapat" onClick={back} /><i class="track" role="progressbar" aria-valuenow={s.i} aria-valuemax={s.items.length}><u style={{ transform: `scaleX(${s.i / s.items.length})` }} /></i>{step && kind === 'lesson' ? <button type="button" class="rulebtn" onClick={() => showNote(step)}>Kural</button> : <span class="rulebtn">{s.items.length - s.i}</span>}</header>
       <div class="scroll play" key={`${s.i}`}>{it.again && !v && <p class="retry">Bir daha deneyelim</p>}<Question it={it} v={v} judge={judge} go={() => go(null)} /></div>
-      {v && !quiet && <Verdictbar v={v} go={() => go()} />}
+      {v && !quiet && <Verdictbar key={v.mark} v={v} go={() => go()} plead={() => setV({ ...v, good: true, mark: 'self', plea: false })} />}
     </>
   );
 }
-function Verdictbar({ v, go }: { v: Verdict; go: () => void }) {
+function Verdictbar({ v, go, plead }: { v: Verdict; go: () => void; plead: () => void }) {
   const word1 = useMemo(() => PRAISE[Math.floor(Math.random() * PRAISE.length)], []), ref = useRef<HTMLButtonElement>(null);
   useEffect(() => { ref.current?.focus({ preventScroll: true }) }, []);
   const note = v.mark ? NOTE[v.mark] : '';
   return (
     <div class={`verdict ${v.good ? 'good' : 'bad'}`} role="status">
-      <div><b class="vh"><Icon n={v.good ? 'check' : 'x'} />{v.good ? word1 : 'Olmadı'}</b>{note && <small>{note}</small>}{v.it && (!v.good || note) && <p class="va">{v.it}</p>}{v.tr && <p class="vt">{v.tr}</p>}</div>
+      <div><b class="vh"><Icon n={v.good ? 'check' : 'x'} />{v.good ? word1 : 'Olmadı'}</b>{note && <small>{note}</small>}{v.it && (!v.good || note) && <p class="va">{v.it}</p>}{v.tr && <p class="vt">{v.tr}</p>}{v.plea && <button type="button" class="plea" onClick={plead}>Benimki de doğruydu</button>}</div>
       <button type="button" class="btn wide" ref={ref} onClick={go}>Devam</button>
     </div>
   );
@@ -104,7 +104,7 @@ function Gap({ it, v, judge }: Q) {
 }
 function Tiles({ it, v, judge }: Q) {
   const x = it as Extract<Item, { k: 'tiles' | 'hearTiles' }>, l = line(x.s), [on, set] = useState<number[]>([]), hear = x.k === 'hearTiles'; auto(x.s, hear);
-  const test = () => { const got = on.map(i => x.o[i]).join(' '), m = check(got, tokens(l.it).join(' ')); say(x.s); judge({ good: passes(m), mark: m === 'order' ? m : undefined, it: l.it, tr: hear || m === 'no' ? l.tr : undefined }) };
+  const test = () => { const got = on.map(i => x.o[i]).join(' '), m = check(got, tokens(l.it).join(' ')); say(x.s); judge({ good: passes(m), mark: m === 'order' ? m : undefined, it: l.it, tr: hear || m === 'no' ? l.tr : undefined, plea: !hear && m === 'no' }) };
   return (
     <div class="q"><h4>{hear ? 'Duyduğunu kur' : 'İtalyancasını kur'}</h4>{hear ? <Hear id={x.s} /> : <p class="bigtr ask line">{l.tr}</p>}
       <div class={`built ${v ? (v.good ? 'vok' : 'vno') : ''}`} lang="it" aria-label="Cümlen">{on.map(i => <button type="button" key={i} disabled={!!v} onClick={() => set(on.filter(y => y !== i))}>{x.o[i]}</button>)}{!on.length && <span>Kelimelere dokun</span>}</div>
@@ -115,7 +115,7 @@ function Tiles({ it, v, judge }: Q) {
 function Typing({ it, v, judge }: Q) {
   const x = it as Extract<Item, { k: 'type' | 'dict' }>, t = textOf(x), isW = x.s[0] === 'w', hear = x.k === 'dict', [s, set] = useState(''), ref = useRef<HTMLInputElement>(null); auto(x.s, hear);
   useEffect(() => { const z = setTimeout(() => ref.current?.focus({ preventScroll: true }), 420); return () => clearTimeout(z) }, []);
-  const test = () => { if (v || !clean(s)) return; const m = check(s, t.it, { word: isW, known: w => !!meaning(w) }); ref.current?.blur(); say(x.s); judge({ good: passes(m), mark: m, it: t.it, tr: hear || !passes(m) ? t.tr : undefined }) };
+  const test = () => { if (v || !clean(s)) return; let m = check(s, t.it, { word: isW, known: w => !!meaning(w) }); if (m === 'no' && isW && twin(s, x.s)) m = 'twin'; ref.current?.blur(); say(x.s); judge({ good: passes(m), mark: m, it: t.it, tr: hear || !passes(m) ? t.tr : undefined, plea: !isW && !hear && !passes(m) }) };
   const add = (c: string) => { const i = ref.current!, a = i.selectionStart ?? s.length, b = i.selectionEnd ?? a; set(s.slice(0, a) + c + s.slice(b)); requestAnimationFrame(() => { i.focus({ preventScroll: true }); i.setSelectionRange(a + 1, a + 1) }) };
   const en = isW ? word(x.s).en : undefined;
   return (

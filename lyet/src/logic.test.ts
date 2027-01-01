@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { DAYS, lesson, line, lineIds, meaning, split, steps, UNITS, word, wordIds } from './course';
-import { answer, ask, buildCheck, buildLesson, check, clash, dueList, finished, gapText, grade, keyOf, newTest, nextQuestion, nextStep, others, rng, shift, startUnit, streak, tokens, weekKey, weekPts } from './logic';
+import { answer, ask, buildCheck, buildLesson, check, clash, dueList, finished, gapText, grade, keyOf, newTest, nextQuestion, nextStep, others, rng, shift, startUnit, streak, tokens, twin, weekKey, weekPts } from './logic';
 import type { Card, Day, Item } from './types';
 
 const real = steps.filter(s => !s.endsWith('.5'));
@@ -20,6 +20,7 @@ describe('cevap denetimi', () => {
     ['vado a roma', 'Vado a Roma domani.', 'no'], ['parla italiano', 'Parlo italiano.', 'no'], ['la colazoine', 'la colazione', 'typo', true], ['studiari', 'studiare', 'no', true], ['studare', 'studiare', 'typo', true], ['', 'ciao', 'no'], ['cena', 'cane', 'no', true], ['un po’ di pane', "Un po' di pane.", 'ok'], ['di’ la verita', "Di' la verità!", 'accent'],
   ];
   for (const [g, w, m, word] of t) it(`${g || '∅'} / ${w}`, () => expect(check(g, w, { word })).toBe(m));
+  it('eş anlamlısı da doğru', () => { const id = real.flatMap(wordIds).find(w => word(w).it === 'girare')!; expect(twin('tornare', id)).toBe(true); expect(twin('andare', id)).toBe(false) });
   it('başka gerçek kelime yanlıştır', () => { expect(check('il mare', 'il male', { known: () => true })).toBe('no'); expect(check('prendiamo il mele', 'prendiamo il miele', { known: w => !!meaning(w) })).not.toBe('ok') });
   it('bütün cümleler kendi karolarıyla kurulur', () => { for (const s of real) for (const id of lineIds(s)) { const l = line(id), k = tokens(l.it); expect(check(k.join(' '), l.it), l.it).toBe('ok'); expect(k.length).toBeLessThanOrEqual(9) } });
   it('bütün kelimeler kendine eşit', () => { for (const s of real) for (const w of wordIds(s)) expect(check(word(w).it, word(w).it, { word: true })).toBe('ok') });
