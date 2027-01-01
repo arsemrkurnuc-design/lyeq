@@ -26,4 +26,3 @@ export type Item = Ex & { c?: string; again?: 1 };
 export interface Session { kind: 'lesson' | 'check' | 'review'; step?: string; title: string; items: Item[]; i: number; ok: number; no: number; sec: number; bad: string[]; soft: string[]; seen: string[]; pts: number; day: string }
 
 export interface Settings { theme: 'auto' | 'light' | 'dark'; chime: boolean; intro: boolean; mix: boolean; auto: boolean; from: number | null; level: number | null; lastBackup: number; hideInstall: boolean }
-export type { Id, Person } from './net';

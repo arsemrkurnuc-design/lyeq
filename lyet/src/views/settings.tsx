@@ -3,7 +3,6 @@ import { persistent } from '../../../src/db';
 import { toast } from '../../../src/nav';
 import { ask, Page, Seg, Toggle } from '../../../src/ui';
 import { UNITS } from '../course';
-import { adopt, me } from '../pals';
 import { cards, done, exportData, importData, setSettings, settings, wipe } from '../store';
 import { forget, have, pull, pulling, scan, TOTAL } from '../voice';
 import { openTest } from './start';
@@ -12,7 +11,7 @@ declare const __VERSION__: string;
 let file: File | null = null; // iOS paylaşım penceresi dokunuşla aynı anda açılmalı
 async function backup() {
   try {
-    const d = new Date(), n = `lyet-yedek-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}.json`; file = new File([exportData(me.value ?? undefined)], n, { type: 'application/json' });
+    const d = new Date(), n = `lyet-yedek-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}.json`; file = new File([exportData()], n, { type: 'application/json' });
     if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file] });
     else { const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = n; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2e4) }
     setSettings({ lastBackup: Date.now() }); toast('Yedek hazır');
@@ -21,7 +20,7 @@ async function backup() {
 export function SettingsView() {
   const s = settings.value, mb = Math.round(TOTAL / 1e6), n = have.value.size, all = UNITS.length, days = s.lastBackup ? Math.floor((Date.now() - s.lastBackup) / 864e5) : -1;
   useEffect(() => { scan() }, []);
-  const restore = async (f?: File) => { if (!f) return; try { const r = await importData(await f.text()); adopt(r.me); toast(`${r.days} gün geri yüklendi`) } catch (e: any) { toast(e?.message ?? 'Yedek yüklenemedi') } };
+  const restore = async (f?: File) => { if (!f) return; try { toast(`${await importData(await f.text())} gün geri yüklendi`) } catch (e: any) { toast(e?.message ?? 'Yedek yüklenemedi') } };
   return (
     <Page>
       <div class="dhead"><h1>Ayarlar</h1></div>
