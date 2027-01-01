@@ -1,0 +1,414 @@
+# 31 | B1 | Olsa, yapsa | Kibar ister, hayal kurarsın
+## Vorrei, potrei, dovrei
+! **Condizionale** = -rdim, -ardı: vor**rei**, pot**resti**, dov**rebbe**. Ekleri: **-ei, -esti, -ebbe, -emmo, -este, -ebbero**. Kök gelecek zamanla aynıdır: potrò → pot**rei**.
+potrei | -ebilirdim, -ebilir miyim acaba | I could
+potresti | -ebilir misin (kibar) | could you
+dovrei | -sem iyi olur, -meliyim | I should
+vorremmo | isterdik | we would like
+la gentilezza | nazik davranış, incelik | kindness
+il suggerimento | öneri | suggestion
+magari potremmo | belki ...-ebiliriz | maybe we could
+> [Potresti|Puoi di|Potrai stato] chiudere la finestra? | Pencereyi kapatabilir misin?
+> [Dovrei|Devo stato|Dovessi] studiare, ma non ne ho voglia. | Ders çalışmam lazım ama canım istemiyor.
+> Vorremmo un tavolo per due. | İki kişilik bir masa rica ediyoruz.
+> Potreste parlare più piano? | Daha sessiz konuşabilir misiniz?
+> Magari potremmo andarci insieme. | Belki birlikte gidebiliriz.
+## Mi piacerebbe
+! **Mi piacerebbe** + mastar = çok isterdim: **Mi piacerebbe vivere** al mare. Düzenliler: parle**rei**, prende**rei**, dormi**rei**. Düzensizler: **sarei, avrei, farei, andrei, verrei**.
+mi piacerebbe | çok isterdim, hoşuma giderdi | I would love to
+sarei | olurdum | I would be
+avrei | (bende) olurdu | I would have
+farei | yapardım | I would do
+andrei | giderdim | I would go
+al posto tuo | senin yerinde | in your place
+il giro del mondo | dünya turu | trip around the world
+> Mi [piacerebbe|piacerei|piacerò] vivere vicino al mare. | Denize yakın yaşamayı çok isterdim.
+> Al posto tuo [parlerei|parlo|parlassi] con lui. | Senin yerinde olsam onunla konuşurdum.
+> Cosa faresti con un milione di euro? | Bir milyon avroyla ne yapardın?
+> Farei il giro del mondo. | Dünya turu yapardım.
+> Sarebbe bello rivederci. | Tekrar görüşmek güzel olurdu.
+## Ti darei un consiglio
+! Tavsiye vermenin yolları: **dovresti** (-melisin), **potresti** (-ebilirsin), **io al posto tuo** + condizionale, **ti conviene** (senin için kârlı, iyi olur).
+ti conviene | senin için iyi olur, kârlı | you'd better
+smettere di | bırakmak (-meyi) | to stop
+convincere | ikna etmek | to convince
+affrontare | yüzleşmek, üstesinden gelmek | to face
+la fiducia | güven | trust
+stressato | stresli | stressed
+l'abitudine | alışkanlık | habit
+> Ti [conviene|convieni|conviene di] prendere il treno, è più veloce. | Trene binmen daha iyi, daha hızlı.
+> Dovresti smettere [di|a|per] lavorare così tanto. | Bu kadar çok çalışmayı bırakmalısın.
+> Io al posto tuo affronterei il problema. | Senin yerinde olsam sorunla yüzleşirdim.
+> Sembri stressato, potresti prendere qualche giorno libero. | Stresli görünüyorsun, birkaç gün izin alabilirsin.
+> È una buona abitudine. | İyi bir alışkanlık.
+## Secondo i giornali
+! Kesin olmayan haber de condizionale ile verilir: Il ministro **sarebbe** malato = bakan hastaymış. Türkçedeki **-miş** hâline çok benzer.
+il giornale | gazete | newspaper
+la voce | ses; söylenti | voice; rumor
+il governo | hükûmet | government
+l'incidente | kaza | accident
+ferito | yaralı | injured
+il testimone | tanık | witness
+confermato | doğrulanmış | confirmed
+> Secondo i giornali, l'attore [sarebbe|sarà stato|fosse] malato. | Gazetelere göre oyuncu hastaymış.
+> Ci [sarebbero|sarebbe|sono stato] due feriti. | İki yaralı varmış.
+> È solo una voce, non è confermata. | Sadece söylenti, doğrulanmadı.
+> Il governo aumenterebbe le tasse. | Hükûmet vergileri artıracakmış.
+> Un testimone ha visto l'incidente. | Bir tanık kazayı gördü.
+## Hai mai pensato di...?
+! Hayal ve plan konuşması: **Ho intenzione di** (niyetim var), **non vedo l'ora di** (sabırsızlanıyorum), **mi sarebbe utile** (işime yarardı). Hepsi **di** + mastar.
+avere intenzione di | niyetinde olmak | to intend to
+non vedo l'ora di | -mek için sabırsızlanıyorum | I can't wait to
+utile | faydalı | useful
+inutile | faydasız | useless
+coraggioso | cesur | brave
+rischiare | risk almak | to risk
+l'occasione | fırsat | opportunity
+> Non vedo l'ora [di|a|per] partire! | Yola çıkmak için sabırsızlanıyorum!
+> Hai [intenzione|intento a|voglio] di cambiare lavoro? | İş değiştirmeye niyetin var mı?
+> È un'occasione unica, non perderla! | Eşsiz bir fırsat, kaçırma!
+> A volte bisogna rischiare. | Bazen risk almak gerekir.
+> Un corso di inglese mi sarebbe utile. | Bir İngilizce kursu işime yarardı.
+@ Tavsiye
+Giorgio: Sono stanchissimo. Non mi piace più questo lavoro. | Çok yorgunum. Bu işi artık sevmiyorum.
+Melis: Da quanto tempo ti senti così? | Ne zamandır böyle hissediyorsun?
+Giorgio: Da mesi. Mi piacerebbe aprire una piccola libreria. | Aylardır. Küçük bir kitapçı açmayı çok isterdim.
+Melis: Al posto tuo ne parlerei con qualcuno del settore. | Senin yerinde olsam sektörden biriyle konuşurdum.
+Giorgio: Dovrei, ma ho paura di rischiare. | Konuşmalıyım, ama risk almaktan korkuyorum.
+Melis: Potresti cominciare nel fine settimana, senza lasciare il lavoro. | İşi bırakmadan hafta sonları başlayabilirsin.
+Giorgio: Sarebbe un'idea! Mi aiuteresti? | Fena fikir değil! Bana yardım eder miydin?
+Melis: Volentieri, non vedo l'ora! | Seve seve, sabırsızlanıyorum!
+? Giorgio'nun hayali ne? | Kitapçı açmak | Dünya turu | Müdür olmak
+? Melis ne öneriyor? | Hafta sonları başlamasını | İşi hemen bırakmasını | Hiç risk almamasını
+
+# 32 | B1 | İş dünyası | İş arar, görüşmeye girersin
+## Cerco lavoro
+! Özgeçmiş = **il curriculum (CV)**. **candidarsi** (başvurmak), **il colloquio** (görüşme), **i requisiti** (aranan şartlar). Başvuru cümlesi: **Mi candido per la posizione di...**
+il colloquio | iş görüşmesi | job interview
+candidarsi | başvurmak, aday olmak | to apply
+il requisito | aranan şart | requirement
+la disponibilità | müsaitlik | availability
+l'azienda | şirket | company
+il settore | sektör, alan | sector
+disoccupato | işsiz | unemployed
+> Vorrei [candidarmi|candidarsi|mi candidare] per questo posto. | Bu işe başvurmak istiyorum.
+> Domani ho un [colloquio|collega|collo] di lavoro. | Yarın iş görüşmem var.
+> Quali sono i requisiti? | Aranan şartlar neler?
+> L'azienda cerca personale con esperienza. | Şirket deneyimli personel arıyor.
+> È disoccupata da sei mesi. | Altı aydır işsiz.
+## Ho esperienza nel settore
+! Görüşmede kendini anlat: **Sono portato per** (yatkınım), **So lavorare in gruppo**, **Ho lavorato per tre anni come...** Zayıf yönün: **Sto imparando a...**
+essere portato per | yatkın olmak | to have a gift for
+la capacità | yetenek, beceri | ability
+organizzare | düzenlemek, organize etmek | to organize
+affidabile | güvenilir | reliable
+il punto di forza | güçlü yön | strength
+la formazione | eğitim | training
+responsabile | sorumlu | responsible
+> Sono una persona [affidabile|affidabili|affidato]. | Güvenilir biriyim.
+> [So|Posso di|Conosco] lavorare in gruppo. | Takım çalışmasını bilirim.
+> Qual è il suo punto di forza? | Güçlü yönünüz nedir?
+> Sono responsabile di un piccolo negozio. | Küçük bir mağazadan sorumluyum.
+> Sto imparando a usare questo programma. | Bu programı kullanmayı öğreniyorum.
+## Le condizioni
+! **lordo** (brüt), **netto** (net), **le ferie pagate** (ücretli izin), **gli straordinari** (fazla mesai), **il periodo di prova** (deneme süresi). Sorarken: **Quanto sarebbe lo stipendio netto?**
+netto | net | net
+lordo | brüt | gross
+gli straordinari | fazla mesai | overtime
+il periodo di prova | deneme süresi | trial period
+l'aumento | zam, artış | raise
+i contributi | prim (sosyal sigorta) | social contributions
+le dimissioni | istifa | resignation
+> Lo stipendio è di milleduecento euro [netti|netto di|nette]. | Maaş net bin iki yüz avro.
+> Il periodo di [prova|provare|prove] dura un mese. | Deneme süresi bir ay.
+> Gli straordinari sono pagati? | Fazla mesai ödeniyor mu?
+> Ho chiesto un aumento al capo. | Patrondan zam istedim.
+> Ha dato le dimissioni ieri. | Dün istifa etti.
+## Che e cui
+! **che** = "-en, -dığı": il ragazzo **che** parla (konuşan çocuk), il libro **che** leggo (okuduğum kitap). Edat varsa **cui**: la persona **con cui** lavoro (birlikte çalıştığım kişi).
+che | -en, -an, -dığı | that, who
+con cui | birlikte ...-dığı | with whom
+in cui | içinde ...-dığı | in which
+di cui | hakkında ...-dığı | of which
+il cliente | müşteri | customer
+il magazzino | depo | warehouse
+il compito | görev | task
+> La ragazza [che|cui|chi] lavora con me è francese. | Benimle çalışan kız Fransız.
+> È il collega con [cui|che|chi] pranzo ogni giorno. | Her gün öğle yemeği yediğim iş arkadaşı.
+> Il libro di cui ti ho parlato è questo. | Sana bahsettiğim kitap bu.
+> L'ufficio in cui lavoro è piccolo. | Çalıştığım ofis küçük.
+> Il cliente che hai chiamato è arrivato. | Aradığın müşteri geldi.
+## Quello che conta
+! **quello che / ciò che** = ...-dığı şey: **Quello che dici** è vero = söylediğin şey doğru. **chi** = kim ise, -enler: **Chi dorme** non piglia pesci (uyuyan balık tutamaz).
+quello che | ...-dığı şey | what
+il tentativo | deneme, girişim | attempt
+tutto ciò che | ...-dığı her şey | everything that
+contare | saymak; önemli olmak | to count
+raggiungere | ulaşmak | to reach
+l'obiettivo | hedef | goal
+lo sforzo | çaba | effort
+> [Quello che|Che quello|Il che cosa] dici è vero. | Söylediğin doğru.
+> [Chi|Che|Cui] arriva tardi resta fuori. | Geç gelen dışarıda kalır.
+> Ti ho detto tutto ciò che so. | Bildiğim her şeyi sana söyledim.
+> Quello che conta è provarci. | Önemli olan denemek.
+> Ha raggiunto il suo obiettivo con molto sforzo. | Hedefine çok çabayla ulaştı.
+@ Görüşme
+Responsabile: Mi parli di lei. | Bana kendinizden bahsedin.
+Ceren: Ho lavorato per tre anni in un albergo in cui parlavo inglese ogni giorno. | Her gün İngilizce konuştuğum bir otelde üç yıl çalıştım.
+Responsabile: Perché vorrebbe cambiare? | Neden değiştirmek istersiniz?
+Ceren: Cerco un lavoro che mi permetta di crescere. | Kendimi geliştirebileceğim bir iş arıyorum.
+Responsabile: Qual è il suo punto di forza? | Güçlü yönünüz ne?
+Ceren: Sono affidabile e so organizzare il lavoro. | Güvenilirim ve işi düzenlemeyi bilirim.
+Responsabile: C'è un periodo di prova di due mesi. Le andrebbe bene? | İki aylık deneme süresi var. Size uyar mı?
+Ceren: Certo. Posso chiedere quanto sarebbe lo stipendio netto? | Tabii. Net maaşın ne kadar olacağını sorabilir miyim?
+? Ceren daha önce nerede çalışmış? | Otelde | Restoranda | Mağazada
+? Ceren en sonda ne soruyor? | Net maaşı | İzinleri | Vardiyayı
+
+# 33 | B1 | Onu sana getiririm | Küçük kelimeleri birleştirirsin
+## Glielo dico
+! gli veya le + lo = **glielo** (onu ona): **Glielo** dico domani. Aynı şekilde **gliela, glieli, gliele, gliene**. Erkek, kadın ve "onlara" için hep aynı, iyi haber!
+glielo | onu ona | it to him/her
+gliela | onu ona (dişi nesne) | it to him/her
+gliene | ona ondan (miktar) | some to him/her
+riportare | geri getirmek | to bring back
+avvisare | haber vermek, uyarmak | to let know
+la sorpresa | sürpriz | surprise
+confessare | itiraf etmek | to confess
+> Marco non lo sa: [glielo|gli lo|lo gli] dico io. | Marco bilmiyor: ona ben söylerim.
+> La giacca di Anna? [Gliela|Glielo|Le la] porto domani. | Anna'nın ceketi mi? Ona yarın götürürüm.
+> Le piacciono i dolci? Gliene compro due. | Tatlı sever mi? Ona iki tane alırım.
+> È una sorpresa, non dirglielo! | Bu bir sürpriz, ona söyleme!
+> Gliel'ho restituito ieri. | Onu ona dün geri verdim.
+## Me ne vado
+! **andarsene** = çekip gitmek: me ne vado, te ne vai, se ne va. Geçmişte: **me ne sono andato**. Aynı yapı: **fregarsene** (umursamamak, kaba), **occuparsene** (o işle ilgilenmek).
+andarsene | çekip gitmek | to leave, to go away
+me ne vado | ben gidiyorum | I'm leaving
+occuparsene | o işle ilgilenmek | to take care of it
+accorgersi | farkına varmak | to notice
+me ne accorgo | bunun farkındayım | I notice it
+lasciare perdere | boş vermek | to let it go
+offendersi | alınmak, gücenmek | to take offense
+> È tardi, [me ne vado|me vado ne|mi ne vado]. | Geç oldu, ben gidiyorum.
+> Se ne è [andato|andata via da|andare] senza salutare. | Vedalaşmadan çekip gitti.
+> Non me ne sono accorta. | Farkına varmadım.
+> Te ne occupi tu? | Bununla sen ilgilenir misin?
+> Lascia perdere, non vale la pena. | Boş ver, değmez.
+## Ce la faccio!
+! **farcela** = başarmak, altından kalkmak: ce la faccio, ce la fai, ce la fa. **Ce la fai?** = Becerebiliyor musun? **Non ce la faccio più** = artık dayanamıyorum.
+farcela | başarmak, üstesinden gelmek | to make it
+ce la faccio | becerebilirim, yetişirim | I can do it
+non ce la faccio più | artık dayanamıyorum | I can't take it anymore
+avercela con | -e kızgın olmak | to be mad at
+la forza | güç, kuvvet | strength
+mollare | pes etmek, bırakmak | to give up
+stancarsi | yorulmak | to get tired
+> Dai, [ce la fai|ci la fai|ce lo fai]! | Hadi, başarabilirsin!
+> Non ce la [faccio|faccia|fare] più! | Artık dayanamıyorum!
+> Ce l'hai con me? | Bana mı kızgınsın?
+> Ce l'ho fatta, ho superato l'esame! | Başardım, sınavı geçtim!
+> Non mollare adesso. | Şimdi pes etme.
+## Dammelo, portaglielo
+! Emirde ikisi de sona yapışır: dammi + lo = **dammelo** (onu bana ver), porta + gli + lo = **portaglielo**. Mastarda da: voglio dir**telo**.
+dammelo | onu bana ver | give it to me
+dimmelo | onu bana söyle | tell me it
+diglielo | onu ona söyle | tell him/her
+il caricatore | şarj aleti | charger
+la spina | fiş (priz) | plug
+passare | geçmek; uzatmak | to pass
+in giro | ortalıkta, dışarıda | around
+> Il caricatore è mio, [dammelo|dammilo|me lo da']! | Şarj aleti benim, ver onu!
+> Se sai la verità, [dimmela|dimmila|dimela]. | Gerçeği biliyorsan söyle bana.
+> Luca ha dimenticato le chiavi, portagliele. | Luca anahtarlarını unutmuş, ona götür.
+> Volevo dirtelo ieri. | Bunu sana dün söylemek istiyordum.
+> Me la passi, per favore? | Onu bana uzatır mısın lütfen?
+## Tutto a posto
+! Günlük konuşmanın dolguları: **figurati** (lafı bile olmaz), **meno male** (iyi ki, çok şükür), **mi raccomando** (aman ha, unutma), **boh** (bilmem ki), **insomma** (eh işte; yani).
+figurati | lafı olmaz, ne demek | don't mention it
+meno male | iyi ki, çok şükür | thank goodness
+mi raccomando | aman ha, sakın unutma | please make sure
+boh | bilmem ki | dunno
+insomma | eh işte; sözün özü | well, so-so
+a posto | yolunda, yerinde | all set
+mica | hiç de (değil) | not at all
+> Grazie mille! - [Figurati|Figura|Mi raccomando]! | Çok teşekkürler! - Lafı olmaz!
+> [Meno male|Meno bene|Più male] che sei arrivato! | İyi ki geldin!
+> Mi raccomando, chiudi la porta. | Aman ha, kapıyı kapat.
+> Com'è andata? - Insomma... | Nasıl geçti? - Eh işte...
+> Non è mica facile! | Hiç de kolay değil!
+@ Ödünç kazak
+Valentina: Hai visto il mio maglione? | Kazağımı gördün mü?
+Oya: Quello blu? L'ho prestato a Chiara. | Mavi olanı mı? Chiara'ya ödünç verdim.
+Valentina: Come? Senza dirmelo? | Nasıl yani? Bana söylemeden mi?
+Oya: Scusa! Volevo dirtelo, ma me ne sono dimenticata. | Pardon! Söylemek istiyordum ama unuttum.
+Valentina: Chiamala e diglielo: mi serve stasera! | Ara ve söyle ona: bu akşam lazım!
+Oya: Va bene, glielo scrivo subito. Ce l'hai con me? | Tamam, hemen yazıyorum. Bana kızdın mı?
+Valentina: No, figurati. Ma la prossima volta avvisami. | Yok canım. Ama bir dahaki sefere haber ver.
+Oya: Meno male! Te lo riporta alle sette. | Çok şükür! Yedide sana geri getiriyor.
+? Kazak kimde? | Chiara'da | Oya'da | Kayıp
+? Oya neyi unuttu? | Haber vermeyi | Kazağı yıkamayı | Chiara'yı aramayı
+
+# 34 | B1 | Siz dili | Resmî konuşur, saygılı yazarsın
+## Mi scusi, signora
+! Resmî emir (Lei): -are → **-i** (scusi, parli, guardi), -ere/-ire → **-a** (prenda, senta, apra). Sen hâlinin tam tersi! **Senta** = bakar mısınız, **Si accomodi** = buyurun oturun.
+si accomodi | buyurun, oturun | have a seat
+senta | bakar mısınız, dinleyin | excuse me, listen
+mi dica | buyurun, söyleyin | tell me
+prenda | alın | take
+venga | gelin | come
+guardi | bakın | look
+la cortesia | nezaket | courtesy
+> [Si accomodi|Ti accomoda|Si accomoda tu], il dottore arriva. | Buyurun oturun, doktor geliyor.
+> [Senta|Senti|Sente], scusi, a che ora chiude? | Affedersiniz, kaçta kapanıyor?
+> Prenda la seconda strada a sinistra. | Soldan ikinci sokağa girin.
+> Venga domani con i documenti. | Yarın belgelerle gelin.
+> Guardi, c'è un errore. | Bakın, bir hata var.
+## Gliela do, signora
+! Lei ile küçük kelimeler: **La** chiamo (sizi ararım), **Le** scrivo (size yazarım). Bir kadına yaptığın gibi. Erkek müşteriye bile: Signor Conti, **La** ringrazio.
+La ringrazio | size teşekkür ederim | I thank you
+Le scrivo | size yazıyorum | I'm writing to you
+La informo | size bildiririm | I inform you
+la comunicazione | bildiri, iletişim | communication
+il reclamo | şikâyet | complaint
+distinti saluti | saygılarımla (çok resmî) | yours faithfully
+in merito a | -e ilişkin | regarding
+> Signor Conti, [La|Lo|Gli] ringrazio. | Conti Bey, size teşekkür ederim.
+> [Le|La|Lei] scrivo in merito al suo annuncio. | Size ilanınızla ilgili yazıyorum.
+> Vorrei fare un reclamo. | Şikâyette bulunmak istiyorum.
+> La informo che il pacco non è arrivato. | Paketin gelmediğini bildiririm.
+> La ringrazio per la sua disponibilità. | İlginiz için teşekkür ederim.
+## Diamoci del tu
+! Siz'den sen'e geçmek: **Diamoci del tu!** ya da **Possiamo darci del tu?** Genelde yaşça büyük olan teklif eder. İş yerinde emin değilsen **Lei** ile başla.
+darsi del tu | senli benli konuşmak | to use "tu"
+dare del Lei | siz diye hitap etmek | to use "Lei"
+formale | resmî | formal
+l'atteggiamento | tavır, tutum | attitude
+il rispetto | saygı | respect
+maleducato | terbiyesiz, kaba | rude
+educato | kibar, terbiyeli | polite
+> Possiamo darci [del tu|di tu|il tu]? | Senli benli konuşabilir miyiz?
+> È una persona molto [educata|educato|educati]. | Çok kibar biri.
+> Con il direttore uso sempre il Lei. | Müdüre hep siz derim.
+> È una questione di rispetto. | Bu bir saygı meselesi.
+> È stato davvero maleducato. | Gerçekten çok kabaydı.
+## Mi lamento
+! Şikâyet mektubu sırası: durum, sorun, istek. **Ho acquistato** (satın aldım), **risulta difettoso** (kusurlu çıktı), **chiedo il rimborso** (iade talep ediyorum), **resto in attesa di** (bekliyorum).
+lamentarsi | şikâyet etmek, yakınmak | to complain
+acquistare | satın almak (resmî) | to purchase
+difettoso | kusurlu, bozuk | defective
+la garanzia | garanti | warranty
+in attesa di | -i beklerken | awaiting
+il disagio | rahatsızlık, mağduriyet | inconvenience
+insoddisfatto | memnun olmayan | dissatisfied
+> Il prodotto [risulta|risulto|risultato] difettoso. | Ürün kusurlu çıktı.
+> Resto in [attesa|attento|aspettare] di una sua risposta. | Cevabınızı bekliyorum.
+> Ho acquistato questa lavatrice due mesi fa. | Bu çamaşır makinesini iki ay önce aldım.
+> È ancora in garanzia? | Hâlâ garantide mi?
+> Ci scusiamo per il disagio. | Verdiğimiz rahatsızlıktan dolayı özür dileriz.
+## Le faccio sapere
+! Resmî telefon ve görüşme kapanışları: **Le faccio sapere** (size bildiririm), **Rimaniamo d'accordo così** (böyle anlaştık), **Grazie del suo tempo**, **Le auguro una buona giornata**.
+Le faccio sapere | size bildiririm | I'll let you know
+rimanere d'accordo | anlaşmış olmak | to agree
+augurare | dilemek | to wish
+la conferma | onay | confirmation
+la pratica | dosya, işlem; pratik | paperwork; practice
+il funzionario | memur, yetkili | official
+rivolgersi a | başvurmak (birine) | to contact
+> Le [faccio|fa|farsi] sapere entro venerdì. | Size cumaya kadar bildiririm.
+> Deve [rivolgersi|rivolgere|si rivolge] all'ufficio al primo piano. | Birinci kattaki ofise başvurmanız gerekiyor.
+> La sua pratica è quasi pronta. | Dosyanız neredeyse hazır.
+> Le auguro una buona giornata. | Size iyi günler dilerim.
+> Aspetto la sua conferma. | Onayınızı bekliyorum.
+@ Bozuk telefon
+Cliente: Buongiorno. Senta, ho acquistato questo telefono la settimana scorsa e non si accende. | İyi günler. Bakın, bu telefonu geçen hafta aldım ve açılmıyor.
+Commesso: Mi faccia vedere. Ha lo scontrino? | Bir göreyim. Fişiniz var mı?
+Cliente: Eccolo. Vorrei il rimborso. | Buyurun. Para iadesi istiyorum.
+Commesso: Mi dispiace, signora, prima dobbiamo mandarlo in assistenza. | Üzgünüm hanımefendi, önce servise göndermemiz gerekiyor.
+Cliente: Quanto ci vorrebbe? | Ne kadar sürer?
+Commesso: Circa dieci giorni. Nel frattempo gliene presto un altro. | Yaklaşık on gün. Bu arada size başka bir tane ödünç veririm.
+Cliente: Va bene, mi sembra giusto. | Tamam, makul.
+Commesso: La chiamo appena è pronto. Ci scusi per il disagio. | Hazır olunca sizi ararım. Rahatsızlık için özür dileriz.
+? Müşteri ne istiyordu? | Para iadesi | Yeni telefon | İndirim
+? Tamir süresince ne olacak? | Başka telefon kullanacak | Telefonsuz kalacak | Parasını alacak
+
+# 35 | B1 | Daha önce olmuştu | Geçmişin öncesini anlatırsın
+## Avevo già mangiato
+! **Trapassato prossimo** = -mişti: **avevo / ero** + -ato: Quando sei arrivato, **avevo** già **mangiato** = sen geldiğinde yemiştim. Kurulum passato prossimo ile aynı, sadece yardımcı imperfetto.
+avevo mangiato | yemiştim | I had eaten
+era partito | gitmişti | he had left
+eravamo arrivati | varmıştık | we had arrived
+non avevo mai | hiç ...-memiştim | I had never
+il giorno prima | bir gün önce | the day before
+accadere | olmak, meydana gelmek | to happen
+la partenza | kalkış, hareket | departure
+> Quando sono arrivato, il treno [era partito|è partito|parte]. | Vardığımda tren kalkmıştı.
+> Non avevo mai [visto|vedere|vedevo] la neve prima. | Daha önce hiç kar görmemiştim.
+> Avevamo già mangiato quando ci hai chiamato. | Bizi aradığında yemiştik.
+> Era stanca perché non aveva dormito. | Uyumadığı için yorgundu.
+> Mi ha restituito il libro che gli avevo prestato. | Ona ödünç verdiğim kitabı geri verdi.
+## Siccome, perciò
+! Sebep: **siccome** hep **başta** (Siccome pioveva, sono rimasto), **perché** ortada. Sonuç: **perciò / quindi** (bu yüzden). Amaç: **per** + mastar.
+siccome | -dığı için, madem | since
+quindi | bu yüzden, dolayısıyla | so, therefore
+perciò | bu yüzden | therefore
+poiché | çünkü, -dığı için (yazı dili) | because
+a causa di | yüzünden | because of
+grazie a | sayesinde | thanks to
+la ragione | sebep; hak | reason
+> [Siccome|Perché|Quindi] pioveva, siamo rimasti a casa. | Yağmur yağdığı için evde kaldık.
+> Avevo perso le chiavi, [quindi|siccome|perché] ho chiamato mia sorella. | Anahtarlarımı kaybetmiştim, bu yüzden ablamı aradım.
+> Il volo è stato cancellato a causa della neve. | Uçuş kar yüzünden iptal edildi.
+> Ce l'ho fatta grazie a te. | Senin sayende başardım.
+> Era malato, perciò non è venuto. | Hastaydı, bu yüzden gelmedi.
+## In vacanza
+! Seyahat kelimeleri: **l'alloggio** (konaklama), **il volo** (uçuş), **perdersi** (kaybolmak), **fare il check-in**. Aksilik anlatırken trapassato çok işine yarar.
+il volo | uçuş | flight
+l'alloggio | konaklama | accommodation
+perdersi | kaybolmak | to get lost
+atterrare | inmek (uçak) | to land
+la dogana | gümrük | customs
+il bagaglio | bagaj | luggage
+il paesaggio | manzara | landscape
+> Ci eravamo [persi|perso|perduto]: il telefono non aveva batteria. | Kaybolmuştuk: telefonun şarjı yoktu.
+> Il volo era in ritardo e abbiamo perso la [coincidenza|dogana|valigia di]. | Uçuş gecikmişti ve aktarmayı kaçırdık.
+> Il paesaggio era indimenticabile. | Manzara unutulmazdı.
+> Avevamo prenotato un alloggio vicino al mare. | Denize yakın bir yer ayırtmıştık.
+> Il mio bagaglio non è arrivato. | Bagajım gelmedi.
+## Prima di, dopo aver
+! **prima di** + mastar = -meden önce: prima di **uscire**. **dopo aver(e)** + -ato = -dikten sonra: dopo **aver mangiato**, dopo **essere arrivato**. Özne aynı olmalı.
+prima di uscire | çıkmadan önce | before going out
+dopo aver mangiato | yedikten sonra | after eating
+controllare | kontrol etmek | to check
+in anticipo | vaktinden önce, erken | in advance
+abbracciare | sarılmak | to hug
+spegnersi | kapanmak, sönmek | to go off
+la partita | maç | match
+> [Prima di|Prima che|Prima] uscire, controlla il gas. | Çıkmadan önce gazı kontrol et.
+> Dopo [aver|avere stato|aveva] cenato, abbiamo guardato la partita. | Akşam yemeğinden sonra maçı izledik.
+> Dopo essere arrivata, mi ha chiamato. | Vardıktan sonra beni aradı.
+> Appena l'ho visto, l'ho abbracciato. | Onu görür görmez sarıldım.
+> Pensaci bene prima di decidere. | Karar vermeden önce iyi düşün.
+## Un malinteso
+! Yanlış anlaşılma anlatmak: **credevo che fosse** kalıbını şimdilik hazır ezberle: **Credevo che fosse chiuso** = kapalı sanıyordum. Alternatif: **Pensavo di** + mastar.
+il malinteso | yanlış anlaşılma | misunderstanding
+credevo che fosse | ... sanıyordum | I thought it was
+confondere | karıştırmak | to confuse
+fraintendere | yanlış anlamak | to misunderstand
+chiarire | açıklığa kavuşturmak | to clarify
+apposta | bilerek, kasten | on purpose
+la colpa | suç, kabahat | fault
+> Non l'ho fatto [apposta|a posto|posta]! | Bilerek yapmadım!
+> È stata [colpa|causa|ragione] mia, scusami. | Benim suçumdu, özür dilerim.
+> Ho confuso le date. | Tarihleri karıştırdım.
+> C'è stato un malinteso, vorrei chiarire. | Bir yanlış anlaşılma oldu, açıklığa kavuşturmak istiyorum.
+> Credevo che fosse chiuso! | Kapalı sanıyordum!
+@ Tatil faciası
+Roberta: Com'è andato il viaggio in Sardegna? | Sardinya yolculuğu nasıl geçti?
+Serkan: Un disastro! Quando siamo arrivati in aeroporto, avevamo dimenticato i documenti a casa. | Felaket! Havaalanına vardığımızda kimlikleri evde unutmuştuk.
+Roberta: No! Avete perso il volo? | Hayır! Uçağı kaçırdınız mı?
+Serkan: Sì, quindi abbiamo preso la nave. Dopo dieci ore, l'albergo non trovava la prenotazione. | Evet, bu yüzden gemiye bindik. On saat sonra otel rezervasyonu bulamıyordu.
+Roberta: Ma non avevi prenotato? | Ama yer ayırtmamış mıydın?
+Serkan: Avevo confuso i mesi: avevo prenotato per luglio, non per giugno! | Ayları karıştırmışım: haziran değil temmuz için ayırtmışım!
+Roberta: E cosa avete fatto? | Ne yaptınız?
+Serkan: Abbiamo dormito in macchina. Però il mare era bellissimo! | Arabada uyuduk. Ama deniz çok güzeldi!
+? Uçağı neden kaçırdılar? | Kimlikleri unuttular | Trafik vardı | Uyuyakaldılar
+? Otelde sorun neydi? | Yanlış ay için rezervasyon | Otel doluydu | Otel kapalıydı

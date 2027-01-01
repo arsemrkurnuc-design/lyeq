@@ -1,0 +1,414 @@
+# 16 | A2 | Bir yolculuk hikâyesi | Geçmişte olanları sırayla anlatırsın
+## Essere o avere?
+! Geçmişte hangi yardımcı? **Essere**: hareket (andare, venire, partire), durum (restare, nascere) ve mi/ti/si'li fiiller. **Avere**: nesnesi olan her şey (ho mangiato **la pizza**).
+salire | binmek, çıkmak | to go up
+scendere | inmek | to go down
+cadere | düşmek | to fall
+diventare | olmak, -e dönüşmek | to become
+camminare | yürümek | to walk
+la valigia | bavul | suitcase
+il biglietto | bilet | ticket
+> Siamo [saliti|salito|salire] sul treno alle nove. | Trene dokuzda bindik.
+> Marta [è|ha|sta] caduta dalle scale. | Marta merdivenden düştü.
+> Abbiamo camminato tutto il giorno. | Bütün gün yürüdük.
+> È diventato famoso. | Ünlü oldu.
+> Ho comprato due biglietti per Napoli. | Napoli'ye iki bilet aldım.
+## Partire in treno
+! İstasyon kelimeleri: **binario** (peron), **in ritardo** (rötarlı), **andata e ritorno** (gidiş dönüş), **cambiare** (aktarma yapmak). Kâğıt bileti binmeden okutmak gerekir: **convalidare**.
+il binario | peron, ray | platform
+in ritardo | geç, rötarlı | late
+andata e ritorno | gidiş dönüş | round trip
+cambiare | değiştirmek, aktarma yapmak | to change
+il posto | yer, koltuk | seat, place
+la coincidenza | aktarma, tesadüf | connection
+il passeggero | yolcu | passenger
+> Un biglietto di [andata e ritorno|andare e tornare|andato e tornato] per Firenze. | Floransa'ya gidiş dönüş bir bilet.
+> Il treno parte dal [binario|biglietto|posto] sei. | Tren altıncı perondan kalkıyor.
+> Il treno è in ritardo di venti minuti. | Tren yirmi dakika rötarlı.
+> Devo cambiare a Bologna? | Bologna'da aktarma yapmam gerekiyor mu?
+> È libero questo posto? | Bu yer boş mu?
+## Aperto, chiuso, rotto
+! Düzensizlerin devamı: aprire → **aperto**, chiudere → **chiuso**, rompere → **rotto**, mettere → **messo**, perdere → **perso**, spendere → **speso**, rimanere → **rimasto**.
+ho aperto | açtım | I opened
+ho chiuso | kapattım | I closed
+ho messo | koydum, giydim | I put
+ho speso | harcadım | I spent
+si è rotto | bozuldu, kırıldı | it broke
+ho deciso | karar verdim | I decided
+la tasca | cep | pocket
+> Chi ha [aperto|aprito|apre] la finestra? | Pencereyi kim açtı?
+> Il telefono si è [rotto|romputo|rotta]. | Telefon bozuldu.
+> Dove hai messo le chiavi? | Anahtarları nereye koydun?
+> Abbiamo speso troppo in vacanza. | Tatilde çok harcadık.
+> Ho deciso di restare a casa. | Evde kalmaya karar verdim.
+## Già, appena, non ancora
+! Bu kelimeler iki parçanın **ortasına** girer: ho **già** mangiato, ho **appena** finito (yeni bitirdim), **non** ho **ancora** deciso.
+appena | yeni, az önce | just
+il messaggio | mesaj | message
+rispondere | cevap vermek | to answer
+ho risposto | cevap verdim | I answered
+mandare | göndermek | to send
+ricevere | almak (mesaj, hediye) | to receive
+il regalo | hediye | gift
+> Ho [appena|ancora|mai] finito di mangiare. | Yemeyi yeni bitirdim.
+> Non ha [ancora|già|appena] risposto. | Henüz cevap vermedi.
+> Hai già mandato il messaggio? | Mesajı gönderdin mi?
+> Ho ricevuto un regalo bellissimo. | Çok güzel bir hediye aldım.
+> Non ho mai visto la neve. | Hiç kar görmedim.
+## Che giornata!
+! Ünlem için **Che + isim/sıfat**: Che giornata! (ne gündü), Che bello! Hikâyeyi bağlayanlar: **all'inizio**, **a un certo punto**, **per fortuna**, **così**.
+all'inizio | başta | at first
+a un certo punto | bir ara, bir noktada | at some point
+per fortuna | neyse ki | luckily
+così | böylece, böyle | so
+la giornata | gün (boyu) | day
+improvvisamente | aniden | suddenly
+la storia | hikâye, tarih | story
+> [Per fortuna|Per forza|Purtroppo] ho trovato il portafoglio! | Neyse ki cüzdanı buldum!
+> A un certo punto il treno si è fermato. | Bir ara tren durdu.
+> [Che|Come|Quale] giornata! Sono stanchissimo. | Ne gündü ama! Çok yorgunum.
+> All'inizio avevo paura, poi mi sono divertita. | Başta korkuyordum, sonra eğlendim.
+> Ha iniziato a piovere, così siamo tornati. | Yağmur başladı, biz de döndük.
+@ Yanlış tren
+Irem: Non sai cosa è successo ieri! | Dün ne oldu bilemezsin!
+Davide: Racconta! | Anlat!
+Irem: Sono salita sul treno per Genova, ma era quello per Torino. | Cenova trenine bindim, ama o Torino treniymiş.
+Davide: No! E cosa hai fatto? | Hayır! Ne yaptın?
+Irem: Sono scesa alla prima stazione e ho aspettato un'ora. | İlk istasyonda indim ve bir saat bekledim.
+Davide: E la valigia? | Ya bavul?
+Irem: L'ho dimenticata sul treno! Per fortuna un signore mi ha chiamata. | Trende unuttum! Neyse ki bir bey beni aradı.
+Davide: Che giornata! | Ne gündü ama!
+? Irem nereye gitmek istiyordu? | Cenova | Torino | Roma
+? Trende ne unuttu? | Bavulunu | Biletini | Telefonunu
+
+# 17 | A2 | Onu, onları | Tekrar etmeden konuşursun
+## Lo, la
+! "Onu" = erkek kelime için **lo**, dişi için **la**. Fiilden **önce** gelir: La pizza? **La** mangio. Türkçede nesneyi söylemeden geçebilirsin, İtalyancada bu kelime şart.
+lo | onu (erkek) | him, it
+la conosco | onu (dişi) tanıyorum | I know her
+trovare | bulmak | to find
+cercare | aramak | to look for
+portare | getirmek, götürmek, taşımak | to bring
+usare | kullanmak | to use
+il portafoglio | cüzdan | wallet
+> Il libro? [Lo|La|Li] leggo stasera. | Kitap mı? Onu bu akşam okurum.
+> La borsa? Non [la|lo|le] trovo. | Çanta mı? Bulamıyorum.
+> Conosci Giulia? - Sì, la conosco bene. | Giulia'yı tanıyor musun? - Evet, iyi tanıyorum.
+> Cerco il portafoglio ma non lo vedo. | Cüzdanı arıyorum ama görmüyorum.
+> Chi porta il vino? - Lo porto io. | Şarabı kim getiriyor? - Ben getiriyorum.
+## Li, le
+! "Onları" = **li** (erkek), **le** (dişi). Le chiavi? **Le** ho io. I biglietti? **Li** compro domani.
+li | onları (erkek) | them
+le prendo | onları (dişi) alıyorum | I take them
+gli occhiali | gözlük | glasses
+le foto | fotoğraflar | photos
+buttare | atmak (çöpe) | to throw away
+invitare | davet etmek | to invite
+tutti | herkes, hepsi | everyone, all
+> Gli occhiali? [Li|Le|Lo] hai in testa! | Gözlük mü? Kafanda!
+> Le foto sono belle, [le|li|la] mandi anche a me? | Fotoğraflar güzel, bana da gönderir misin?
+> I vicini? Li invitiamo tutti. | Komşular mı? Hepsini davet ediyoruz.
+> Queste scarpe sono vecchie, le butto. | Bu ayakkabılar eski, atıyorum.
+> Dove metto i piatti? - Li metti qui. | Tabakları nereye koyayım? - Buraya koy.
+## Mi, ti, ci, vi
+! "Beni, seni, bizi, sizi": **mi** chiami? **ti** sento, **ci** vede, **vi** aspetto. Hepsi yine fiilden önce.
+chiamare | aramak, çağırmak | to call
+sentire | duymak, hissetmek | to hear
+accompagnare | eşlik etmek, bırakmak | to accompany
+salutare | selamlaşmak, vedalaşmak | to greet
+il vicino | komşu | neighbor
+fuori | dışarı, dışarıda | outside
+dentro | içeri, içeride | inside
+> [Ti|Mi|Lo] chiamo dopo, va bene? | Seni sonra ararım, olur mu?
+> Non [mi|ti|me] senti? | Beni duymuyor musun?
+> Ci accompagni alla stazione? | Bizi istasyona bırakır mısın?
+> Vi aspettiamo fuori. | Sizi dışarıda bekliyoruz.
+> Il mio vicino non mi saluta mai. | Komşum bana hiç selam vermez.
+## Voglio vederlo
+! Mastarla birlikte kelime sona yapışır ve mastarın son **e**'si düşer: veder**lo**, comprar**la**, chiamar**ti**. Başa da gelebilir: **lo** voglio vedere.
+provare | denemek | to try
+dimenticare | unutmak | to forget
+ricordare | hatırlamak | to remember
+spegnere | kapatmak, söndürmek | to turn off
+accendere | açmak, yakmak | to turn on
+la spazzatura | çöp | trash
+il rumore | gürültü, ses | noise
+> È una bella giacca, vuoi [provarla|provarlo|la provare]? | Güzel bir ceket, denemek ister misin?
+> Devo [chiamarlo|chiamarelo|lo chiamare] subito. | Onu hemen aramam lazım.
+> Puoi spegnere la luce? | Işığı kapatabilir misin?
+> La spazzatura? Devo buttarla. | Çöp mü? Atmam lazım.
+> Ho un esame e non voglio dimenticarlo. | Sınavım var ve unutmak istemiyorum.
+## L'ho vista
+! Geçmişte **lo / la** kısalır: **l'**ho. Ve son harf nesneye uyar: l'ho vist**o** (onu, erkek), l'ho vist**a** (onu, kadın), **li** ho vist**i**, **le** ho vist**e**.
+l'ho visto | onu gördüm (erkek)
+l'ho vista | onu gördüm (kadın)
+li ho comprati | onları aldım
+pagato | ödenmiş, ödedi | paid
+la bolletta | fatura (elektrik, su) | bill
+il pacco | paket, kargo | package
+consegnare | teslim etmek | to deliver
+> Anna? L'ho [vista|visto|visti] ieri. | Anna mı? Onu dün gördüm.
+> I biglietti? Li ho già [comprati|comprato|comprate]. | Biletler mi? Çoktan aldım.
+> La bolletta? L'ho pagata lunedì. | Fatura mı? Pazartesi ödedim.
+> Hanno consegnato il pacco? | Kargoyu teslim ettiler mi?
+> Le chiavi? Le ho lasciate in macchina. | Anahtarlar mı? Arabada bıraktım.
+@ Anahtar nerede?
+Fabio: Hai visto le chiavi? Non le trovo. | Anahtarları gördün mü? Bulamıyorum.
+Ayla: Le hai messe in tasca? | Cebine mi koydun?
+Fabio: No, le ho cercate. E il portafoglio? | Hayır, baktım. Ya cüzdan?
+Ayla: L'ho visto in cucina, accanto al pane. | Onu mutfakta gördüm, ekmeğin yanında.
+Fabio: Eccolo! Ma le chiavi? | İşte! Ama anahtarlar?
+Ayla: Fabio... le hai in mano. | Fabio... elinde.
+Fabio: Ah. Andiamo, siamo in ritardo! | Ha. Gidelim, geç kaldık!
+? Cüzdan neredeydi? | Mutfakta | Cebinde | Arabada
+? Anahtarlar neredeydi? | Fabio'nun elinde | Çantada | Kapıda
+
+# 18 | A2 | Alışverişte | Kıyafet dener, beden ve fiyat konuşursun
+## Questo o quello?
+! **quello** isimden önce gelince "il/lo/la" gibi değişir: **quel** libro, **quello** zaino, **quella** borsa, **quei** libri, **quegli** stivali, **quelle** scarpe.
+quel | şu, o (erkek kelime önünde) | that
+quei | şunlar, o ... (erkek çoğul) | those
+quegli stivali | şu çizmeler | those boots
+la maglietta | tişört | T-shirt
+i pantaloni | pantolon | trousers
+la camicia | gömlek | shirt
+il vestito | elbise, takım | dress, suit
+> Mi piace [quel|quello|quei] vestito nero. | Şu siyah elbiseyi beğendim.
+> Quanto costano [quegli|quei|quelle] stivali? | Şu çizmeler ne kadar?
+> Quella camicia è troppo cara. | Şu gömlek çok pahalı.
+> Vorrei provare quei pantaloni. | Şu pantolonu denemek istiyorum.
+> Questa maglietta costa meno di quella. | Bu tişört şundan daha ucuz.
+## La taglia
+! Giysi bedeni **taglia**, ayakkabı numarası **numero**. "Bana oluyor, yakışıyor": **mi sta bene** (tek), **mi stanno bene** (çok: pantaloni, scarpe).
+la taglia | beden | size
+mi sta bene | bana yakışıyor | it suits me
+stretto | dar | tight
+largo | bol, geniş | wide, loose
+comodo | rahat | comfortable
+il camerino | soyunma kabini | fitting room
+lo sconto | indirim | discount
+> Che [taglia|numero|misura di] porta? - Una media. | Kaç beden giyiyorsunuz? - Medium.
+> Questi pantaloni sono [stretti|stretto|strette]. | Bu pantolon dar.
+> Dov'è il camerino? | Kabin nerede?
+> Ti sta benissimo! | Sana çok yakıştı!
+> C'è uno sconto del venti per cento. | Yüzde yirmi indirim var.
+## Bellissimo!
+! **-issimo** = çok çok: bello → bell**issimo**, caro → car**issimo**. Son harf yine uyar: la borsa è bellissim**a**. Zaten güçlü kelimelere (ottimo, pessimo) eklenmez.
+bellissimo | çok güzel | very beautiful
+ottimo | mükemmel | excellent
+pessimo | berbat | terrible
+economico | ucuz | cheap
+la qualità | kalite | quality
+il negozio | dükkân, mağaza | shop
+elegante | şık, zarif | elegant
+> Queste scarpe sono [comodissime|comodissimo|comodissima]. | Bu ayakkabılar çok rahat.
+> La qualità è [ottima|ottimo|ottimissima]. | Kalite mükemmel.
+> È un negozio economico ma carino. | Ucuz ama hoş bir mağaza.
+> Il servizio è stato pessimo. | Hizmet berbattı.
+> Sei elegantissima stasera! | Bu akşam çok şıksın!
+## Più caro di
+! Karşılaştırma: **più ... di** = -den daha: Roma è più grande **di** Siena. İki eylem ya da iki sıfat karşılaştırırken **di** değil **che**: è più comodo **che** bello.
+più ... di | -den daha | more than
+meno ... di | -den daha az | less than
+rispetto a | -e göre, kıyasla | compared to
+uguale | aynı, eşit | same
+diverso | farklı | different
+il prezzo | fiyat | price
+migliore | daha iyi, en iyi | better, best
+> Milano è più cara [di|che|come] Napoli. | Milano Napoli'den daha pahalı.
+> È più economico [che|di|come] bello. | Güzelden çok ucuz.
+> Il mio telefono è uguale al tuo. | Telefonum seninkiyle aynı.
+> Questo è il prezzo migliore. | Bu en iyi fiyat.
+> Sono alto come mio padre. | Babam kadar uzunum.
+## Posso cambiarlo?
+! Değişim ve iade: **cambiare** (değiştirmek), **restituire** (iade etmek), **il rimborso** (para iadesi). Fiş sorulur: **Ha lo scontrino?** İndirim dönemi: **i saldi**.
+restituire | iade etmek | to return
+il rimborso | para iadesi | refund
+i saldi | indirim (dönemi) | sales
+funzionare | çalışmak (alet) | to work
+entro | içinde, -e kadar | within
+la misura | ölçü, beden | measure, size
+il commesso | satıcı, tezgâhtar | shop assistant
+> Vorrei [cambiare|cambio|cambiato] questa maglietta. | Bu tişörtü değiştirmek istiyorum.
+> Può restituirlo [entro|dentro|dopo di] trenta giorni. | Otuz gün içinde iade edebilirsiniz.
+> Non funziona, vorrei un rimborso. | Çalışmıyor, para iadesi istiyorum.
+> Durante i saldi non facciamo cambi. | İndirim döneminde değişim yapmıyoruz.
+> Avete una misura più grande? | Daha büyük bedeni var mı?
+@ Mağazada
+Commessa: Buongiorno, posso aiutarla? | Günaydın, yardımcı olabilir miyim?
+Ozan: Sì, vorrei provare quei pantaloni neri. | Evet, şu siyah pantolonu denemek istiyorum.
+Commessa: Che taglia? | Kaç beden?
+Ozan: La quarantotto. | Kırk sekiz.
+Commessa: Ecco. Il camerino è in fondo. | Buyurun. Kabin en sonda.
+Ozan: Sono un po' stretti. Avete una taglia più grande? | Biraz dar. Daha büyük bedeni var mı?
+Commessa: Certo, e c'è lo sconto del trenta per cento. | Tabii, üstelik yüzde otuz indirim var.
+Ozan: Perfetto, li prendo. | Harika, alıyorum.
+? Pantolonun sorunu neydi? | Dardı | Boldu | Pahalıydı
+? Ozan sonunda ne yaptı? | Aldı | Almadı | İade etti
+
+# 19 | A2 | Vücut ve sağlık | Doktora derdini anlatırsın
+## Mi fa male la testa
+! "Başım ağrıyor" = **Mi fa male la testa** ("baş bana kötü yapıyor"). Çoğulda **mi fanno male**: mi fanno male i piedi.
+la testa | baş | head
+la gamba | bacak | leg
+il braccio | kol | arm
+il piede | ayak | foot
+la schiena | sırt | back
+la pancia | karın | belly
+il ginocchio | diz | knee
+> Mi [fa|fanno|faccio] male la testa. | Başım ağrıyor.
+> Mi [fanno|fa|sono] male i piedi. | Ayaklarım ağrıyor.
+> Ho mal di schiena. | Sırtım ağrıyor.
+> Ti fa male il ginocchio? | Dizin mi ağrıyor?
+> Si è rotto un braccio. | Kolunu kırdı.
+## Ho la febbre
+! Hastalıklar **avere** ile: ho **la** febbre (ateşim var), ho **la** tosse, ho **il** raffreddore. "Ne zamandır?" sorusuna **da** ile cevap: **da** tre giorni (ve fiil şimdiki zaman).
+la febbre | ateş | fever
+la tosse | öksürük | cough
+il raffreddore | nezle | cold
+malato | hasta | sick
+da quando | ne zamandan beri | since when
+la gola | boğaz | throat
+grave | ciddi, ağır | serious
+> Ho la febbre [da|per|di] due giorni. | İki gündür ateşim var.
+> [Ho|Sono|Sto] la tosse. | Öksürüğüm var.
+> Mia figlia è malata, non va a scuola. | Kızım hasta, okula gitmiyor.
+> Da quando ha mal di gola? | Ne zamandır boğazınız ağrıyor?
+> Non è grave, è solo un raffreddore. | Ciddi değil, sadece nezle.
+## Dal medico
+! İtalya'da aile hekimi: **il medico di base**. İlaç için **la ricetta** (reçete) gerekir; aynı kelime "yemek tarifi" de demek. Acil: **il pronto soccorso**.
+la ricetta | reçete; yemek tarifi | prescription; recipe
+il medico di base | aile hekimi | family doctor
+il pronto soccorso | acil servis | emergency room
+la visita | muayene, ziyaret | visit
+la tessera sanitaria | sağlık kartı | health card
+prenotare | randevu almak, yer ayırtmak | to book
+respirare | nefes almak | to breathe
+> Vorrei [prenotare|prenoto|prenotato] una visita. | Muayene randevusu almak istiyorum.
+> Serve la [ricetta|visita|febbre] per questa medicina? | Bu ilaç için reçete gerekiyor mu?
+> Ha la tessera sanitaria? | Sağlık kartınız var mı?
+> Respiri profondamente. | Derin nefes alın.
+> L'hanno portato al pronto soccorso. | Onu acile götürdüler.
+## In farmacia
+! Kullanım: **una compressa** (tablet) **due volte al giorno**, **prima dei pasti** / **dopo i pasti** (yemekten önce / sonra). "Günde" = **al giorno**.
+la farmacia | eczane | pharmacy
+la medicina | ilaç | medicine
+la compressa | tablet, hap | tablet
+al giorno | günde | per day
+il pasto | öğün, yemek | meal
+allergico | alerjik | allergic
+il dolore | ağrı, acı | pain
+> Una compressa due volte [al|in|del] giorno. | Günde iki kez bir tablet.
+> Sono [allergico|allergia|allergici] alla penicillina. | Penisiline alerjim var.
+> Prenda questa medicina dopo i pasti. | Bu ilacı yemeklerden sonra alın.
+> Ha qualcosa per il mal di testa? | Baş ağrısı için bir şeyiniz var mı?
+> Il dolore è passato. | Ağrı geçti.
+## Devi riposare
+! Tavsiye: **dovresti** = -malısın (yumuşak), **è meglio** + mastar = -sen daha iyi: **È meglio restare a letto**. Geçmiş olsun = **Guarisci presto** / **In bocca al lupo** (bol şans).
+dovresti | (yapsan iyi olur) -malısın | you should
+è meglio | daha iyi olur | it's better
+bere | içmek | to drink
+fumare | sigara içmek | to smoke
+evitare | kaçınmak | to avoid
+guarire | iyileşmek | to recover
+in bocca al lupo | bol şans | good luck
+> [Dovresti|Dovrei|Deve] bere più acqua. | Daha çok su içmelisin.
+> È meglio [restare|resti|restato] a letto. | Yatakta kalmak daha iyi.
+> Ho smesso di fumare. | Sigarayı bıraktım.
+> Evita il caffè per qualche giorno. | Birkaç gün kahveden kaçın.
+> In bocca al lupo! - Crepi! | Bol şans! - Sağ ol!
+@ Muayenede
+Dottoressa: Buongiorno, che problema c'è? | Günaydın, şikâyetiniz nedir?
+Kemal: Mi fa male la gola e ho la tosse. | Boğazım ağrıyor ve öksürüğüm var.
+Dottoressa: Da quanto tempo? | Ne zamandır?
+Kemal: Da tre giorni. Ieri ho avuto anche la febbre. | Üç gündür. Dün ateşim de çıktı.
+Dottoressa: È allergico a qualche medicina? | Bir ilaca alerjiniz var mı?
+Kemal: No, a niente. | Hayır, hiçbirine.
+Dottoressa: Bene. Prenda queste compresse tre volte al giorno, dopo i pasti. | Güzel. Bu tabletleri günde üç kez, yemeklerden sonra alın.
+Kemal: Posso andare al lavoro? | İşe gidebilir miyim?
+Dottoressa: No, è meglio riposare due giorni. | Hayır, iki gün dinlenmek daha iyi.
+? Kemal tabletleri ne zaman alacak? | Yemeklerden sonra | Yemeklerden önce | Yatmadan önce
+? Ne kadar dinlenecek? | İki gün | Üç gün | Bir hafta
+
+# 20 | A2 | Gelecek | Plan yapar, söz verirsin
+## Domani lavorerò
+! Gelecek zaman tek kelimedir: **-erò, -erai, -erà, -eremo, -erete, -eranno**. -are fiillerinde a, e olur: lavor**e**rò. Son hecede vurgu var: lavore**RÒ**.
+lavorerò | çalışacağım | I will work
+partiremo | yola çıkacağız | we will leave
+finirà | bitecek | it will finish
+il futuro | gelecek | future
+promettere | söz vermek | to promise
+presto o tardi | er ya da geç | sooner or later
+l'anno prossimo | gelecek yıl | next year
+> Domani [lavorerò|lavorarò|lavorero] fino a tardi. | Yarın geç saate kadar çalışacağım.
+> L'anno prossimo [partiremo|partiamo fa|partirete] per il Giappone. | Gelecek yıl Japonya'ya gideceğiz.
+> Ti prometto che ti scriverò. | Sana yazacağıma söz veriyorum.
+> Il film finirà alle undici. | Film on birde bitecek.
+> Presto o tardi capirai. | Er ya da geç anlayacaksın.
+## Sarò, avrò, farò
+! En sıklar düzensiz: essere → **sarò**, avere → **avrò**, fare → **farò**, andare → **andrò**, venire → **verrò**, potere → **potrò**, dovere → **dovrò**, vedere → **vedrò**.
+sarò | olacağım | I will be
+avrò | (bende) olacak | I will have
+farò | yapacağım | I will do
+andrò | gideceğim | I will go
+verrò | geleceğim | I will come
+potrò | -ebileceğim | I will be able to
+il progetto | proje, plan | project, plan
+> Domani [sarò|essero|sono stato] a Milano. | Yarın Milano'da olacağım.
+> Quando [verrai|venirai|vieni stato] a trovarmi? | Beni ziyarete ne zaman geleceksin?
+> Che cosa farai dopo la scuola? | Okuldan sonra ne yapacaksın?
+> Andremo al mare se farà bello. | Hava güzel olursa denize gideceğiz.
+> Non potrò venire alla riunione. | Toplantıya gelemeyeceğim.
+## Sarà a casa
+! Gelecek zaman tahmin için de kullanılır: **Sarà** a casa = herhalde evdedir. **Avrà** trent'anni = otuz yaşlarında vardır. Türkçedeki "-dir herhalde" gibi.
+probabilmente | muhtemelen | probably
+il tempo | zaman; hava | time; weather
+mancare | eksik olmak, özlenmek | to be missing
+qualcuno | biri, birisi | someone
+bussare | kapıyı çalmak | to knock
+strano | garip, tuhaf | strange
+sicuro | emin, güvenli | sure, safe
+> Dov'è Luca? - [Sarà|È stato|Era stato] al lavoro. | Luca nerede? - İştedir herhalde.
+> Quanti anni ha? - [Avrà|Ha avuto|Aveva] quarant'anni. | Kaç yaşında? - Kırk vardır.
+> Qualcuno bussa: sarà il vicino. | Biri kapıyı çalıyor: komşudur.
+> Non sono sicuro, probabilmente pioverà. | Emin değilim, muhtemelen yağmur yağacak.
+> È strano, non risponde. | Garip, cevap vermiyor.
+## Se avrò tempo
+! Şart: **se + gelecek, gelecek**: Se **avrò** tempo, **verrò**. Konuşmada şimdiki zaman da olur: Se **ho** tempo, **vengo**. Türkçedeki -sa / -se.
+se | eğer, -sa / -se | if
+il permesso di soggiorno | oturma izni | residence permit
+trasferirsi | taşınmak | to move
+guadagnare | kazanmak (para) | to earn
+risparmiare | biriktirmek, tasarruf etmek | to save
+appena possibile | mümkün olan en kısa zamanda | as soon as possible
+cambiare idea | fikir değiştirmek | to change one's mind
+> [Se|Quando mai|Perché] avrò tempo, ti chiamerò. | Vaktim olursa seni ararım.
+> Se [pioverà|piovera|è piovuto], resteremo a casa. | Yağmur yağarsa evde kalırız.
+> Ci trasferiremo in una casa più grande. | Daha büyük bir eve taşınacağız.
+> Se guadagno abbastanza, compro una macchina. | Yeterince kazanırsam araba alırım.
+> Risponderò appena possibile. | Mümkün olan en kısa zamanda cevaplayacağım.
+## Sto per uscire
+! **stare per + mastar** = -mek üzere olmak: **Sto per uscire** = çıkmak üzereyim. **stare + -ando / -endo** = şu anda: **Sto mangiando** = yiyorum (İngilizcedeki "I'm eating").
+sto per | -mek üzereyim | I'm about to
+sto mangiando | (şu an) yiyorum | I'm eating
+sta dormendo | (şu an) uyuyor | he's sleeping
+in questo momento | şu anda | right now
+squillare | (telefon) çalmak | to ring
+la notizia | haber | news
+bollire | kaynamak | to boil
+> [Sto|Sono|Ho] per uscire, ti chiamo dopo. | Çıkmak üzereyim, seni sonra ararım.
+> Cosa stai [facendo|fando|fare]? | Ne yapıyorsun?
+> Il bambino sta dormendo, parla piano. | Bebek uyuyor, sessiz konuş.
+> Il treno sta per partire! | Tren kalkmak üzere!
+> In questo momento stiamo mangiando. | Şu anda yemek yiyoruz.
+@ Yeni yıl kararları
+Elena: Quali sono i tuoi progetti per l'anno prossimo? | Gelecek yıl için planların neler?
+Arda: Farò più sport e risparmierò un po' di soldi. | Daha çok spor yapacağım ve biraz para biriktireceğim.
+Elena: Lo dici ogni anno! | Bunu her yıl söylüyorsun!
+Arda: Ma quest'anno sarà diverso. E tu? | Ama bu yıl farklı olacak. Ya sen?
+Elena: Mi trasferirò a Torino, se troverò lavoro. | İş bulursam Torino'ya taşınacağım.
+Arda: Davvero? Verrò a trovarti! | Gerçekten mi? Seni ziyarete gelirim!
+Elena: Promesso? | Söz mü?
+Arda: Promesso. Scusa, sta squillando il telefono. | Söz. Pardon, telefon çalıyor.
+? Elena neye bağlı olarak taşınacak? | İş bulmasına | Para biriktirmesine | Arda'nın gelmesine
+? Arda ne yapmaya karar verdi? | Spor yapıp para biriktirmeye | Torino'ya taşınmaya | İş değiştirmeye

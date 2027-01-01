@@ -1,0 +1,414 @@
+# 21 | A2 | Ev arıyorum | Kiralık ev bulur, sözleşme konuşursun
+## Affittasi
+! İlanlarda kısaltmalar çok: **bilocale** (1+1), **monolocale** (stüdyo), **arredato** (eşyalı), **spese incluse** (masraflar dahil). **affittare** hem kiralamak hem kiraya vermek demek.
+affittare | kiralamak, kiraya vermek | to rent
+l'affitto | kira | rent
+il bilocale | 1+1 daire | two-room flat
+arredato | eşyalı | furnished
+le spese | masraflar, aidat | expenses
+l'annuncio | ilan | ad
+il piano | kat; plan | floor; plan
+> Cerco un bilocale [arredato|arredata|arredare] in centro. | Merkezde eşyalı 1+1 arıyorum.
+> L'affitto è di settecento euro al mese. | Kira ayda yedi yüz avro.
+> Le spese sono [incluse|inclusi|incluso]? | Masraflar dahil mi?
+> L'appartamento è al terzo piano senza ascensore. | Daire üçüncü katta, asansörsüz.
+> Ho letto il suo annuncio su internet. | İlanınızı internette okudum.
+## Nella casa, sul tavolo
+! Edat + the birleşir: in + il = **nel**, su + il = **sul**, da + il = **dal**, a + il = **al**, di + il = **del**. Dişide çift l: **nella, sulla, dalla, alla, della**.
+nel | içinde (erkek kelime) | in the
+nella | içinde (dişi kelime) | in the
+sul | üstünde (erkek kelime) | on the
+il frigorifero | buzdolabı | fridge
+l'armadio | dolap | wardrobe
+la parete | duvar | wall
+il pavimento | yer, zemin | floor
+> Il latte è [nel|nella|in] frigorifero. | Süt buzdolabında.
+> I vestiti sono [nell'|nel |nella ]armadio. | Giysiler dolapta.
+> C'è un gatto sul tavolo! | Masanın üstünde bir kedi var!
+> Sulla parete c'è una foto della famiglia. | Duvarda ailenin bir fotoğrafı var.
+> Ho dormito sul pavimento. | Yerde uyudum.
+## Il contratto
+! Ev sahibi = **il proprietario**, **il padrone di casa**. Kontrat için istenenler: **il codice fiscale** (vergi numarası), **la caparra** (depozito), gelir belgesi: **la busta paga** (maaş bordrosu).
+il contratto | sözleşme | contract
+il proprietario | ev sahibi, mal sahibi | owner
+la caparra | depozito | deposit
+il codice fiscale | vergi numarası | tax code
+firmare | imzalamak | to sign
+l'inquilino | kiracı | tenant
+la busta paga | maaş bordrosu | payslip
+> Prima di [firmare|firmo|firmando], legga il contratto. | İmzalamadan önce sözleşmeyi okuyun.
+> La [caparra|ricetta|cassa] è di due mesi. | Depozito iki aylık.
+> Il proprietario chiede la busta paga. | Ev sahibi maaş bordrosu istiyor.
+> Qual è il suo codice fiscale? | Vergi numaranız nedir?
+> Gli inquilini precedenti sono partiti. | Önceki kiracılar gitti.
+## Si può fumare?
+! **si + fiil** = genel, kişisiz: **Si può** fumare? (sigara içilebilir mi?), Qui **si parla** inglese, **si mangia** bene (iyi yenir). Türkçedeki "-ilir" hâli.
+si può | -ebilir, yapılabilir | one can
+si deve | yapılması gerekir | one must
+vietato | yasak | forbidden
+la regola | kural | rule
+il condominio | apartman, site | apartment building
+l'ascensore | asansör | elevator
+disturbare | rahatsız etmek | to disturb
+> Qui non [si può|può|si possono] parcheggiare. | Buraya park edilmez.
+> In Italia [si mangia|mangiano si|si mangiano] bene. | İtalya'da iyi yemek yenir.
+> È vietato fumare in ascensore. | Asansörde sigara içmek yasak.
+> Quali sono le regole del condominio? | Apartmanın kuralları neler?
+> Come si dice in italiano? | İtalyancada nasıl denir?
+## Si è rotto il rubinetto
+! Arıza bildirirken: **non funziona** (çalışmıyor), **si è rotto** (bozuldu), **perde acqua** (su kaçırıyor). Usta: **l'idraulico** (tesisatçı), **l'elettricista**.
+il rubinetto | musluk | tap
+l'idraulico | tesisatçı | plumber
+riparare | tamir etmek | to repair
+il riscaldamento | ısıtma, kalorifer | heating
+la lavatrice | çamaşır makinesi | washing machine
+il guasto | arıza | fault
+urgente | acil | urgent
+> Il riscaldamento non [funziona|lavora|fa]. | Kalorifer çalışmıyor.
+> Si è [rotta|rotto|rotte] la lavatrice. | Çamaşır makinesi bozuldu.
+> Il rubinetto perde acqua. | Musluk su kaçırıyor.
+> È urgente, può mandare un idraulico? | Acil, bir tesisatçı gönderebilir misiniz?
+> Chi paga per riparare il guasto? | Arızanın tamirini kim ödüyor?
+@ Daireyi görmek
+Proprietaria: Prego, entri. L'appartamento è al secondo piano. | Buyurun, girin. Daire ikinci katta.
+Seda: È luminoso! È già arredato? | Aydınlıkmış! Eşyalı mı?
+Proprietaria: Sì, c'è tutto: frigorifero, lavatrice, letto. | Evet, her şey var: buzdolabı, çamaşır makinesi, yatak.
+Seda: Quant'è l'affitto? | Kira ne kadar?
+Proprietaria: Seicentocinquanta, spese incluse. | Altı yüz elli, masraflar dahil.
+Seda: E la caparra? | Ya depozito?
+Proprietaria: Due mesi. Mi servono il codice fiscale e la busta paga. | İki aylık. Vergi numaranız ve maaş bordronuz lazım.
+Seda: Va bene. Si possono tenere animali? | Tamam. Hayvan beslenebilir mi?
+Proprietaria: Un gatto sì, un cane purtroppo no. | Kedi olur, köpek maalesef olmaz.
+? Kiraya ne dahil? | Masraflar | Depozito | Hiçbir şey
+? Hangi hayvan olabilir? | Kedi | Köpek | İkisi de
+
+# 22 | A2 | Ona söyle | İstek ve talimat verirsin
+## Gli dico, le dico
+! "-e / -a" alan kişi için: **mi** (bana), **ti** (sana), **gli** (ona, erkek), **le** (ona, kadın), **ci** (bize), **vi** (size), **gli** (onlara). Gli scrivo = ona yazıyorum.
+dire | söylemek, demek | to say
+dare | vermek | to give
+gli | ona (erkek), onlara | to him, to them
+le dico | ona (kadın) söylüyorum | I tell her
+spiegare | açıklamak | to explain
+regalare | hediye etmek | to give as a gift
+la verità | gerçek, doğru | truth
+> Telefono a Marco e [gli|le|lo] dico tutto. | Marco'yu arıyorum ve ona her şeyi söylüyorum.
+> È il compleanno di Anna: cosa [le|la|gli] regaliamo? | Anna'nın doğum günü: ona ne hediye ediyoruz?
+> Mi dai una mano? | Bana yardım eder misin?
+> Vi spiego il problema. | Size sorunu açıklıyorum.
+> Non ci ha detto la verità. | Bize doğruyu söylemedi.
+## Lo o gli?
+! Hangisi? "Kimi, neyi" ise **lo / la**: **lo** vedo. "Kime" ise **gli / le**: **gli** parlo. Tuzak: **telefonare**, **chiedere**, **rispondere** kişiye **a** ister: **gli** telefono ama **lo** chiamo.
+telefonare a | telefon etmek | to phone
+prestare | ödünç vermek | to lend
+offrire | ikram etmek, ısmarlamak | to offer
+insegnare | öğretmek | to teach
+mostrare | göstermek | to show
+chiedere scusa | özür dilemek | to apologize
+il favore | iyilik, rica | favor
+> [Gli|Lo|Li] telefono stasera. | Ona bu akşam telefon ederim.
+> [Lo|Gli|Le] chiamo stasera. | Onu bu akşam ararım.
+> Le ho chiesto scusa. | Ondan özür diledim.
+> Mi presti la macchina? | Arabanı ödünç verir misin?
+> Stasera offro io! | Bu akşam benden!
+## Parla! Scrivi! Dormi!
+! Emir (sen): -are → **-a** (Parla!), -ere/-ire → **-i** (Prendi! Dormi!). Olumsuzu çok kolay: **non + mastar**: Non parlare! Siz (çoğul): parlate, prendete.
+Parla! | Konuş! | Speak!
+Prendi! | Al! | Take!
+Aspetta! | Bekle! | Wait!
+Non gridare! | Bağırma! | Don't shout!
+attento | dikkatli | careful
+piano | yavaş, sessiz | slowly, quietly
+correggere | düzeltmek | to correct
+> [Prendi|Prenda tu|Prende] l'autobus numero sei. | Altı numaralı otobüse bin.
+> Non [correre|corri|corro]! È pericoloso. | Koşma! Tehlikeli.
+> Aspettate un momento! | Bir dakika bekleyin!
+> Parla più piano, per favore. | Daha yavaş konuş lütfen.
+> Sta' attento alla macchina! | Arabaya dikkat et!
+## Di', fa', va', da', sta'
+! Kısa düzensiz emirler: dire → **di'**, fare → **fa'**, andare → **va'** (vai), dare → **da'** (dai), stare → **sta'**, essere → **sii**, avere → **abbi**. Dai! ayrıca "hadi!" demek.
+dai | hadi (ama) | come on
+di' | söyle | say
+abbi pazienza | sabırlı ol | be patient
+il passo | adım | step
+il consiglio | tavsiye, öğüt | advice
+la pazienza | sabır | patience
+tranquillo | sakin, rahat | calm
+> [Di'|Dici|Dire] la verità! | Doğruyu söyle!
+> [Abbi|Hai|Avere] pazienza, arrivo. | Sabret, geliyorum.
+> Dai, vieni con noi! | Hadi, bizimle gel!
+> Sta' tranquillo, va tutto bene. | Sakin ol, her şey yolunda.
+> Fa' un passo indietro. | Bir adım geri at.
+## Chiamami!
+! Emirde küçük kelime sona yapışır: chiama**mi**, prendi**lo**, scrivi**gli**. Tek heceli emirlerde ilk harf ikilenir: di' + mi = **dimmi**, da' + mi = **dammi**, fa' + lo = **fallo**.
+dimmi | bana söyle | tell me
+dammi | bana ver | give me
+chiamami | beni ara | call me
+lasciami | beni bırak | leave me
+fammi sapere | haber ver, bildir | let me know
+la mano | el | hand
+il sale e il pepe | tuz ve karabiber | salt and pepper
+> [Dimmi|Dimi|Mi di'] come stai. | Bana nasıl olduğunu söyle.
+> Il libro è tuo, [prendilo|lo prendi tu|prendelo]! | Kitap senin, al onu!
+> Chiamami quando arrivi. | Varınca beni ara.
+> Dammi la mano. | Elini ver.
+> Fammi sapere entro domani. | Yarına kadar haber ver.
+@ Tarif
+Nonna: Allora, prendi due uova e mettile qui. | Evet, iki yumurta al ve buraya koy.
+Umut: Così? | Böyle mi?
+Nonna: Bravo. Adesso aggiungi il formaggio. Non metterlo tutto! | Aferin. Şimdi peyniri ekle. Hepsini koyma!
+Umut: E la pasta? | Ya makarna?
+Nonna: L'acqua sta bollendo? Allora buttala, e dammi il pepe. | Su kaynıyor mu? O zaman at, bana da karabiberi ver.
+Umut: Eccolo. Nonna, mi scrivi la ricetta? | İşte. Nine, bana tarifi yazar mısın?
+Nonna: Le ricette non si scrivono, si imparano! | Tarifler yazılmaz, öğrenilir!
+? Makarna ne zaman suya atılıyor? | Su kaynayınca | En başta | Peynirden önce
+? Nine neyi yazmıyor? | Tarifi | Alışveriş listesini | Mektubu
+
+# 23 | A2 | Eskiden | Çocukluğunu ve alışkanlıklarını anlatırsın
+## Da bambino giocavo
+! **Imperfetto** = eskiden yapardım, yapıyordum: gioca**vo**, gioca**vi**, gioca**va**, gioca**vamo**, gioca**vate**, gioca**vano**. Alışkanlık ve tekrar için. Neredeyse hep düzenli.
+giocavo | oynardım, oynuyordum | I used to play
+abitavamo | otururduk | we used to live
+da bambino | çocukken (erkek) | as a child
+da piccola | küçükken (kadın) | when I was little
+il cortile | avlu, bahçe | courtyard
+il giocattolo | oyuncak | toy
+ogni estate | her yaz | every summer
+> Da bambino [giocavo|ho giocato|gioco] sempre in cortile. | Çocukken hep avluda oynardım.
+> Ogni estate [andavamo|siamo andati|andiamo] dai nonni. | Her yaz dedemlere giderdik.
+> Dove abitavi da piccola? | Küçükken nerede otururdun?
+> Mia madre mi leggeva una storia ogni sera. | Annem bana her akşam hikâye okurdu.
+> Avevo un giocattolo preferito. | En sevdiğim bir oyuncağım vardı.
+## Ero, facevo, dicevo
+! Düzensizler az: essere → **ero, eri, era, eravamo, eravate, erano**; fare → **facevo**; dire → **dicevo**; bere → **bevevo**. **C'era** = vardı, **c'erano** = vardı (çok).
+ero | idim, -dim | I was
+era | idi, -di | he/it was
+c'era una volta | bir varmış bir yokmuş | once upon a time
+facevo | yapardım | I used to do
+timido | utangaç | shy
+la maestra | (ilkokul) kadın öğretmen | teacher
+il villaggio | köy | village
+> Da piccolo [ero|sono|ero stato] molto timido. | Küçükken çok utangaçtım.
+> Nel paese non [c'era|c'è stato|era] il cinema. | Kasabada sinema yoktu.
+> Cosa facevate la domenica? | Pazarları ne yapardınız?
+> C'erano tanti alberi qui. | Burada çok ağaç vardı.
+> La maestra diceva sempre la stessa cosa. | Öğretmen hep aynı şeyi söylerdi.
+## Descrivere il passato
+! Geçmişte **betimleme** de imperfetto: hava, yaş, görünüş, duygu. **Faceva freddo, avevo dieci anni, ero felice.** Olay değil, sahne anlatıyorsun.
+faceva freddo | hava soğuktu | it was cold
+avevo dieci anni | on yaşındaydım | I was ten
+portare gli occhiali | gözlük takmak | to wear glasses
+magro | zayıf, ince | thin
+la barba | sakal | beard
+gentile | nazik, kibar | kind
+la paura | korku | fear
+> [Avevo|Ho avuto|Ero] sei anni e non volevo andare a scuola. | Altı yaşındaydım ve okula gitmek istemiyordum.
+> Mio nonno [era|è stato|aveva] alto e portava la barba. | Dedem uzun boyluydu ve sakallıydı.
+> Faceva caldo e c'era tanta gente. | Hava sıcaktı ve çok insan vardı.
+> Avevo paura del buio. | Karanlıktan korkardım.
+> Era una donna molto gentile. | Çok nazik bir kadındı.
+## Mentre dormivo
+! İkisi bir arada: süren şey **imperfetto**, araya giren olay **passato prossimo**: **Dormivo** quando **è suonato** il telefono. "Uyuyordum, telefon çaldı".
+mentre dormivo | ben uyurken | while I was sleeping
+suonare | çalmak (telefon, alet) | to ring, to play
+succedere | olmak, meydana gelmek | to happen
+rubare | çalmak (hırsızlık) | to steal
+il ladro | hırsız | thief
+incontrare | karşılaşmak, buluşmak | to meet
+la gente | insanlar, halk | people
+> [Dormivo|Ho dormito|Dormo] quando è suonato il telefono. | Telefon çaldığında uyuyordum.
+> Mentre camminavo, [ho incontrato|incontravo|incontro] Sara. | Yürürken Sara'yla karşılaştım.
+> Mentre eravamo in vacanza, hanno rubato la macchina. | Biz tatildeyken arabayı çaldılar.
+> Cosa facevi quando ti ho chiamato? | Seni aradığımda ne yapıyordun?
+> La gente correva perché pioveva. | Yağmur yağdığı için insanlar koşuyordu.
+## Una volta, adesso
+! Eskiyle bugünü karşılaştır: **una volta** (eskiden), **adesso / ora** (şimdi), **non ... più** (artık -miyor): **Non fumo più** = artık içmiyorum.
+una volta | eskiden; bir kere | once
+adesso | şimdi | now
+non ... più | artık ... değil | not anymore
+moderno | modern | modern
+il mondo | dünya | world
+la vita | hayat | life
+cambiato | değişmiş, değişti | changed
+> Una volta fumavo, adesso non fumo [più|mai più di|ancora]. | Eskiden içerdim, artık içmiyorum.
+> Il mondo è [cambiato|cambiata|cambiare]. | Dünya değişti.
+> La vita era più semplice. | Hayat daha basitti.
+> Non abito più con i miei genitori. | Artık annemle babamla oturmuyorum.
+> Una volta qui c'era un cinema. | Eskiden burada bir sinema vardı.
+@ Dedenin köyü
+Nipote: Nonno, com'era il paese quando eri piccolo? | Dede, sen küçükken köy nasıldı?
+Nonno: Era bellissimo. Non c'erano le macchine e giocavamo in strada. | Çok güzeldi. Araba yoktu, sokakta oynardık.
+Nipote: Avevate la televisione? | Televizyonunuz var mıydı?
+Nonno: No! La sera ascoltavamo la radio tutti insieme. | Hayır! Akşamları hep birlikte radyo dinlerdik.
+Nipote: E come hai conosciuto la nonna? | Peki ninemle nasıl tanıştın?
+Nonno: Un giorno pioveva e lei non aveva l'ombrello. Le ho dato il mio. | Bir gün yağmur yağıyordu ve şemsiyesi yoktu. Ona benimkini verdim.
+Nipote: Che romantico! | Ne romantik!
+Nonno: Non me l'ha più restituito! | Bir daha geri vermedi!
+? Akşamları ne yaparlardı? | Radyo dinlerlerdi | Televizyon izlerlerdi | Sokakta oynarlardı
+? Dede nineye ne verdi? | Şemsiyesini | Radyosunu | Ceketini
+
+# 24 | A2 | Ci ve ne | İki küçük kelimeyi çözersin
+## Ci vado
+! **ci** = oraya, orada. Söylenen yeri tekrar etmemek için: Vai a Roma? - Sì, **ci** vado domani. Türkçede çoğu zaman söylemeyiz bile.
+ci vado | oraya gidiyorum | I go there
+la biblioteca | kütüphane | library
+la gita | gezi | trip, outing
+di persona | bizzat, yüz yüze | in person
+almeno | en azından, en az | at least
+il museo | müze | museum
+il quartiere | mahalle, semt | neighborhood
+> Vai in palestra? - Sì, [ci|lo|ne] vado ogni giorno. | Spora gidiyor musun? - Evet, her gün gidiyorum.
+> Conosci il museo? - No, non [ci|la|ne] sono mai stato. | Müzeyi biliyor musun? - Hayır, hiç gitmedim.
+> Ci vengo almeno due volte al mese. | Ayda en az iki kez gelirim.
+> Domenica facciamo una gita, ci vieni? | Pazar geziye gidiyoruz, geliyor musun?
+> Mi piace il mio quartiere, ci abito da tre anni. | Mahallemi seviyorum, üç yıldır oturuyorum.
+## Ci penso
+! **ci** ayrıca **a** isteyen fiillerle: pensare **a** → **ci** penso (onu düşünüyorum), credere **a** → non **ci** credo (inanmıyorum). **Ci riesco** = başarıyorum.
+pensare | düşünmek | to think
+credere | inanmak | to believe
+riuscire | başarmak, becermek | to manage
+la risposta | cevap | answer
+la soluzione | çözüm | solution
+impossibile da fare | yapılması imkânsız
+contare su | güvenmek, bel bağlamak | to count on
+> Non [ci|ne|lo] credo! | Buna inanmıyorum!
+> Non [riesco|posso di|so] a dormire. | Uyuyamıyorum (beceremiyorum).
+> Ci penso io! | O iş bende!
+> Hai trovato la soluzione? - Ci sto pensando. | Çözümü buldun mu? - Düşünüyorum.
+> Puoi contare su di me. | Bana güvenebilirsin.
+## Ne voglio due
+! **ne** = ondan, onlardan. Miktar söylerken şart: Quanti fratelli hai? - **Ne** ho due. ("İki tane var"). Türkçedeki "tane" yerine geçer gibi düşün.
+ne | ondan, onlardan | of it, of them
+il pezzo | parça, dilim | piece
+la fetta | dilim | slice
+un paio | bir çift, birkaç | a pair
+la metà | yarım, yarısı | half
+abbondante | bol | plentiful
+aggiungere | eklemek | to add
+> Quante mele vuole? - [Ne|Le|Ci] prendo sei. | Kaç elma istersiniz? - Altı tane alıyorum.
+> Hai dei fratelli? - Sì, [ne|li|ci] ho due. | Kardeşin var mı? - Evet, iki tane var.
+> Vorrei una fetta di torta. - Una? Prendine due! | Bir dilim pasta istiyorum. - Bir mi? İki al!
+> Il vino? Ne bevo poco. | Şarap mı? Az içerim.
+> Ne ho mangiato la metà. | Yarısını yedim.
+## Ne parliamo
+! **ne** ayrıca **di** isteyen fiillerle "onun hakkında": parlare **di** → **ne** parliamo (bunu konuşuruz), avere bisogno **di** → **ne** ho bisogno (ona ihtiyacım var).
+ne parliamo | bunu konuşuruz | we talk about it
+discutere | tartışmak, görüşmek | to discuss
+l'opinione | görüş, fikir | opinion
+avere voglia di | canı istemek | to feel like
+la discussione | tartışma | discussion
+vale la pena | değer (zahmetine) | it's worth it
+l'argomento | konu | topic
+> È un problema, [ne|ci|lo] parliamo domani. | Bu bir sorun, yarın konuşalım.
+> Cosa [ne|ci|lo] pensi? | Bu konuda ne düşünüyorsun?
+> Non ne ho voglia. | Canım istemiyor.
+> Ti serve la macchina? - Sì, ne ho bisogno. | Araba lazım mı? - Evet, ihtiyacım var.
+> Vale la pena di provare. | Denemeye değer.
+## Ci vuole, ci metto
+! Süre için iki kalıp: **ci vuole** un'ora / **ci vogliono** due ore (genel, "bir saat sürer"); **ci metto** un'ora ("benim bir saatimi alır").
+ci vuole | sürer, gerekir (tek) | it takes
+ci vogliono | sürer, gerekir (çok) | it takes
+ci metto | (benim) zamanımı alır | it takes me
+il minuto | dakika | minute
+a piedi | yürüyerek | on foot
+il traffico | trafik | traffic
+di più | daha çok | more
+> [Ci vogliono|Ci vuole|Ci metto] due ore in treno. | Trenle iki saat sürer.
+> Quanto tempo [ci metti|ci vuoi|ti metti] per arrivare al lavoro? | İşe varman ne kadar sürüyor?
+> A piedi ci vuole mezz'ora. | Yürüyerek yarım saat sürer.
+> Con il traffico ci metto di più. | Trafikte daha uzun sürüyor.
+> Ci vuole pazienza! | Sabır gerek!
+@ Hafta sonu gezisi
+Silvia: Sei mai stato alle Cinque Terre? | Hiç Cinque Terre'de bulundun mu?
+Baran: No, non ci sono mai stato. Quanto ci vuole da Milano? | Hayır, hiç gitmedim. Milano'dan ne kadar sürer?
+Silvia: Ci vogliono circa tre ore in treno. | Trenle yaklaşık üç saat sürer.
+Baran: Andiamoci sabato! | Cumartesi gidelim!
+Silvia: Buona idea. Compro io i biglietti, quanti ne prendo? | İyi fikir. Biletleri ben alırım, kaç tane alayım?
+Baran: Prendine quattro, vengono anche Luca e Mina. | Dört al, Luca ve Mina da geliyor.
+Silvia: Perfetto. E per dormire? | Harika. Ya kalacak yer?
+Baran: Ci penso io! | Orası bende!
+? Kaç bilet alınacak? | Dört | İki | Üç
+? Kalacak yeri kim ayarlıyor? | Baran | Silvia | Luca
+
+# 25 | A2 | Masada | Restoranda rahatça yemek yersin
+## Abbiamo prenotato
+! Girişte: **Abbiamo prenotato a nome Kaya** = Kaya adına rezervasyonumuz var. **Siamo in quattro** = dört kişiyiz (burada **in** şart).
+la prenotazione | rezervasyon | reservation
+a nome di | adına | under the name of
+il cameriere | garson | waiter
+il menù | menü | menu
+il coperto | servis (kuver) ücreti | cover charge
+all'aperto | açık havada, dışarıda | outdoors
+completo | dolu, tam | full
+> Buonasera, [siamo in|siamo|abbiamo] quattro. | İyi akşamlar, dört kişiyiz.
+> Ho prenotato [a|di|per il] nome Kaya. | Kaya adına yer ayırttım.
+> Possiamo mangiare all'aperto? | Dışarıda yiyebilir miyiz?
+> Mi dispiace, siamo al completo. | Üzgünüm, doluyuz.
+> Il coperto è di due euro a persona. | Kuver kişi başı iki avro.
+## Primo, secondo, contorno
+! Sıra: **antipasto** (başlangıç), **primo** (makarna, pilav), **secondo** (et, balık), **contorno** (garnitür, ayrı gelir), **dolce**. Hepsini söylemek zorunda değilsin.
+l'antipasto | başlangıç | starter
+il primo | ilk yemek (makarna, pilav) | first course
+il secondo | ana yemek (et, balık) | main course
+il contorno | garnitür | side dish
+ordinare | sipariş vermek | to order
+consigliare | tavsiye etmek | to recommend
+il piatto | tabak; yemek | dish
+> Per [primo|prima|uno] prendo le lasagne. | İlk yemek olarak lazanya alıyorum.
+> Cosa ci [consiglia|consiglio|consigliate lei]? | Bize ne tavsiye edersiniz?
+> Di contorno vorrei le patate. | Garnitür olarak patates istiyorum.
+> Siete pronti per ordinare? | Sipariş vermeye hazır mısınız?
+> Il piatto del giorno è il pesce. | Günün yemeği balık.
+## C'è il maiale?
+! Ne yemediğini söyle: **Non mangio carne di maiale** (domuz eti yemem), **Sono vegetariano**, **Sono allergico alle noci**. İçinde ne var: **Cosa c'è dentro?** / **Contiene...?**
+il maiale | domuz (eti) | pork
+il pollo | tavuk | chicken
+il manzo | sığır eti, dana | beef
+contenere | içermek | to contain
+vegetariano | vejetaryen | vegetarian
+piccante | acı, baharatlı | spicy
+crudo | çiğ | raw
+> Questo piatto [contiene|contene|contengo] maiale? | Bu yemekte domuz eti var mı?
+> Non mangio [carne di maiale|maiale di carne|il carne]. | Domuz eti yemem.
+> Il pollo è piccante? | Tavuk acı mı?
+> Sono vegetariana, cosa posso prendere? | Vejetaryenim, ne alabilirim?
+> La carne è ancora cruda! | Et hâlâ çiğ!
+## Che buono!
+! İltifat ve şikâyet: **Era tutto buonissimo**, **Complimenti al cuoco!** Sorun varsa kibarca: **Scusi, è freddo** / **Non è quello che ho ordinato** (sipariş ettiğim bu değil).
+il sapore | tat, lezzet | flavor
+i complimenti | tebrikler, iltifat | compliments
+bruciato | yanmış | burnt
+assaggiare | tatmak | to taste
+saporito | lezzetli | tasty
+il bicchiere | bardak | glass
+la forchetta | çatal | fork
+> Era tutto [buonissimo|benissimo|bellissimo]! | Her şey çok lezzetliydi!
+> Scusi, non è quello che ho ordinato. | Affedersiniz, sipariş ettiğim bu değil.
+> Posso [assaggiare|assaggio|assaggiato] il tuo? | Seninkini tadabilir miyim?
+> Manca una forchetta. | Bir çatal eksik.
+> Ci porta un altro bicchiere, per favore? | Bir bardak daha getirir misiniz lütfen?
+## Facciamo alla romana
+! Hesabı eşit bölmek = **fare alla romana**. Ayrı ayrı = **conti separati**. İkram ediyorsan: **Offro io**. Bahşiş (**la mancia**) zorunlu değildir.
+fare alla romana | hesabı eşit bölmek | to split the bill
+separato | ayrı | separate
+la mancia | bahşiş | tip
+dividere | bölmek, paylaşmak | to divide
+ciascuno | her biri, kişi başı | each
+l'errore | hata | mistake
+pieno | dolu, tok | full
+> Facciamo alla [romana|romano|roma]? | Hesabı bölüşelim mi?
+> C'è un [errore|sbagliato|male] nel conto. | Hesapta bir hata var.
+> Sono venti euro ciascuno. | Kişi başı yirmi avro.
+> Sono pieno, non prendo il dolce. | Tokum, tatlı almıyorum.
+> Possiamo avere conti separati? | Hesabı ayrı alabilir miyiz?
+@ Trattoria
+Cameriere: Buonasera, avete prenotato? | İyi akşamlar, rezervasyonunuz var mı?
+Gizem: Sì, a nome Aydın. Siamo in due. | Evet, Aydın adına. İki kişiyiz.
+Cameriere: Prego, di qua. Cosa vi porto da bere? | Buyurun, bu taraftan. İçecek ne getireyim?
+Gizem: Un'acqua naturale. Senta, le polpette contengono maiale? | Bir doğal su. Bakar mısınız, köftelerde domuz eti var mı?
+Cameriere: Sì, purtroppo. Però vi consiglio il pollo ai funghi. | Evet, maalesef. Ama mantarlı tavuğu tavsiye ederim.
+Gizem: Perfetto, prendiamo quello. | Harika, onu alıyoruz.
+Cameriere: Un contorno? | Garnitür?
+Gizem: Un'insalata da dividere. | Paylaşmak için bir salata.
+? Gizem neden köfte almadı? | Domuz eti vardı | Acıydı | Pahalıydı
+? Ne yiyecekler? | Mantarlı tavuk ve salata | Köfte ve salata | Lazanya

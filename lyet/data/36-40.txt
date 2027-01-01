@@ -1,0 +1,412 @@
+# 36 | B1 | Sanıyorum ki | Congiuntivo ile görüş bildirirsin
+## Penso che sia
+! **Congiuntivo**: kesin bilgi değil, düşünce, duygu, istek olduğunda fiil kılık değiştirir. **Penso che sia** vero = doğru olduğunu düşünüyorum. Türkçedeki "-dığını" gibi. essere: **sia, siamo, siate, siano**.
+penso che | düşünüyorum ki | I think that
+credo che | sanıyorum ki | I believe that
+sia | olsun, olduğu | (that) it be
+siano | olsunlar, oldukları | (that) they be
+abbia | sahip olduğu | (that) he have
+vero | doğru, gerçek | true
+falso | yanlış, sahte | false
+> Penso che [sia|è|essere] vero. | Doğru olduğunu düşünüyorum.
+> Credo che [abbiano|hanno|avere] ragione. | Haklı olduklarını sanıyorum.
+> Non credo che Marco sia a casa. | Marco'nun evde olduğunu sanmıyorum.
+> Pensi che abbia fame? | Aç olduğunu mu düşünüyorsun?
+> Credo che siano fratelli. | Kardeş olduklarını sanıyorum.
+## Che parli, che prenda
+! -are fiilleri **-i** alır: che io/tu/lui parl**i**, loro parl**ino**. -ere/-ire **-a** alır: prend**a**, prend**ano**. Tekil üç kişi aynı olduğu için özne söylenir: che **tu** parli.
+che tu parli | konuştuğun, konuşman | that you speak
+che lui prenda | aldığı, alması | that he take
+che capisca | anladığı, anlaması | that he understand
+immaginare | hayal etmek, tahmin etmek | to imagine
+dubitare | şüphe etmek | to doubt
+il dubbio | şüphe | doubt
+la maggioranza | çoğunluk | majority
+> Penso che tu [parli|parla|parlare] molto bene. | Çok iyi konuştuğunu düşünüyorum.
+> Dubito che lui [capisca|capisce|capiscano]. | Anladığından şüpheliyim.
+> Credo che prendano il treno delle nove. | Dokuz trenine bindiklerini sanıyorum.
+> Immagino che lavoriate molto. | Çok çalıştığınızı tahmin ediyorum.
+> Non c'è dubbio. | Hiç şüphe yok.
+## Che vada, che faccia
+! Düzensizler: andare → **vada**, fare → **faccia**, venire → **venga**, potere → **possa**, volere → **voglia**, dovere → **debba**, sapere → **sappia**, dire → **dica**, stare → **stia**.
+che vada | gittiği, gitmesi | that he go
+che faccia | yaptığı, yapması | that he do
+che venga | geldiği, gelmesi | that he come
+che possa | -ebildiği, -ebilmesi | that he can
+supporre | varsaymak | to suppose
+l'ipotesi | varsayım, ihtimal | hypothesis
+pare che | görünüşe göre, -mış | it seems that
+> Penso che [vada|va|andare] tutto bene. | Her şeyin yolunda gittiğini düşünüyorum.
+> Pare che [venga|viene|verrà a] anche il sindaco. | Belediye başkanı da geliyormuş.
+> Non credo che possa aiutarci. | Bize yardım edebileceğini sanmıyorum.
+> Credo che domani faccia freddo. | Yarın hava soğuk olacak sanıyorum.
+> Suppongo che tu lo sappia già. | Bunu zaten bildiğini varsayıyorum.
+## Penso di, penso che
+! Özne aynıysa congiuntivo yok, **di** + mastar: **Penso di** partire = gitmeyi düşünüyorum (ben). Özne farklıysa **che** + congiuntivo: **Penso che lui** parta.
+penso di | -meyi düşünüyorum | I'm thinking of
+credo di | sanırım (ben) | I think I
+sbagliarsi | yanılmak | to be mistaken
+essere sicuro di | -den emin olmak | to be sure of
+l'impressione | izlenim | impression
+ho l'impressione che | bana öyle geliyor ki | I have the impression that
+probabile | muhtemel | likely
+> Penso [di|che|a] partire domani. | Yarın gitmeyi düşünüyorum.
+> Penso [che|di|se] lui parta domani. | Yarın gideceğini düşünüyorum.
+> Credo di aver capito. | Sanırım anladım.
+> Forse mi sbaglio. | Belki yanılıyorum.
+> Ho l'impressione che qualcosa non vada. | Bir şeyler ters gidiyor gibi geliyor bana.
+## Secondo te è giusto?
+! Tartışma kalıpları: **Da un lato ... dall'altro** (bir yandan ... öte yandan), **Non direi** (pek sayılmaz), **Può darsi** (olabilir; **che** + congiuntivo alır), **Sono convinto che** (eminim ki).
+può darsi | olabilir, belki | maybe, could be
+da un lato | bir yandan | on the one hand
+dall'altro | öte yandan | on the other
+convinto | ikna olmuş, emin | convinced
+giusto | doğru, adil | right, fair
+la società | toplum; şirket | society; company
+essere a favore di | -den yana olmak | to be in favor of
+> Può darsi che [abbia|ha|avrà] ragione lui. | Belki de o haklıdır.
+> Da un [lato|parte|fianco] è comodo, dall'altro costa molto. | Bir yandan rahat, öte yandan çok pahalı.
+> Sei a favore o contro? | Yana mısın karşı mısın?
+> Non direi che sia un problema grave. | Bunun ciddi bir sorun olduğunu söylemezdim.
+> Sono convinta che tu possa farcela. | Başarabileceğine eminim.
+@ Evden çalışmak
+Federica: Cosa pensi del lavoro da casa? | Evden çalışma hakkında ne düşünüyorsun?
+Onur: Penso che sia comodo, però credo che la gente si senta più sola. | Rahat olduğunu düşünüyorum ama insanların daha yalnız hissettiğini sanıyorum.
+Federica: Può darsi. Ma da un lato si risparmia tempo. | Olabilir. Ama bir yandan zaman kazanılıyor.
+Onur: È vero. Dall'altro non si vedono mai i colleghi. | Doğru. Öte yandan iş arkadaşları hiç görülmüyor.
+Federica: Quindi sei contro? | Yani karşı mısın?
+Onur: No, credo che la soluzione migliore sia una via di mezzo. | Hayır, en iyi çözümün ikisinin ortası olduğunu düşünüyorum.
+Federica: Due giorni a casa e tre in ufficio? | İki gün ev, üç gün ofis mi?
+Onur: Esattamente. Spero che il capo sia d'accordo! | Aynen. Umarım patron da aynı fikirdedir!
+? Onur ne istiyor? | Ev ve ofis karışık | Hep ev | Hep ofis
+? Onur'a göre evden çalışmanın eksisi ne? | Yalnızlık | Zaman kaybı | Az maaş
+
+# 37 | B1 | Umarım gelir | İstek, duygu ve zorunluluk bildirirsin
+## Spero che tu stia bene
+! İstek ve umut da congiuntivo ister: **spero che**, **voglio che**, **preferisco che**. **Voglio che tu venga** = gelmeni istiyorum. İngilizcedeki "I want you to come" yerine "istiyorum ki gelesin".
+spero che | umarım ki | I hope that
+voglio che | ...-meni istiyorum | I want you to
+desiderare | arzu etmek, istemek | to wish
+aspettarsi | beklemek (ummak) | to expect
+la speranza | umut | hope
+restare in contatto | görüşmeye devam etmek | to keep in touch
+andare tutto bene | her şeyin yolunda gitmesi | to go well
+> Spero che tu [stia|stai|stare] bene. | Umarım iyisindir.
+> Voglio che voi [veniate|venite|venire] alla festa. | Partiye gelmenizi istiyorum.
+> Preferisco che tu me lo dica subito. | Bunu bana hemen söylemeni tercih ederim.
+> Speriamo che non piova. | Umarız yağmur yağmaz.
+> Non mi aspetto che tu capisca. | Anlamanı beklemiyorum.
+## Sono contento che
+! Duygular: **sono contento che**, **mi dispiace che**, **ho paura che**, **mi sembra strano che** hepsi congiuntivo ile. **Mi dispiace che tu non possa venire.**
+sono contento che | ...-dığına memnunum | I'm glad that
+mi dispiace che | ...-dığına üzgünüm | I'm sorry that
+ho paura che | korkarım ki | I'm afraid that
+deluso | hayal kırıklığına uğramış | disappointed
+orgoglioso | gururlu | proud
+preoccupato | endişeli | worried
+geloso | kıskanç | jealous
+> Sono contento che tu [sia|sei|eri] qui. | Burada olmana sevindim.
+> Mi dispiace che non [possiate|potete|potere] restare. | Kalamamanıza üzüldüm.
+> Ho paura che sia troppo tardi. | Korkarım çok geç.
+> Mia madre è orgogliosa di me. | Annem benimle gurur duyuyor.
+> È preoccupata che lui non risponda. | Cevap vermediği için endişeli.
+## Bisogna che, è importante che
+! Kişisiz kalıplar: **bisogna** + mastar (genel: -mek lazım), **bisogna che tu** + congiuntivo (senin -men lazım). Aynı: **è importante / necessario / meglio / possibile che**.
+bisogna | -mek lazım | one must
+è importante che | ...-mesi önemli | it's important that
+è possibile che | ...-mesi mümkün | it's possible that
+è meglio che | ...-mesi daha iyi | it's better that
+indispensabile | vazgeçilmez, şart | essential
+rispettare | saygı göstermek, uymak | to respect
+l'ambiente | çevre, ortam | environment
+> [Bisogna|Bisogno|Bisognare] rispettare le regole. | Kurallara uymak lazım.
+> È importante che tu [dorma|dormi|dormire] abbastanza. | Yeterince uyuman önemli.
+> È possibile che arrivino in ritardo. | Geç gelmeleri mümkün.
+> È meglio che glielo dica tu. | Bunu ona senin söylemen daha iyi.
+> Bisogna proteggere l'ambiente. | Çevreyi korumak lazım.
+## So che è, credo che sia
+! Kesinlik varsa congiuntivo **yok**: **so che**, **è vero che**, **sono sicuro che**, **dico che**, **vedo che** + normal fiil. Şüphe girince congiuntivo: **non so se sia**, **non è vero che sia**.
+è vero che | doğrudur ki | it's true that
+si vede che | belli ki | you can tell that
+è chiaro che | açıktır ki | it's clear that
+evidente | bariz | obvious
+accorgersi che | farkına varmak ki | to realize that
+la prova | kanıt; deneme | proof; trial
+ammettere | kabul etmek, itiraf etmek | to admit
+> So che Anna [è|sia|essere] malata. | Anna'nın hasta olduğunu biliyorum.
+> Credo che Anna [sia|è|era stata] malata. | Anna'nın hasta olduğunu sanıyorum.
+> È chiaro che hai studiato. | Çalıştığın belli.
+> Si vede che sei stanca. | Yorgun olduğun belli.
+> Devo ammettere che avevi ragione. | Haklı olduğunu kabul etmeliyim.
+## Benché, affinché, prima che
+! Bazı bağlaçlar hep congiuntivo ister: **benché / sebbene** (-e rağmen), **affinché / perché** (-sın diye), **prima che** (-meden önce, özne farklıysa), **a meno che non** (-medikçe), **purché** (yeter ki).
+benché | -e rağmen, her ne kadar | although
+affinché | -sın diye | so that
+prima che | -meden önce | before
+purché | yeter ki, şartıyla | provided that
+a meno che non | -medikçe, -mezse | unless
+senza che | -meden (başkası) | without
+anche se | -se de (normal fiille) | even though
+> Benché [sia|è|sarà] tardi, non ho sonno. | Geç olmasına rağmen uykum yok.
+> Torniamo prima che [piova|piove|pioverà]. | Yağmur yağmadan dönelim.
+> Te lo presto, purché tu me lo restituisca. | Sana ödünç veririm, yeter ki geri ver.
+> Anche se è tardi, esco. | Geç olsa da çıkıyorum.
+> Parlo piano affinché tutti capiscano. | Herkes anlasın diye yavaş konuşuyorum.
+@ Ev arkadaşları
+Simona: Bisogna che parliamo delle pulizie. | Temizlik hakkında konuşmamız lazım.
+Efe: Lo so. Benché io sia sempre al lavoro, cerco di aiutare. | Biliyorum. Hep işte olsam da yardım etmeye çalışıyorum.
+Simona: È vero che lavori molto, ma i piatti sono lì da tre giorni! | Çok çalıştığın doğru ama bulaşıklar üç gündür orada!
+Efe: Hai ragione. Mi dispiace che tu abbia fatto tutto da sola. | Haklısın. Her şeyi tek başına yapmana üzüldüm.
+Simona: Vorrei solo che facessimo i turni. | Sadece sırayla yapmamızı isterdim.
+Efe: Va bene, purché il sabato tocchi a te! | Tamam, yeter ki cumartesiler senin olsun!
+Simona: D'accordo. Lo scriviamo prima che tu te ne dimentichi. | Anlaştık. Sen unutmadan yazalım.
+? Simona neden şikâyetçi? | Bulaşıklar birikmiş | Efe çok gürültü yapıyor | Kira ödenmemiş
+? Ne karar verdiler? | Sıraya koymaya | Temizlikçi tutmaya | Efe'nin taşınmasına
+
+# 38 | B1 | Yapılır, yapılmıştır | Kimin yaptığını söylemeden anlatırsın
+## È fatto in Italia
+! **Edilgen**: **essere + -ato**: Il pane **è fatto** ogni giorno = ekmek her gün yapılır. Yapan **da** ile: scritto **da** Dante. Türkçedeki "-ıl/-in", İngilizcedeki "is made by".
+essere fatto | yapılmak | to be made
+essere scritto da | tarafından yazılmak | to be written by
+costruire | inşa etmek, yapmak | to build
+dipingere | (tablo) boyamak, resmetmek | to paint
+il secolo | yüzyıl | century
+l'opera | eser; opera | work; opera
+lo scrittore | yazar | writer
+> Questo formaggio è [fatto|fare|fatta] in Italia. | Bu peynir İtalya'da yapılıyor.
+> La Gioconda è stata [dipinta|dipinto|dipingere] da Leonardo. | Mona Lisa, Leonardo tarafından yapıldı.
+> Il ponte è stato costruito nel secolo scorso. | Köprü geçen yüzyılda inşa edildi.
+> Il libro è scritto da una scrittrice turca. | Kitap Türk bir kadın yazar tarafından yazılmış.
+> La casa è stata venduta. | Ev satıldı.
+## Viene servito
+! **venire + -ato** sürekli ve düzenli işlerde: La cena **viene servita** alle otto. **andare + -ato** = -malı: Il modulo **va compilato** = form doldurulmalı.
+viene servito | servis edilir | it is served
+va compilato | doldurulmalı | it must be filled in
+va fatto | yapılmalı | it must be done
+conservare | saklamak, muhafaza etmek | to keep
+le istruzioni | talimatlar | instructions
+la consegna | teslim(at) | delivery
+obbligatorio | zorunlu | mandatory
+> La colazione [viene|va|fa] servita dalle sette alle dieci. | Kahvaltı yediden ona kadar servis edilir.
+> Questo modulo [va|viene da|sta] compilato in stampatello. | Bu form büyük harfle doldurulmalı.
+> Il latte va conservato in frigo. | Süt buzdolabında saklanmalı.
+> Gli ordini vengono consegnati in due giorni. | Siparişler iki günde teslim edilir.
+> Le istruzioni vanno lette con attenzione. | Talimatlar dikkatle okunmalı.
+## Si vendono, si affitta
+! **si** ile edilgen: fiil nesneye uyar: **si vende** casa, **si vendono** libri usati. Tabelalarda sık: **Affittasi**, **Vendesi**, **Cercasi** personale.
+vendesi | satılık | for sale
+cercasi | aranıyor | wanted
+si vendono | satılır (çok) | are sold
+usato | ikinci el, kullanılmış | used
+il personale | personel | staff
+l'ingrediente | malzeme | ingredient
+mescolare | karıştırmak | to mix
+> Qui si [vendono|vende|vendere] biciclette usate. | Burada ikinci el bisiklet satılır.
+> In Italia si [beve|bevono|beviamo] molto caffè. | İtalya'da çok kahve içilir.
+> Si mescolano gli ingredienti. | Malzemeler karıştırılır.
+> Cercasi cameriere con esperienza. | Deneyimli garson aranıyor.
+> Da qui si vedono le montagne. | Buradan dağlar görünür.
+## La notizia
+! Haber dili edilgene bayılır: **è stato arrestato** (tutuklandı), **sono stati trovati** (bulundu), **è stato aperto**. Bu kalıpla gazeteyi yarı yarıya çözersin.
+arrestare | tutuklamak | to arrest
+il sindaco | belediye başkanı | mayor
+l'inchiesta | soruşturma | investigation
+la legge | yasa, kanun | law
+approvare | onaylamak | to approve
+la manifestazione | gösteri, etkinlik | demonstration
+colpire | vurmak, etkilemek | to hit, to strike
+> Il ladro è stato [arrestato|arrestare|arrestata] ieri notte. | Hırsız dün gece tutuklandı.
+> La legge è stata [approvata|approvato|approvare] dal parlamento. | Yasa meclis tarafından onaylandı.
+> I documenti sono stati trovati in un parco. | Belgeler bir parkta bulundu.
+> È stata aperta un'inchiesta. | Soruşturma açıldı.
+> La città è stata colpita dal maltempo. | Şehir kötü havadan etkilendi.
+## Arte e cultura
+! Yüzyıllar: **il Cinquecento** = 1500'ler (16. yüzyıl), **il Novecento** = 1900'ler. Müze dili: **l'affresco**, **il quadro**, **risale a** (-e dayanır, tarihlenir).
+il quadro | tablo | painting
+la mostra | sergi | exhibition
+risalire a | -e dayanmak (tarih) | to date back to
+il Cinquecento | 1500'ler | 16th century
+la chiesa | kilise | church
+il capolavoro | başyapıt | masterpiece
+la scultura | heykel | sculpture
+> La chiesa [risale|risalgo|risalire] al Trecento. | Kilise 1300'lere dayanıyor.
+> È considerato un [capolavoro|lavoro capo|lavoratore]. | Bir başyapıt sayılıyor.
+> La mostra resta aperta fino a maggio. | Sergi mayısa kadar açık.
+> Il quadro è stato rubato nel Novecento. | Tablo 1900'lerde çalındı.
+> Questa scultura è di Michelangelo. | Bu heykel Michelangelo'nun.
+@ Müze gezisi
+Guida: Questo palazzo è stato costruito nel Quattrocento. | Bu saray 1400'lerde inşa edildi.
+Pınar: E gli affreschi da chi sono stati dipinti? | Peki freskler kim tarafından yapıldı?
+Guida: Da un allievo di Botticelli. Sono stati restaurati dieci anni fa. | Botticelli'nin bir öğrencisi tarafından. On yıl önce restore edildiler.
+Pınar: Si possono fare foto? | Fotoğraf çekilebilir mi?
+Guida: Sì, ma senza flash: i colori vanno protetti. | Evet ama flaşsız: renklerin korunması gerekiyor.
+Pınar: E quel quadro vuoto? | Ya şu boş çerçeve?
+Guida: È stato rubato nel 1990 e non è mai stato ritrovato. | 1990'da çalındı ve hiç bulunamadı.
+Pınar: Incredibile! | İnanılmaz!
+? Flaş neden yasak? | Renkleri korumak için | Ziyaretçileri rahatsız ettiği için | Müze kapandığı için
+? Kayıp tabloya ne oldu? | Çalındı, bulunamadı | Satıldı | Restorasyonda
+
+# 39 | B1 | Ne dedi? | Başkasının sözünü aktarırsın
+## Dice che
+! Aktarma şimdiki zamanda kolay: "Sono stanco" → **Dice che è** stanco. Kişi değişir, zaman değişmez. Soru: **Mi chiede se** vengo (gelip gelmediğimi soruyor), **mi chiede dove** vado.
+dice che | diyor ki | he says that
+chiede se | -ip -mediğini soruyor | he asks if
+riferire | aktarmak, iletmek | to report
+secondo lui | ona göre | according to him
+aggiunge che | ekliyor ki | he adds that
+il pettegolezzo | dedikodu | gossip
+la dichiarazione | açıklama, beyan | statement
+> Marco dice [che|di che|se] è stanco. | Marco yorgun olduğunu söylüyor.
+> Mi chiede [se|che|di] vengo anch'io. | Benim de gelip gelmediğimi soruyor.
+> Mi domanda dove abito. | Nerede oturduğumu soruyor.
+> Dice che non ha tempo. | Vakti olmadığını söylüyor.
+> È solo un pettegolezzo. | Sadece dedikodu.
+## Mi ha detto di
+! Emir ve rica aktarırken **di** + mastar: "Vieni!" → Mi ha detto **di venire** = gelmemi söyledi. Aynı: **chiedere di**, **consigliare di**, **vietare di**, **pregare di**.
+mi ha detto di | bana ...-memi söyledi | he told me to
+mi ha chiesto di | benden ...-memi istedi | he asked me to
+ordinare di | -mesini emretmek | to order to
+vietare | yasaklamak | to forbid
+permettere | izin vermek | to allow
+obbedire | itaat etmek | to obey
+la richiesta | istek, talep | request
+> Il medico mi ha detto [di|che|a] riposare. | Doktor dinlenmemi söyledi.
+> Mi ha chiesto [di aiutarlo|che aiutarlo|aiutarlo di]. | Ona yardım etmemi istedi.
+> Mio padre non mi permette di uscire. | Babam dışarı çıkmama izin vermiyor.
+> Ti ho consigliato di aspettare. | Sana beklemeni tavsiye ettim.
+> Ci hanno vietato di entrare. | Girmemizi yasakladılar.
+## Ha detto che era
+! Geçmişte aktarınca zaman bir adım geri gider: "Sono stanco" → Ha detto che **era** stanco. "Ho mangiato" → Ha detto che **aveva** mangiato. **oggi → quel giorno**, **ieri → il giorno prima**.
+quel giorno | o gün | that day
+il giorno dopo | ertesi gün | the next day
+in quel momento | o anda | at that moment
+negare | inkâr etmek | to deny
+affermare | öne sürmek, belirtmek | to state
+mentire | yalan söylemek | to lie
+la bugia | yalan | lie
+> Ha detto che [era|è stato|sia] stanco. | Yorgun olduğunu söyledi.
+> Mi ha detto che [aveva|ha avuto|avrà] già mangiato. | Yediğini söyledi.
+> Ha negato di conoscermi. | Beni tanıdığını inkâr etti.
+> Hanno affermato che non sapevano niente. | Hiçbir şey bilmediklerini söylediler.
+> Non mentire, è una bugia! | Yalan söyleme, bu bir yalan!
+## Racconta la riunione
+! Fiil çeşitlendir, hep "ha detto" deme: **ha spiegato** (açıkladı), **ha proposto di** (önerdi), **ha promesso di** (söz verdi), **ha ammesso di** (kabul etti), **ha insistito** (ısrar etti).
+proporre | önermek | to propose
+insistere | ısrar etmek | to insist
+la decisione | karar | decision
+rimandare | ertelemek | to postpone
+il verbale | tutanak | minutes
+partecipare a | katılmak | to participate
+in sintesi | özetle | in short
+> Il capo ha [proposto|proporre|proponuto] di rimandare. | Patron ertelemeyi önerdi.
+> Ha promesso [di|che di|a] finire entro lunedì. | Pazartesiye kadar bitirmeye söz verdi.
+> Alla riunione hanno partecipato tutti. | Toplantıya herkes katıldı.
+> In sintesi, non c'è nessuna decisione. | Özetle, hiçbir karar yok.
+> Ha insistito per pagare lui. | Kendisi ödemekte ısrar etti.
+## A quanto pare
+! Duyduğunu aktarırken Türkçedeki **-miş** için: **a quanto pare** (görünüşe göre), **ho sentito dire che** (duyduğuma göre), **pare che** + congiuntivo, **si dice che** + congiuntivo.
+a quanto pare | görünüşe göre, -miş | apparently
+ho sentito dire che | duyduğuma göre | I've heard that
+si dice che | derler ki, -miş | it is said that
+fidarsi di | güvenmek | to trust
+verificare | doğrulamak, kontrol etmek | to verify
+la fonte | kaynak | source
+attendibile | güvenilir (kaynak) | reliable
+> A [quanto|come|che] pare, si sono lasciati. | Ayrılmışlar.
+> Si dice che [sia|è|era stato] molto ricco. | Çok zenginmiş derler.
+> Ho sentito dire che chiude il bar. | Duyduğuma göre bar kapanıyormuş.
+> Non mi fido di questa fonte. | Bu kaynağa güvenmiyorum.
+> Bisogna verificare la notizia. | Haberi doğrulamak lazım.
+@ Dedikodu
+Ilaria: Hai sentito di Paolo? | Paolo'yu duydun mu?
+Cansu: No, cosa è successo? | Hayır, ne oldu?
+Ilaria: A quanto pare si trasferisce a Londra. Me l'ha detto Franca. | Londra'ya taşınıyormuş. Franca söyledi.
+Cansu: Strano, ieri mi ha detto che cercava casa qui. | Garip, dün bana burada ev aradığını söyledi.
+Ilaria: Franca dice che ha già firmato il contratto. | Franca sözleşmeyi imzaladığını söylüyor.
+Cansu: Io non mi fido di Franca. Gli chiedo se è vero. | Ben Franca'ya güvenmem. Ona doğru mu diye sorarım.
+Ilaria: No! Mi ha chiesto di non dirlo a nessuno! | Hayır! Kimseye söylemememi istedi!
+Cansu: E tu l'hai detto a me... | Sen de bana söyledin...
+? Paolo dün Cansu'ya ne demiş? | Burada ev aradığını | Londra'ya gittiğini | Evlendiğini
+? Cansu neden sormak istiyor? | Franca'ya güvenmiyor | Paolo'yu özlüyor | Ev arıyor
+
+# 40 | B1 | Akıcı konuş | Cümleleri bağlar, doğal konuşursun
+## Tuttavia, inoltre
+! Bağlaçlar konuşmayı büyütür: **inoltre** (ayrıca), **tuttavia / però** (ancak), **infatti** (nitekim), **anzi** (hatta, aksine), **dunque** (o hâlde).
+inoltre | ayrıca | moreover
+tuttavia | ancak, yine de | however
+infatti | nitekim, gerçekten de | in fact
+anzi | hatta, aksine | on the contrary
+dunque | o hâlde, demek ki | so, therefore
+sia ... sia | hem ... hem | both ... and
+né ... né | ne ... ne | neither ... nor
+> Non sono arrabbiato, [anzi|infatti|inoltre], sono contento! | Kızgın değilim, aksine memnunum!
+> Aveva detto che pioveva e [infatti|tuttavia|anzi] piove. | Yağmur yağacağını söylemişti, nitekim yağıyor.
+> Non mangio né carne né pesce. | Ne et ne balık yerim.
+> È piccolo; inoltre costa troppo. | Küçük; ayrıca çok pahalı.
+> Parla sia turco sia inglese. | Hem Türkçe hem İngilizce konuşuyor.
+## Cominciare a, finire di
+! Fiiller kendi edatını ister: **cominciare a**, **riuscire a**, **provare a**, **continuare a** ama **finire di**, **cercare di**, **smettere di**, **decidere di**. Kelimeyle birlikte ezberle.
+cominciare a | -meye başlamak | to begin to
+continuare a | -meye devam etmek | to continue to
+cercare di | -meye çalışmak | to try to
+provare a | -meyi denemek | to try to
+riuscire a | -ebilmek, başarmak | to manage to
+decidere di | -meye karar vermek | to decide to
+rifiutare | reddetmek | to refuse
+> Ho cominciato [a|di|per] correre ogni mattina. | Her sabah koşmaya başladım.
+> Cerco [di|a|per] non pensarci. | Bunu düşünmemeye çalışıyorum.
+> Non riesco a concentrarmi. | Odaklanamıyorum.
+> Continua a piovere. | Yağmur yağmaya devam ediyor.
+> Ha rifiutato di rispondere. | Cevap vermeyi reddetti.
+## Camminando, parlando
+! **Gerundio** (-ando / -endo) tek başına da çalışır, Türkçedeki **-erek / -ken**: **Camminando** ho incontrato Sara (yürürken), **Sbagliando** s'impara (hata yaparak öğrenilir).
+sbagliando s'impara | hata yapa yapa öğrenilir | you learn from mistakes
+essendo | olduğu için, olarak | being
+avendo | sahip olduğu için | having
+camminando | yürürken, yürüyerek | while walking
+ascoltando | dinleyerek, dinlerken | by listening
+l'allenamento | antrenman | workout
+migliorare | iyileşmek, geliştirmek | to improve
+> [Camminando|Camminare|Camminato] ho incontrato un vecchio amico. | Yürürken eski bir arkadaşla karşılaştım.
+> Ho imparato l'italiano [ascoltando|ascoltare|ascoltato] la radio. | İtalyancayı radyo dinleyerek öğrendim.
+> Essendo stanco, sono andato a letto. | Yorgun olduğum için yattım.
+> Puoi migliorare leggendo ogni giorno. | Her gün okuyarak gelişebilirsin.
+> Dopo l'allenamento mangio sempre di più. | Antrenmandan sonra hep daha çok yerim.
+## Modi di dire
+! Deyimler kelimesi kelimesine çevrilmez: **costa un occhio della testa** (bir göz = ateş pahası), **in gamba** (bacakta = becerikli), **non vedo l'ora**, **acqua in bocca** (ağzında su = sır kalsın).
+in gamba | becerikli, zehir gibi | smart, capable
+costare un occhio della testa | ateş pahası olmak | to cost a fortune
+acqua in bocca | aramızda kalsın | keep it secret
+avere le mani bucate | eli açık, müsrif olmak | to be a spendthrift
+prendere in giro | dalga geçmek | to make fun of
+in un batter d'occhio | göz açıp kapayıncaya kadar | in the blink of an eye
+essere al verde | meteliksiz olmak | to be broke
+> È una ragazza molto in [gamba|piede|braccio]. | Çok becerikli bir kız.
+> Costa un [occhio|dente|dito] della testa! | Ateş pahası!
+> Acqua in bocca, è un segreto! | Aramızda kalsın, bu bir sır!
+> Mi prendi in giro? | Benimle dalga mı geçiyorsun?
+> Sono al verde fino a venerdì. | Cumaya kadar meteliksizim.
+## Parole che ingannano
+! **Yalancı dostlar**: İngilizceye benzer ama anlamı başka. **parenti** = akrabalar (parents değil), **libreria** = kitapçı (library değil), **camera** = oda, **caldo** = sıcak (cold değil), **attualmente** = şu anda.
+i parenti | akrabalar | relatives
+i genitori | anne baba | parents
+la libreria | kitapçı; kitaplık | bookshop
+la camera | oda | room
+attualmente | şu anda, hâlihazırda | currently
+pretendere | hak iddia etmek, talep etmek | to demand
+fastidioso | sinir bozucu, rahatsız edici | annoying
+> I miei [genitori|parenti|genitrici] sono mia madre e mio padre. | Annem ve babam ebeveynlerimdir.
+> Ho comprato il libro in [libreria|biblioteca|camera]. | Kitabı kitapçıdan aldım.
+> Attualmente vivo con due amici. | Şu anda iki arkadaşımla yaşıyorum.
+> È un rumore molto fastidioso. | Çok rahatsız edici bir ses.
+> A Natale vengono tutti i parenti. | Noel'de bütün akrabalar geliyor.
+@ Spor salonunda
+Davide: Ti alleni qui da molto? | Uzun zamandır mı burada çalışıyorsun?
+Ege: Da gennaio. Avevo smesso di fare sport, poi ho ricominciato. | Ocaktan beri. Sporu bırakmıştım, sonra yeniden başladım.
+Davide: Si vede, sei in gamba! Segui anche una dieta? | Belli, iyisin! Diyet de yapıyor musun?
+Ege: Cerco di mangiare più proteine. Né dolci né alcol durante la settimana. | Daha çok protein yemeye çalışıyorum. Hafta içi ne tatlı ne alkol.
+Davide: Io invece ho le mani bucate: spendo tutto in gelati! | Ben ise müsrifim: her şeyi dondurmaya harcıyorum!
+Ege: Sbagliando s'impara! Vuoi allenarti con me? | Hata yapa yapa öğrenilir! Benimle çalışmak ister misin?
+Davide: Volentieri, anzi, cominciamo domani! | Seve seve, hatta yarın başlayalım!
+? Ege ne zamandır geliyor? | Ocaktan beri | Yazdan beri | Dünden beri
+? Davide parasını neye harcıyor? | Dondurmaya | Spora | Kıyafete

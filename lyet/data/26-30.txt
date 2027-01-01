@@ -1,0 +1,415 @@
+# 26 | A2 | O gün mü, hep mi? | İki geçmişi doğru seçersin
+## Un giorno, di solito
+! Kararın anahtarı: **bir kez olup bitti** → passato prossimo (ieri **sono andato**). **Hep olurdu, sürüyordu** → imperfetto (di solito **andavo**). Zaman kelimesi ipucu verir.
+di colpo | birden | all of a sudden
+all'improvviso | ansızın | suddenly
+quella volta | o sefer | that time
+abituale | alışılmış, her zamanki | usual
+il ricordo | anı, hatıra | memory
+litigare | kavga etmek | to argue
+fare pace | barışmak | to make up
+> Di solito [andavo|sono andato|andrò] a scuola a piedi, ma quel giorno ho preso l'autobus. | Genelde okula yürürdüm, ama o gün otobüse bindim.
+> Ieri [abbiamo litigato|litigavamo|litighiamo], poi abbiamo fatto pace. | Dün kavga ettik, sonra barıştık.
+> Ho un bel ricordo di quella vacanza. | O tatilden güzel bir anım var.
+> All'improvviso è andata via la luce. | Ansızın elektrik gitti.
+> Ogni sabato mangiavamo la pizza. | Her cumartesi pizza yerdik.
+## Volevo, ho voluto
+! **volevo** = istiyordum (oldu mu belli değil); **ho voluto** = istedim ve yaptım. **dovevo** = -mem gerekiyordu; **ho dovuto** = mecbur kaldım, yaptım.
+volevo | istiyordum | I wanted to
+dovevo | -mem gerekiyordu | I was supposed to
+ho dovuto | -mek zorunda kaldım | I had to
+non ho potuto | -emedim | I couldn't
+rinunciare | vazgeçmek | to give up
+l'impegno | iş, söz, meşguliyet | commitment
+nonostante tutto | her şeye rağmen | despite everything
+> [Volevo|Ho voluto|Voglio] chiamarti, ma ho perso il telefono. | Seni aramak istiyordum ama telefonumu kaybettim.
+> Ho perso il treno e [ho dovuto|dovevo|devo] prendere un taxi. | Treni kaçırdım ve taksiye binmek zorunda kaldım.
+> Dovevamo vederci alle otto, ma lei non è venuta. | Sekizde buluşacaktık ama gelmedi.
+> Non ho potuto dormire per il rumore. | Gürültüden uyuyamadım.
+> Ho un impegno, devo rinunciare alla cena. | İşim var, yemekten vazgeçmem lazım.
+## Sapevo, ho saputo
+! Bazı fiiller geçmişte anlam değiştirir: **sapevo** = biliyordum, **ho saputo** = öğrendim (haberim oldu). **conoscevo** = tanıyordum, **ho conosciuto** = tanıştım.
+ho saputo | öğrendim, haberim oldu | I found out
+sapevo | biliyordum | I knew
+ho conosciuto | tanıştım | I met
+il segreto | sır | secret
+sposarsi | evlenmek | to get married
+fidanzato | sözlü, nişanlı; sevgili | engaged; boyfriend
+incredibile | inanılmaz | incredible
+> [Ho saputo|Sapevo|So] adesso che si sposano! | Evlendiklerini şimdi öğrendim!
+> Non [sapevo|ho saputo|sapere] che eri qui. | Burada olduğunu bilmiyordum.
+> Ho conosciuto Marta a una festa. | Marta'yla bir partide tanıştım.
+> Lo conoscevi già? | Onu önceden tanıyor muydun?
+> È incredibile, nessuno sapeva il segreto! | İnanılmaz, sırrı kimse bilmiyordu!
+## Raccontare
+! İyi hikâye: önce sahne (imperfetto), sonra olaylar (passato prossimo), sonda duygu. **Era notte, pioveva. Ho sentito un rumore. Avevo paura!**
+raccontare | anlatmak | to tell
+il buio | karanlık | dark
+scappare | kaçmak | to run away
+ridere | gülmek | to laugh
+piangere | ağlamak | to cry
+il coraggio | cesaret | courage
+lo scherzo | şaka | joke
+> Era notte e [pioveva|ha piovuto|piove]. | Geceydi ve yağmur yağıyordu.
+> Ho aperto la porta e il gatto è [scappato|scappava|scappare]. | Kapıyı açtım ve kedi kaçtı.
+> Era solo uno scherzo, abbiamo riso tanto. | Sadece şakaydı, çok güldük.
+> Mi racconti cosa è successo? | Bana ne olduğunu anlatır mısın?
+> Non ho avuto il coraggio di guardare. | Bakmaya cesaret edemedim.
+## Da quanto, per quanto
+! Süren şey: **da** + şimdiki zaman: **Vivo** qui **da** due anni (iki yıldır, hâlâ). Biten şey: **per** + geçmiş: **Ho vissuto** lì **per** due anni (iki yıl, bitti).
+da quanto tempo | ne zamandır | for how long
+per quanto tempo | ne kadar süre | for how long
+fino a | -e kadar | until
+durante | boyunca, sırasında | during
+ormai | artık | by now
+l'infanzia | çocukluk | childhood
+il periodo | dönem | period
+> Vivo a Milano [da|per|fa] tre anni. | Üç yıldır Milano'da yaşıyorum.
+> Ho lavorato lì [per|da|fra] sei mesi, poi ho cambiato. | Orada altı ay çalıştım, sonra değiştirdim.
+> Ormai è tardi, andiamo a casa. | Artık geç oldu, eve gidelim.
+> Da quanto tempo studi italiano? | Ne zamandır İtalyanca çalışıyorsun?
+> Durante l'infanzia vivevo in campagna. | Çocukluğumda kırsalda yaşıyordum.
+@ Gece gelen ses
+Matteo: Ieri notte ho avuto una paura! | Dün gece nasıl korktum!
+Hande: Perché, cosa è successo? | Neden, ne oldu?
+Matteo: Dormivo, e all'improvviso ho sentito un rumore in cucina. | Uyuyordum, birden mutfaktan bir ses duydum.
+Hande: E cosa hai fatto? | Ne yaptın?
+Matteo: Non volevo alzarmi, ma ho dovuto. Era tutto buio... | Kalkmak istemiyordum ama mecbur kaldım. Her yer karanlıktı...
+Hande: Era un ladro? | Hırsız mıydı?
+Matteo: No, era il gatto dei vicini. Mangiava il mio pollo! | Hayır, komşuların kedisiydi. Tavuğumu yiyordu!
+Hande: Incredibile! | İnanılmaz!
+? Mutfakta kim vardı? | Komşunun kedisi | Hırsız | Komşu
+? Ses geldiğinde Matteo ne yapıyordu? | Uyuyordu | Yemek yiyordu | Televizyon izliyordu
+
+# 27 | A2 | Daha iyi, en iyi | Karşılaştırır, görüş bildirirsin
+## Il più bello
+! "En" = **il più / la più** + sıfat + **di**: **la** città **più** bella **d'**Italia = İtalya'nın en güzel şehri. Türkçede -nın, İtalyancada **di**.
+il più | en (erkek kelime) | the most
+la più | en (dişi kelime) | the most
+famoso | ünlü | famous
+pericoloso | tehlikeli | dangerous
+importante | önemli | important
+il monumento | anıt, tarihî yapı | monument
+secondo me | bence | in my opinion
+> È la città [più bella|bellissima più|più bello] d'Italia. | İtalya'nın en güzel şehri.
+> È il ristorante più famoso [di|in|da] Roma. | Roma'nın en ünlü restoranı.
+> Secondo me è il posto migliore. | Bence en iyi yer.
+> Qual è il giorno più importante della tua vita? | Hayatının en önemli günü hangisi?
+> Questa strada è la più pericolosa. | En tehlikeli yol bu.
+## Migliore o meglio?
+! İngilizcedeki good/well gibi: isimle **migliore** (daha iyi **bir şey**), fiille **meglio** (daha iyi **yapmak**). Kötüsü: **peggiore** / **peggio**.
+meglio | daha iyi (şekilde) | better
+peggiore | daha kötü, en kötü (isimle) | worse
+peggio | daha kötü (şekilde) | worse
+maggiore | daha büyük, abla/ağabey | older, greater
+minore | daha küçük (kardeş) | younger, lesser
+il risultato | sonuç | result
+la scelta | seçim | choice
+> Oggi sto [meglio|migliore|buono]. | Bugün daha iyiyim.
+> Questo è il [migliore|meglio|bene] risultato possibile. | Bu mümkün olan en iyi sonuç.
+> Lei parla italiano meglio di me. | O benden iyi İtalyanca konuşuyor.
+> Mia sorella maggiore vive in Germania. | Ablam Almanya'da yaşıyor.
+> Il tempo è peggiore di ieri. | Hava dünden daha kötü.
+## Penso che... no, secondo me
+! Görüş için en kolay yol **secondo me** + normal cümle. **Penso che** ileride özel bir fiil hâli isteyecek; şimdilik **secondo me** ve **per me** kullan.
+per me | bana göre, benim için | for me
+hai ragione | haklısın | you're right
+hai torto | haksızsın | you're wrong
+essere d'accordo | aynı fikirde olmak | to agree
+dipende | duruma göre değişir | it depends
+in realtà | aslında | actually
+il punto di vista | bakış açısı | point of view
+> [Secondo me|Secondo io|Per io] il calcio è noioso. | Bence futbol sıkıcı.
+> Non sono [d'accordo|accordo|di ragione] con te. | Seninle aynı fikirde değilim.
+> Hai ragione, è troppo caro. | Haklısın, çok pahalı.
+> Dipende dal prezzo. | Fiyata göre değişir.
+> In realtà preferisco restare a casa. | Aslında evde kalmayı tercih ederim.
+## Velocemente
+! Zarf yapmak: dişi sıfat + **-mente**: veloce → veloce**mente**, lenta → lenta**mente**, facile → facil**mente**. İngilizcedeki "-ly", Türkçedeki "-ca / bir şekilde".
+lentamente | yavaşça | slowly
+velocemente | hızlıca | quickly
+facilmente | kolayca | easily
+normalmente | normalde | normally
+soprattutto | özellikle, en çok | especially
+esattamente | tam olarak | exactly
+completamente | tamamen | completely
+> Guida troppo [velocemente|veloci|velocità]. | Çok hızlı kullanıyor.
+> [Normalmente|Normale|Normali] mi alzo alle sette. | Normalde yedide kalkarım.
+> Mi piace soprattutto il mare. | En çok denizi severim.
+> È esattamente quello che cercavo. | Tam aradığım şey.
+> Ho completamente dimenticato! | Tamamen unutmuşum!
+## Così... come, tanto... quanto
+! Eşitlik: **(così) alto come me** = benim kadar uzun. Miktarda: **tanto ... quanto**: Lavoro **tanto quanto** te = senin kadar çalışıyorum.
+tanto quanto | kadar (miktar) | as much as
+la differenza | fark | difference
+simile | benzer | similar
+entrambi | her ikisi de | both
+sembrare | görünmek, benzemek | to seem
+assomigliare a | benzemek (birine) | to look like
+lo stesso | aynı, aynısı | the same
+> Sono alto [come|quanto che|di] te. | Senin kadar uzunum.
+> Lavoro tanto [quanto|come che|di] lui. | Onun kadar çalışıyorum.
+> Assomigli a tua madre. | Annene benziyorsun.
+> Che differenza c'è tra i due? | İkisi arasında ne fark var?
+> Sembra facile, ma non lo è. | Kolay görünüyor ama değil.
+@ Milano mu, Napoli mi?
+Aurora: Secondo me Napoli è la città più bella d'Italia. | Bence Napoli İtalya'nın en güzel şehri.
+Tolga: Dipende. Milano è più comoda, tutto funziona meglio. | Duruma göre. Milano daha rahat, her şey daha iyi çalışıyor.
+Aurora: Ma a Napoli si mangia molto meglio! | Ama Napoli'de çok daha iyi yemek yenir!
+Tolga: Su questo sono d'accordo. Anche la gente è più simpatica. | Buna katılıyorum. İnsanlar da daha sempatik.
+Aurora: E costa meno. | Üstelik daha ucuz.
+Tolga: Sì, ma lo stipendio è migliore a Milano. | Evet ama maaş Milano'da daha iyi.
+Aurora: Hai ragione. Allora lavoriamo a Milano e mangiamo a Napoli! | Haklısın. O zaman Milano'da çalışıp Napoli'de yiyelim!
+? Tolga hangi konuda hemfikir? | Yemek | Maaş | Ulaşım
+? Tolga'ya göre Milano'nun artısı ne? | Maaş | Yemek | Deniz
+
+# 28 | A2 | Resmî işler | Questura, banka ve postanede işini görürsün
+## Allo sportello
+! Resmî yerlerde anahtar kelimeler: **lo sportello** (gişe), **il modulo** (form), **compilare** (doldurmak), **la marca da bollo** (damga pulu), **il numerino** (sıra numarası).
+lo sportello | gişe | counter
+il modulo | form | form
+compilare | (form) doldurmak | to fill in
+la firma | imza | signature
+la marca da bollo | damga pulu | revenue stamp
+la coda | sıra, kuyruk | queue
+allegare | eklemek (belge) | to attach
+> Deve [compilare|completo|scritto] questo modulo. | Bu formu doldurmanız gerekiyor.
+> C'è una [coda|cosa|casa] lunghissima! | Çok uzun bir sıra var!
+> Manca la firma qui in fondo. | Burada altta imza eksik.
+> A quale sportello devo andare? | Hangi gişeye gitmem gerekiyor?
+> Serve una marca da bollo da sedici euro. | On altı avroluk damga pulu gerekiyor.
+## Il permesso
+! **Rinnovare** (yenilemek), **scadere** (süresi dolmak): Il permesso **scade** a giugno. **la scadenza** son tarih. **la ricevuta** (makbuz) izin gelene kadar çok önemlidir, kaybetme.
+rinnovare | yenilemek | to renew
+scadere | süresi dolmak | to expire
+la scadenza | son tarih | deadline
+la ricevuta | makbuz, alındı | receipt
+la questura | emniyet müdürlüğü | police headquarters
+la domanda | soru; başvuru | question; application
+la cittadinanza | vatandaşlık | citizenship
+> Il mio permesso [scade|finisce di|scadenza] a giugno. | İznim haziranda doluyor.
+> Devo [rinnovare|nuovo|rinnovo] il permesso di soggiorno. | Oturma iznimi yenilemem lazım.
+> Conservi la ricevuta, è importante. | Makbuzu saklayın, önemli.
+> Ho fatto domanda per la cittadinanza. | Vatandaşlık için başvurdum.
+> Ho un appuntamento in questura lunedì. | Pazartesi emniyette randevum var.
+## In banca
+! **aprire un conto** (hesap açmak), **fare un bonifico** (havale yapmak), **prelevare** (para çekmek), **il bancomat** (hem ATM hem banka kartı).
+il conto corrente | vadesiz hesap | current account
+il bonifico | havale | bank transfer
+prelevare | para çekmek | to withdraw
+il bancomat | ATM; banka kartı | ATM
+la commissione | komisyon, ücret | fee
+lo stipendio | maaş | salary
+versare | yatırmak; dökmek | to deposit
+> Vorrei aprire un [conto corrente|contorno|contanti]. | Vadesiz hesap açmak istiyorum.
+> Ti faccio un [bonifico|bancomat|biglietto] domani. | Sana yarın havale yaparım.
+> C'è una commissione per prelevare? | Para çekmek ücretli mi?
+> Lo stipendio arriva il dieci. | Maaş ayın onunda geliyor.
+> Il bancomat è fuori servizio. | ATM çalışmıyor.
+## Alla posta
+! **spedire** (göndermek), **la raccomandata** (taahhütlü mektup), **il destinatario** (alıcı), **il mittente** (gönderen). Kapında **avviso di giacenza** bulursan paket postanede seni bekliyor.
+spedire | göndermek, postalamak | to ship
+la raccomandata | taahhütlü mektup | registered letter
+ritirare | teslim almak; çekmek | to pick up
+il mittente | gönderen | sender
+il francobollo | posta pulu | stamp
+il peso | ağırlık | weight
+pesare | tartmak, ağırlığı olmak | to weigh
+> Vorrei [spedire|spendere|spegnere] un pacco in Turchia. | Türkiye'ye paket göndermek istiyorum.
+> Devo [ritirare|riposare|riparare] una raccomandata. | Taahhütlü mektup teslim almam lazım.
+> Quanto pesa il pacco? | Paket kaç kilo?
+> In quanti giorni arriva? | Kaç günde varır?
+> Scriva qui il nome del mittente. | Gönderenin adını buraya yazın.
+## Non ho capito bene
+! Anlamadığında: **Può ripetere?**, **Cosa significa ...?** (ne demek), **Me lo può scrivere?** (yazar mısınız), **Cioè?** (yani?). Bu dört kalıp seni her yerden kurtarır.
+significare | anlamına gelmek | to mean
+cioè | yani | that is
+per esempio | mesela, örneğin | for example
+chiaro | açık, net | clear
+confermare | onaylamak | to confirm
+di nuovo | tekrar, yeniden | again
+la fotocopia | fotokopi | photocopy
+> Cosa [significa|dice di|vuole] "scadenza"? | "Scadenza" ne demek?
+> Me lo può [scrivere|scritto|scrive], per favore? | Bana yazabilir misiniz lütfen?
+> Cioè, devo tornare domani? | Yani yarın tekrar mı gelmeliyim?
+> Può spiegarmelo di nuovo? | Tekrar açıklayabilir misiniz?
+> Adesso è tutto chiaro, grazie. | Şimdi her şey net, teşekkürler.
+@ Questura'da
+Impiegata: Il prossimo! Mi dica. | Sıradaki! Buyurun.
+Yusuf: Buongiorno, devo rinnovare il permesso di soggiorno. | Günaydın, oturma iznimi yenilemem gerekiyor.
+Impiegata: Quando scade? | Ne zaman doluyor?
+Yusuf: Il quindici marzo. | On beş martta.
+Impiegata: Ha il modulo e le fotocopie del passaporto? | Form ve pasaport fotokopileriniz var mı?
+Yusuf: Il modulo sì, ma le fotocopie... cosa significa "tutte le pagine"? | Form var, ama fotokopiler... "bütün sayfalar" ne demek?
+Impiegata: Significa anche le pagine vuote. C'è una copisteria qui accanto. | Boş sayfalar da demek. Yanda bir fotokopici var.
+Yusuf: Devo fare di nuovo la coda? | Tekrar sıraya mı girmem gerekiyor?
+Impiegata: No, torni direttamente da me. | Hayır, doğrudan bana gelin.
+? Yusuf'un nesi eksik? | Fotokopileri | Formu | Pasaportu
+? Dönünce ne yapacak? | Doğrudan görevliye gidecek | Tekrar sıraya girecek | Yarın gelecek
+
+# 29 | A2 | Telefonda ve internette | Arar, yazışır, randevu alırsın
+## Pronto?
+! Telefon açılışı: **Pronto?** (Alo). Kendini **Sono Elif** ya da **Parla Elif** diye tanıt. Birini istemek: **C'è Marco?** / **Vorrei parlare con...** Not: **lasciare un messaggio**.
+la segreteria | telesekreter; sekreterlik | voicemail; front office
+la chiamata | arama | call
+occupato | meşgul, dolu | busy
+richiamare | geri aramak | to call back
+attendere | beklemek (resmî) | to hold, to wait
+sbagliare numero | yanlış numara çevirmek | to have the wrong number
+la batteria | pil, şarj | battery
+> Pronto, [vorrei|voglio di|volere] parlare con la signora Conti. | Alo, Conti Hanım'la görüşmek istiyorum.
+> La linea è [occupata|occupato|preoccupata]. | Hat meşgul.
+> Può richiamare più tardi? | Daha sonra arayabilir misiniz?
+> Attenda in linea, per favore. | Hatta bekleyin lütfen.
+> Mi dispiace, ha sbagliato numero. | Üzgünüm, yanlış numara.
+## Ti scrivo una mail
+! Resmî mail: **Gentile dottoressa Bruni,** ile başlar, **Cordiali saluti** ile biter. Arkadaşa: **Ciao Luca,** ve **A presto / Un abbraccio**.
+egregio | sayın (çok resmî) | dear (very formal)
+cordiali saluti | saygılarımla | kind regards
+in allegato | ekte | attached
+inoltrare | iletmek (mail) | to forward
+il sito | site | website
+la password | şifre | password
+scaricare | indirmek | to download
+> In [allegato|allegro|alto] trova il mio curriculum. | Ekte özgeçmişimi bulabilirsiniz.
+> [Cordiali|Cari di|Gentile] saluti, Elif Kaya. | Saygılarımla, Elif Kaya.
+> Ho dimenticato la password. | Şifremi unuttum.
+> Puoi scaricare il modulo dal sito. | Formu siteden indirebilirsin.
+> Grazie per la sua risposta. | Cevabınız için teşekkürler.
+## Fissare un appuntamento
+! **fissare** (ayarlamak), **spostare** (kaydırmak), **disdire** (iptal etmek): Vorrei **spostare** l'appuntamento. Uygun olup olmadığı: **Le va bene giovedì?**
+fissare | ayarlamak, belirlemek | to set
+spostare | kaydırmak, yerini değiştirmek | to move
+disdire | iptal etmek | to cancel
+disponibile | müsait, mevcut | available
+l'orario | saat, tarife | schedule
+prima possibile | bir an önce | as soon as possible
+il ritardo | gecikme | delay
+> Vorrei [spostare|spesare|sposare] l'appuntamento a giovedì. | Randevuyu perşembeye almak istiyorum.
+> Devo [disdire|dire|di dire] la visita di domani. | Yarınki muayeneyi iptal etmem lazım.
+> È disponibile venerdì mattina? | Cuma sabahı müsait misiniz?
+> Le va bene alle dieci? | Saat on size uyar mı?
+> Mi scuso per il ritardo. | Gecikme için özür dilerim.
+## Me lo mandi?
+! İki küçük kelime yan yana gelince **mi → me**, **ti → te**, **ci → ce**, **vi → ve**: **me lo** mandi (onu bana gönderir misin), **te la** do (onu sana veririm). Sıra hep: kime + neyi.
+me lo | onu bana | it to me
+te lo | onu sana | it to you
+ce lo | onu bize | it to us
+la posizione | konum | location
+il gruppo | grup | group
+condividere | paylaşmak | to share
+lo schermo | ekran | screen
+> Hai il numero? [Me lo|Mi lo|Lo me] mandi? | Numara sende mi? Bana gönderir misin?
+> Le foto? [Te le|Ti le|Te li] mando stasera. | Fotoğraflar mı? Sana bu akşam gönderirim.
+> Condividi la posizione nel gruppo. | Konumu grupta paylaş.
+> Ce lo spieghi? | Bunu bize açıklar mısın?
+> Te l'ho già detto! | Sana söyledim ya!
+## Cosa danno stasera?
+! Öneri kalıpları: **Ti va di** + mastar? (canın ister mi), **Che ne dici di** + mastar? (ne dersin), **Perché non** + biz hâli? Kabul: **Ci sto!** Ret: **Magari un'altra volta**.
+ti va di | canın ister mi | do you feel like
+che ne dici | ne dersin | what do you say
+ci sto | varım | I'm in
+magari | belki; keşke | maybe; I wish
+la serie | dizi | series
+la puntata | bölüm (dizi) | episode
+il concerto | konser | concert
+> Ti va [di uscire|uscire|a uscire] stasera? | Bu akşam çıkmak ister misin?
+> Che ne [dici|pensi di|fai] di andare al concerto? | Konsere gitmeye ne dersin?
+> [Ci sto|Ci sono stato|Sto]! A che ora? | Varım! Saat kaçta?
+> Magari un'altra volta, sono stanca. | Belki başka zaman, yorgunum.
+> Hai visto l'ultima puntata? | Son bölümü izledin mi?
+@ Randevuyu kaydırmak
+Segretaria: Studio dentistico Ferri, buongiorno. | Ferri diş kliniği, günaydın.
+Nazlı: Buongiorno, sono Nazlı Demir. Ho un appuntamento domani alle nove. | Günaydın, ben Nazlı Demir. Yarın dokuzda randevum var.
+Segretaria: Sì, la vedo. Mi dica. | Evet, görüyorum. Buyurun.
+Nazlı: Purtroppo ho un impegno. Posso spostarlo? | Maalesef işim çıktı. Kaydırabilir miyim?
+Segretaria: Certo. Le va bene giovedì alle undici? | Tabii. Perşembe on bir uyar mı?
+Nazlı: La mattina lavoro. C'è qualcosa nel pomeriggio? | Sabahları çalışıyorum. Öğleden sonra bir şey var mı?
+Segretaria: Alle sedici e trenta. | On altı otuz.
+Nazlı: Perfetto. Me lo può confermare con un messaggio? | Harika. Mesajla onaylayabilir misiniz?
+Segretaria: Senz'altro. A giovedì! | Elbette. Perşembeye görüşürüz!
+? Yeni randevu ne zaman? | Perşembe 16.30 | Perşembe 11.00 | Yarın 9.00
+? Nazlı neden sabah gelemiyor? | Çalışıyor | Uyuyor | Yolda
+
+# 30 | A2 | A2 bitiyor | Kendi hayatını rahatça anlatırsın
+## Mi trovo bene qui
+! **trovarsi bene** = memnun olmak, rahat etmek. **mi manca** = özlüyorum: **Mi manca mia madre** ("annem bana eksik"). piacere gibi çalışır: **mi mancano** gli amici.
+mi manca | özlüyorum (tek) | I miss
+mi mancano | özlüyorum (çok) | I miss
+trovarsi bene | memnun olmak, rahat etmek | to feel at home
+abituarsi a | alışmak | to get used to
+straniero | yabancı | foreign, foreigner
+l'estero | yurt dışı | abroad
+la nostalgia | özlem | homesickness
+> Mi [manca|manco|mancano] la cucina di mia madre. | Annemin yemeklerini özlüyorum.
+> Mi [mancano|manca|manchi] i miei amici. | Arkadaşlarımı özlüyorum.
+> All'inizio era difficile, ma mi sono abituato. | Başta zordu ama alıştım.
+> Mi trovo bene in questa città. | Bu şehirde rahatım.
+> Hai mai vissuto all'estero? | Hiç yurt dışında yaşadın mı?
+## Il mio lavoro
+! İş anlatırken: **lavoro come** cameriere (garson olarak), **mi occupo di** (-le ilgileniyorum), **un contratto a tempo determinato / indeterminato** (süreli / süresiz).
+occuparsi di | ilgilenmek, uğraşmak | to deal with
+il collega | iş arkadaşı | colleague
+il capo | patron, şef | boss
+il turno | vardiya, sıra | shift
+le ferie | yıllık izin | paid leave
+assumere | işe almak | to hire
+a tempo pieno | tam zamanlı | full-time
+> Lavoro [come|per un|da una] cameriere in un ristorante. | Bir restoranda garson olarak çalışıyorum.
+> Mi [occupo|occupa|occupato] dei clienti. | Müşterilerle ilgileniyorum.
+> Oggi faccio il turno di notte. | Bugün gece vardiyasındayım.
+> Quando vai in ferie? | Ne zaman izne çıkıyorsun?
+> Mi hanno assunto a tempo pieno! | Beni tam zamanlı işe aldılar!
+## Feste e tradizioni
+! Bayram dilekleri: **Buon Natale**, **Buon anno**, **Buona Pasqua**, **Tanti auguri** (doğum günü ve kutlamalar). Hepsine **Grazie, altrettanto!** (size de) dersin.
+tanti auguri | iyi ki doğdun, kutlu olsun | best wishes
+altrettanto | size de, aynen | likewise
+il Natale | Noel | Christmas
+la Pasqua | Paskalya | Easter
+Ferragosto | 15 Ağustos tatili | mid-August holiday
+festeggiare | kutlamak | to celebrate
+la tradizione | gelenek | tradition
+> Buon Natale! - Grazie, [altrettanto|anche|auguri]! | İyi Noeller! - Teşekkürler, size de!
+> [Tanti|Tante|Tanto] auguri, Marco! | İyi ki doğdun Marco!
+> A Ferragosto è tutto chiuso. | Ferragosto'da her yer kapalı.
+> Come festeggiate il compleanno in Turchia? | Türkiye'de doğum gününü nasıl kutlarsınız?
+> È una tradizione della mia famiglia. | Ailemin bir geleneği.
+## Nessuno, niente, qualche
+! **qualche** her zaman tekil: **qualche** libro = birkaç kitap. Aynısı **alcuni** ile çoğul: **alcuni** libri. **Nessun problema** = sorun yok. **ogni** de hep tekil.
+qualche | birkaç (tekil isimle) | a few
+alcuni | bazı, birkaç (çoğul) | some
+ognuno | herkes, her biri | everyone
+ovunque | her yerde | everywhere
+qualsiasi | herhangi bir | any
+nessun problema | sorun değil | no problem
+la maggior parte | çoğu | most
+> Ho [qualche|alcuni|qualcuno] amico italiano. | Birkaç İtalyan arkadaşım var.
+> [Alcuni|Qualche|Ogni] negozi sono chiusi. | Bazı dükkânlar kapalı.
+> Puoi chiamarmi a qualsiasi ora. | Beni her saatte arayabilirsin.
+> La maggior parte dei miei colleghi è italiana. | İş arkadaşlarımın çoğu İtalyan.
+> Nessun problema, ci penso io. | Sorun değil, ben hallederim.
+## Tutto insieme
+! A2'nin özeti: geçmiş, gelecek, küçük kelimeler (lo, gli, ci, ne). Bugün hepsini karışık göreceksin. Takıldığın cümle, tekrar edeceğin konudur.
+nel frattempo | bu arada, o sırada | in the meantime
+comunque | yine de, neyse | anyway
+per questo | bu yüzden | that's why
+finora | şimdiye kadar | so far
+il passato | geçmiş | the past
+il sogno | rüya, hayal | dream
+realizzare | gerçekleştirmek | to achieve
+> Quando sono arrivato non [conoscevo|ho conosciuto|conoscerò] nessuno. | Geldiğimde kimseyi tanımıyordum.
+> Ho tanti libri, [ne|li|ci] leggo uno al mese. | Çok kitabım var, ayda birini okuyorum.
+> Il mio sogno è aprire un ristorante, e lo realizzerò. | Hayalim bir restoran açmak ve bunu gerçekleştireceğim.
+> Finora è andato tutto bene. | Şimdiye kadar her şey iyi gitti.
+> Era tardi, comunque gli ho scritto. | Geç olmuştu, yine de ona yazdım.
+@ Bir yıl sonra
+Lucia: Da quanto tempo vivi qui ormai? | Artık ne zamandır burada yaşıyorsun?
+Kerem: Da un anno. Quando sono arrivato non capivo niente! | Bir yıldır. Geldiğimde hiçbir şey anlamıyordum!
+Lucia: E adesso parli benissimo. Ti manca la Turchia? | Şimdi ise çok iyi konuşuyorsun. Türkiye'yi özlüyor musun?
+Kerem: Mi mancano la famiglia e il cibo. Ma qui mi trovo bene. | Ailemi ve yemekleri özlüyorum. Ama burada rahatım.
+Lucia: E il lavoro? | Ya iş?
+Kerem: Mi hanno assunto a tempo indeterminato! | Beni süresiz işe aldılar!
+Lucia: Tanti auguri! Dobbiamo festeggiare. | Tebrikler! Kutlamalıyız.
+Kerem: Sì! Venerdì cucino io, piatti turchi per tutti. | Evet! Cuma ben yemek yapıyorum, herkese Türk yemekleri.
+? Kerem'in yeni sözleşmesi nasıl? | Süresiz | Süreli | Yarı zamanlı
+? Cuma ne olacak? | Kerem yemek yapacak | Restorana gidecekler | Türkiye'ye gidecek

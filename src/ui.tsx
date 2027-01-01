@@ -7,8 +7,10 @@ const P: Record<string, string> = {
   check: 'M5 12.5l4.5 4.5L19 7.5', x: 'M6 6l12 12M18 6L6 18', dots: 'M5.5 12h.01M12 12h.01M18.5 12h.01',
   search: 'M11 18a7 7 0 100-14 7 7 0 000 14zM16.2 16.2L20.5 20.5', tune: 'M4 8h9M17 8h3M4 16h3M11 16h9M15 5.8a2.2 2.2 0 100 4.4 2.2 2.2 0 000-4.4zM9 13.8a2.2 2.2 0 100 4.4 2.2 2.2 0 000-4.4z',
   note: 'M9 17.5a2.5 2 0 11-5 0 2.5 2 0 015 0zM20 15.5a2.5 2 0 11-5 0 2.5 2 0 015 0zM9 17.5V6l11-2v11.5', image: 'M4 5.5h16v13H4zM4 15.5l4.5-4.5 4 4 2.5-2.5 5 5M15.5 9.5h.01',
-  grip: 'M5 9h14M5 15h14', del: 'M9 6h11v12H9l-6-6zM12.5 9.5l5 5M17.5 9.5l-5 5', play: 'M8 5.5v13l10.5-6.5z', camera: 'M4 8h3.5L9 5.5h6L16.5 8H20v11H4zM12 16.5a3.4 3.4 0 100-6.8 3.4 3.4 0 000 6.8z', share: 'M12 15V4M8 7.5L12 3.5l4 4M6 11H5v9h14v-9h-1',
+  sound: 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4.2 4.2 0 010 6M18 6.5a7.8 7.8 0 010 11', grip: 'M5 9h14M5 15h14', del: 'M9 6h11v12H9l-6-6zM12.5 9.5l5 5M17.5 9.5l-5 5', play: 'M8 5.5v13l10.5-6.5z', camera: 'M4 8h3.5L9 5.5h6L16.5 8H20v11H4zM12 16.5a3.4 3.4 0 100-6.8 3.4 3.4 0 000 6.8z', share: 'M12 15V4M8 7.5L12 3.5l4 4M6 11H5v9h14v-9h-1',
 };
+/** Ortak düğme yazıları; kardeş uygulama kendi dilini verir */
+export const T = { back: 'Back', cancel: 'Cancel', save: 'Save', undo: 'Undo' };
 export const Icon = ({ n, s = 22 }: { n: string; s?: number }) => (
   <svg width={s} height={s} viewBox="0 0 24 24" fill={n === 'play' ? 'currentColor' : 'none'} stroke="currentColor" stroke-width={n === 'dots' ? 2.6 : 1.8} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={P[n]} /></svg>
 );
@@ -68,7 +70,7 @@ export const Page = ({ title, right, children, foot, bare }: { title?: Component
   const [sc, setSc] = useState(false);
   return (
     <>
-      <header class={`bar ${sc ? 'lined' : ''} ${bare ? 'bare' : ''}`}><IconBtn n="back" label="Back" onClick={back} /><strong>{title}</strong><span class="r">{right}</span></header>
+      <header class={`bar ${sc ? 'lined' : ''} ${bare ? 'bare' : ''}`}><IconBtn n="back" label={T.back} onClick={back} /><strong>{title}</strong><span class="r">{right}</span></header>
       <div class="scroll" onScroll={e => setSc((e.currentTarget as HTMLElement).scrollTop > 4)}>{children}</div>
       {foot && <footer class="foot">{foot}</footer>}
     </>
@@ -83,7 +85,7 @@ export function menu(title: string | null, items: MenuItem[], sub?: string) {
     </Sheet>
   ));
 }
-export function ask(title: string, text: string, yes: string, run: () => void, no = 'Cancel') {
+export function ask(title: string, text: string, yes: string, run: () => void, no = T.cancel) {
   const id = open('sheet', () => (
     <Sheet title={title} sub={text} foot={<><button type="button" class="btn ghost" onClick={() => close(id)}>{no}</button><button type="button" class="btn" onClick={() => { close(id); run() }}>{yes}</button></>} />
   ));
@@ -96,7 +98,7 @@ function PromptView({ title, value, save, o, close }: any) {
   useEffect(() => { const t = setTimeout(() => ref.current?.focus({ preventScroll: true }), 60); return () => clearTimeout(t) }, []);
   const go = () => { save(v.trim()); close() };
   return (
-    <Sheet title={<span class="row-head">{title}<button type="button" class="btn sm" onClick={go}>{o.ok ?? 'Save'}</button></span>}>
+    <Sheet title={<span class="row-head">{title}<button type="button" class="btn sm" onClick={go}>{o.ok ?? T.save}</button></span>}>
       {o.area
         ? <textarea ref={ref} class="field" rows={7} value={v} placeholder={o.ph} onInput={e => setV(e.currentTarget.value)} />
         : <input ref={ref} class="field" value={v} placeholder={o.ph} maxLength={60} enterKeyHint="done" onInput={e => setV(e.currentTarget.value)} onKeyDown={e => e.key === 'Enter' && go()} />}
@@ -106,7 +108,7 @@ function PromptView({ title, value, save, o, close }: any) {
 
 export const Toast = () => {
   const t = toastS.value;
-  return <div class="toasts" aria-live="polite">{t && <div class="toast" key={t.id}><span>{t.text}</span>{t.undo && <button type="button" onClick={() => { t.undo!(); toastS.value = null }}>Undo</button>}</div>}</div>;
+  return <div class="toasts" aria-live="polite">{t && <div class="toast" key={t.id}><span>{t.text}</span>{t.undo && <button type="button" onClick={() => { t.undo!(); toastS.value = null }}>{T.undo}</button>}</div>}</div>;
 };
 
 export function Stepper({ label, value, text, set, min = 0, max = 999, step = 1 }: { label: string; value: number; text?: string; set: (n: number) => void; min?: number; max?: number; step?: number }) {

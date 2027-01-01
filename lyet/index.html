@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Lyet</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="description" content="Günde 15-20 dakikayla, 360 günde İtalyanca.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lyet">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<!--splash-->
+<script>try{var m=localStorage.getItem('lyet-theme');if(m&&m!='auto')document.documentElement.dataset.mode=m;
+// Açılış yalnızca uygulama yeni açılınca oynar
+if(sessionStorage.getItem('lyet-intro'))document.documentElement.dataset.intro='off';sessionStorage.setItem('lyet-intro','1')}catch(e){}
+setTimeout(function(){var i=document.getElementById('intro');if(i)i.remove()},6000)</script>
+<style>
+#intro{position:fixed;inset:0;z-index:100;background:#000;overflow:hidden;touch-action:none}
+[data-intro=off] #intro{display:none}
+#intro div{position:absolute;inset:0;background:#000}
+#intro .i-t{clip-path:inset(0 0 calc(50% - .5px) 0)}#intro .i-b{clip-path:inset(50% 0 0 0)}
+.i-m{position:absolute;left:50%;top:50%;width:1px;height:1px;overflow:visible}
+.i-j{transform:scale(.46) translate(-256px,-250px)}
+.i-k{animation:i-k .2s cubic-bezier(.5,0,.9,.6) both}
+.i-k0{animation-delay:.05s}.i-k1{animation-delay:.165s}.i-k2{animation-delay:.28s}.i-k3{animation-delay:.395s}.i-k4{animation-delay:.51s}.i-k5{animation-delay:.625s}
+.i-g{stroke-dasharray:320;animation:i-g .3s cubic-bezier(.2,.8,.2,1) both}
+.i-lean{transform-origin:336px 424px;animation:i-p .42s .98s cubic-bezier(.5,0,.35,1.35) both}
+@keyframes i-k{0%{transform:translateY(-520px);opacity:0}25%{opacity:1}100%{transform:none}}
+@keyframes i-g{0%{stroke-dashoffset:-320;opacity:0}1%{opacity:1}100%{stroke-dashoffset:0}}
+@keyframes i-p{0%{transform:rotate(0)}100%{transform:rotate(8deg)}}
+#intro.open{background:none;pointer-events:none}
+#intro.open .i-t{animation:i-up .62s cubic-bezier(.7,0,.2,1) forwards}#intro.open .i-b{animation:i-dn .62s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes i-up{to{transform:translateY(-52%)}}@keyframes i-dn{to{transform:translateY(52%)}}
+#intro.open+#app{animation:i-land .75s cubic-bezier(.2,.8,.2,1) both}
+@keyframes i-land{from{transform:scale(1.09)}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}}
+</style>
+</head>
+<body><div id="intro" aria-hidden="true"><div class="i-t"><!--mark--></div><div class="i-b"><!--mark--></div></div><div id="app"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>

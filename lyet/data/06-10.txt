@@ -1,0 +1,410 @@
+# 6 | A1 | Birden çok | Çoğul yapar, sayar, renk söylersin
+## Libri e case
+! Çoğulda sona ek gelmez, son harf değişir: **-o → -i** (libro, libri), **-a → -e** (casa, case), **-e → -i** (chiave, chiavi).
+i libri | kitaplar | books
+le case | evler | houses
+le chiavi | anahtarlar | keys
+le persone | insanlar, kişiler | people
+i bambini | çocuklar | children
+tanti | bir sürü, çok (erkek çoğul)
+tante | bir sürü, çok (dişi çoğul)
+> Ho due [libri|libro|libre]. | İki kitabım var.
+> Ci sono tante [case|casa|casi] vecchie. | Bir sürü eski ev var.
+> Dove sono le [chiavi|chiave|porte]? | Anahtarlar nerede?
+> Ci sono tante persone qui. | Burada bir sürü insan var.
+> Anna ha tre bambini. | Anna'nın üç çocuğu var.
+## I, gli, le
+! "the"nın çoğulları: **il → i** (i libri), **lo ve l' → gli** (gli studenti, gli amici), **la → le** (le case). gli "lyi" gibi okunur.
+gli amici | arkadaşlar | friends
+gli studenti | öğrenciler | students
+gli occhi | gözler | eyes
+i capelli | saçlar | hair
+le mani | eller | hands
+le scarpe | ayakkabılar | shoes
+i soldi | para | money
+> [Gli|I|Le] studenti sono italiani. | Öğrenciler İtalyan.
+> [I|Gli|Le] miei libri sono a casa. | Kitaplarım evde.
+> [Le|I|Gli] scarpe sono nuove. | Ayakkabılar yeni.
+> Gli amici di Marco sono simpatici. | Marco'nun arkadaşları sempatik.
+> Non ho soldi. | Param yok.
+## I colori
+! Renkler de isme uyar: la borsa ross**a**, le scarpe ross**e**, i libri ross**i**. **blu** ve **rosa** ise hiç değişmez.
+rosso | kırmızı
+bianco | beyaz
+nero | siyah
+verde | yeşil
+blu | mavi, lacivert
+giallo | sarı
+il colore | renk | color
+> Le scarpe sono [nere|neri|nera]. | Ayakkabılar siyah.
+> Vorrei un vino [rosso|rossa|rossi]. | Kırmızı şarap istiyorum.
+> Di che colore è la macchina? | Araba ne renk?
+> Ha gli occhi verdi. | Yeşil gözleri var.
+> La mia borsa è blu. | Çantam lacivert.
+## Com'è?
+! **Com'è?** = Nasıl biri, nasıl bir şey? (nasılsın değil). Kişiyi anlatırken sıfat: è alta, è simpatica. Saç ve göz için avere: **ha** i capelli neri.
+com'è | nasıl (bir şey, biri)
+alto | uzun boylu, yüksek | tall
+basso | kısa boylu, alçak
+giovane | genç | young
+simpatico | sempatik, cana yakın
+lungo | uzun | long
+corto | kısa | short
+> [Com'è|Come sta|Dov'è] la tua ragazza? - È alta e simpatica. | Kız arkadaşın nasıl biri? - Uzun boylu ve sempatik.
+> Ha i capelli [lunghi|lungo|lunga]. | Uzun saçları var.
+> Mio fratello è basso. | Erkek kardeşim kısa boylu.
+> I miei nonni non sono giovani. | Dedemle ninem genç değil.
+> Le ragazze sono simpatiche. | Kızlar sempatik.
+## Quanti? Quante?
+! **quanto** da isme uyar: quant**i** libri, quant**e** persone. 20'den sonra sayılar bitişik: ventuno, trentadue, quarantacinque.
+quanti | kaç (erkek çoğul) | how many
+quante | kaç (dişi çoğul) | how many
+trenta, quaranta | otuz, kırk
+sessanta, settanta | altmış, yetmiş
+ottanta, novanta | seksen, doksan
+cento | yüz | hundred
+mille | bin | thousand
+> [Quante|Quanti|Quanto] persone ci sono? | Kaç kişi var?
+> [Quanti|Quante|Quanta] libri hai? - Trentadue. | Kaç kitabın var? - Otuz iki.
+> Il telefono costa cento euro. | Telefon yüz avro.
+> Mio nonno ha ottanta anni. | Dedem seksen yaşında.
+> In questa casa ci sono sei stanze. | Bu evde altı oda var.
+@ Kayıp çanta
+Signora: Scusi, non c'è la mia borsa! | Affedersiniz, çantam yok!
+Ragazzo: Com'è la borsa, signora? | Çanta nasıl bir şey hanımefendi?
+Signora: È piccola e rossa. Ci sono le chiavi e i soldi! | Küçük ve kırmızı. İçinde anahtarlar ve para var!
+Ragazzo: È questa? | Bu mu?
+Signora: No, questa è nera. | Hayır, bu siyah.
+Ragazzo: E quella lì, sulla sedia? | Ya şuradaki, sandalyenin üstündeki?
+Signora: Sì, è la mia! Grazie mille! | Evet, benimki! Çok teşekkürler!
+? Çanta ne renk? | Kırmızı | Siyah | Mavi
+? Çanta nerede? | Sandalyede | Masada | Evde
+
+# 7 | A1 | Her gün | Günlük işlerini anlatırsın
+## Io lavoro, tu lavori
+! Fiillerin çoğu **-are** ile biter. Son ek kişiyi gösterir, Türkçedeki gibi: lavor**o**, lavor**i**, lavor**a**. Geniş zaman da şimdiki zaman da budur: lavoro = çalışırım, çalışıyorum.
+lavorare | çalışmak | to work
+abitare | oturmak, ikamet etmek | to live
+studiare | ders çalışmak, okumak | to study
+mangiare | yemek yemek | to eat
+la scuola | okul | school
+l'ufficio | ofis | office
+oggi | bugün | today
+> Io [lavoro|lavori|lavora] in un bar. | Bir barda çalışıyorum.
+> Tu dove [abiti|abito|abita]? | Nerede oturuyorsun?
+> Anna [studia|studi|studio] italiano. | Anna İtalyanca çalışıyor.
+> Oggi non lavoro. | Bugün çalışmıyorum.
+> Marco mangia un panino in ufficio. | Marco ofiste sandviç yiyor.
+## Noi parliamo
+! Çoğul ekleri: noi parl**iamo**, voi parl**ate**, loro parl**ano**. loro'da vurgu baştadır: **PAR**lano.
+parlare | konuşmak | to speak
+comprare | satın almak | to buy
+guardare | bakmak, izlemek | to watch
+ascoltare | dinlemek | to listen
+la musica | müzik | music
+la televisione | televizyon | television
+insieme | birlikte | together
+> Noi [parliamo|parlate|parlano] italiano a casa. | Evde İtalyanca konuşuyoruz.
+> Voi [ascoltate|ascoltano|ascoltiamo] la musica? | Müzik dinliyor musunuz?
+> Loro [guardano|guardate|guarda] la televisione. | Televizyon izliyorlar.
+> Compriamo il pane insieme. | Ekmeği birlikte alıyoruz.
+> I miei genitori non parlano inglese. | Annemle babam İngilizce konuşmuyor.
+## Cosa fai?
+! **Fare** (yapmak) düzensizdir: faccio, fai, fa, facciamo, fate, fanno. Bir sürü kalıpta geçer: fare colazione (kahvaltı etmek), fare la spesa (market alışverişi yapmak).
+fare | yapmak | to do, to make
+faccio | yapıyorum
+la colazione | kahvaltı | breakfast
+il pranzo | öğle yemeği | lunch
+la cena | akşam yemeği | dinner
+la mattina | sabah | morning
+la sera | akşam | evening
+> Cosa [fai|faccio|fa] la sera? | Akşamları ne yaparsın?
+> La mattina [faccio|fai|fare] colazione al bar. | Sabahları barda kahvaltı ederim.
+> Marco fa la cena per noi. | Marco bize akşam yemeği yapıyor.
+> Che cosa fate oggi? | Bugün ne yapıyorsunuz?
+> A pranzo mangio un'insalata. | Öğlen salata yerim.
+## Sempre, spesso, mai
+! Sıklık kelimesi fiilden **sonra** gelir: mangio **sempre** a casa. "Asla" için iki olumsuz gerekir, Türkçedeki gibi: **non** mangio **mai** = hiç yemem.
+sempre | her zaman, hep | always
+spesso | sık sık | often
+a volte | bazen | sometimes
+mai | asla, hiç | never
+ogni giorno | her gün | every day
+la settimana | hafta | week
+il giorno | gün | day
+> Mangio [sempre|mai|ogni] a casa. | Hep evde yerim.
+> [Non|No|Mai] guardo mai la televisione. | Hiç televizyon izlemem.
+> Studio italiano ogni giorno. | Her gün İtalyanca çalışırım.
+> A volte lavoriamo la sera. | Bazen akşamları çalışırız.
+> Parli spesso con tua madre? | Annenle sık sık konuşur musun?
+## Dopo il lavoro
+! **prima di** (-den önce), **dopo** (-den sonra). İkisi de isimden **önce** gelir, Türkçenin tersine: **dopo il lavoro** = işten sonra.
+dopo | sonra, -den sonra | after
+prima | önce | before
+la palestra | spor salonu | gym
+cucinare | yemek pişirmek | to cook
+tornare | dönmek | to return
+stanco | yorgun | tired
+poi | sonra, ondan sonra | then
+> [Dopo|Prima|Poi] il lavoro torno a casa. | İşten sonra eve dönerim.
+> Prima studio, [poi|mai|sempre] guardo un film. | Önce çalışırım, sonra film izlerim.
+> Sono stanca ma cucino. | Yorgunum ama yemek yapıyorum.
+> Oggi siamo in palestra insieme. | Bugün birlikte spor salonundayız.
+> A che ora torni a casa? | Eve kaçta dönüyorsun?
+@ Hafta içi
+Sara: Ciao Kaan, che cosa fai la sera? | Selam Kaan, akşamları ne yapıyorsun?
+Kaan: Dopo il lavoro sono sempre in palestra. Poi cucino. | İşten sonra hep spor salonundayım. Sonra yemek yaparım.
+Sara: Ogni giorno? Non sei mai stanco? | Her gün mü? Hiç yorgun olmuyor musun?
+Kaan: A volte sì! E tu? | Bazen evet! Ya sen?
+Sara: Io studio, poi guardo un film con Paolo. | Ben ders çalışıyorum, sonra Paolo'yla film izliyorum.
+Kaan: Abitate insieme? | Birlikte mi oturuyorsunuz?
+Sara: Sì, abbiamo una casa piccola in centro. | Evet, merkezde küçük bir evimiz var.
+? Kaan işten sonra ne yapıyor? | Spora gidiyor | Ders çalışıyor | Film izliyor
+? Sara ve Paolo'nun evi nerede? | Merkezde | Okulun yanında | Denizde
+
+# 8 | A1 | Saat kaç? | Saati, günleri söyler, plan yaparsın
+## Che ore sono?
+! Saat çoğuldur: **sono le** tre = saat üç. Yalnız bir, öğlen ve gece yarısı tekil: **è l'una**, è mezzogiorno. Buçuk = **e mezza**, çeyrek = **e un quarto**.
+che ore sono | saat kaç
+l'ora | saat (zaman) | hour
+e mezza | buçuk
+e un quarto | çeyrek geçe
+meno un quarto | çeyrek kala
+mezzogiorno | öğlen on iki | noon
+mezzanotte | gece yarısı | midnight
+> [Sono le|È l'|È la] tre e mezza. | Saat üç buçuk.
+> [È l'una|Sono l'una|Sono le una]. | Saat bir.
+> Che ore sono? - Sono le nove meno un quarto. | Saat kaç? - Dokuza çeyrek var.
+> È mezzogiorno, mangiamo! | Öğlen oldu, yiyelim!
+> Sono le dieci e un quarto. | Saat onu çeyrek geçiyor.
+## A che ora?
+! "Saat kaçta" = **a che ora**. Cevap **alle**: alle otto = sekizde (ama **all'una**). Aralık: **dalle** nove **alle** cinque = dokuzdan beşe.
+a che ora | saat kaçta
+alle | -de, -da (saat)
+dalle ... alle | ...-den ...-e kadar
+aprire | açmak | to open
+chiudere | kapatmak | to close
+iniziare | başlamak | to start
+finire | bitmek, bitirmek | to finish
+> A che ora [apre|apro|apri] il bar? | Bar saat kaçta açılıyor?
+> Il film inizia [alle|le|sono le] nove. | Film dokuzda başlıyor.
+> Lavoro dalle nove alle cinque. | Dokuzdan beşe kadar çalışıyorum.
+> A che ora finisci oggi? | Bugün kaçta bitiriyorsun?
+> Il negozio chiude all'una. | Mağaza birde kapanıyor.
+## Leggere e dormire
+! Diğer iki fiil ailesi **-ere** (leggere) ve **-ire** (dormire). Tek farklar: lui legg**e**, dorm**e**; voi legg**ete**, dorm**ite**; loro legg**ono**, dorm**ono**.
+leggere | okumak | to read
+scrivere | yazmak | to write
+prendere | almak | to take
+vedere | görmek | to see
+dormire | uyumak | to sleep
+partire | yola çıkmak, gitmek | to leave
+il treno | tren | train
+> Marco [dorme|dorma|dormi] fino alle dieci. | Marco ona kadar uyuyor.
+> Loro [prendono|prendano|prende] il treno. | Onlar trene biniyor.
+> Leggo un libro in italiano. | İtalyanca bir kitap okuyorum.
+> Il treno parte alle sette. | Tren yedide kalkıyor.
+> Voi scrivete sempre a vostra madre? | Annenize hep yazıyor musunuz?
+## I giorni
+! Günler küçük harfle yazılır ve hemen hepsi erkektir. **lunedì** = (bu) pazartesi; **il lunedì** = her pazartesi.
+lunedì, martedì | pazartesi, salı
+mercoledì, giovedì | çarşamba, perşembe
+venerdì | cuma | Friday
+sabato, domenica | cumartesi, pazar
+il fine settimana | hafta sonu | weekend
+domani | yarın | tomorrow
+ieri | dün | yesterday
+> [Il|Le|In] lunedì studio in biblioteca. | Pazartesileri kütüphanede çalışırım.
+> Domani è sabato, non lavoro! | Yarın cumartesi, çalışmıyorum!
+> Cosa fai domenica? | Pazar günü ne yapıyorsun?
+> Il fine settimana dormo molto. | Hafta sonu çok uyurum.
+> Il bar è chiuso il martedì. | Bar salıları kapalı.
+## Ci vediamo!
+! **Ci vediamo** = görüşürüz. Teklif ederken sadece "biz" hâlini kullan: **Mangiamo insieme?** = Birlikte yiyelim mi? **Andiamo!** = Gidelim!
+ci vediamo | görüşürüz | see you
+andiamo | gidelim, gidiyoruz | let's go
+libero | boş, müsait, özgür | free
+va bene | tamam, olur | okay
+purtroppo | maalesef | unfortunately
+l'appuntamento | randevu, buluşma | appointment
+presto | erken, yakında | early, soon
+> Sei [libero|stanco|domani] venerdì sera? | Cuma akşamı müsait misin?
+> Purtroppo lavoro. Sabato? | Maalesef çalışıyorum. Cumartesi?
+> Va bene, [ci vediamo|andiamo|siamo] alle otto! | Tamam, sekizde görüşürüz!
+> Ho un appuntamento con il medico. | Doktorla randevum var.
+> Andiamo insieme? | Birlikte gidelim mi?
+@ Sinema planı
+Marta: Ciao! Sei libero sabato sera? | Selam! Cumartesi akşamı müsait misin?
+Ali: Purtroppo sabato lavoro. Domenica? | Maalesef cumartesi çalışıyorum. Pazar?
+Marta: Domenica va bene. C'è un bel film. | Pazar olur. Güzel bir film var.
+Ali: A che ora inizia? | Saat kaçta başlıyor?
+Marta: Alle nove meno un quarto. | Dokuza çeyrek kala.
+Ali: Allora mangiamo insieme prima? | O zaman önce birlikte yiyelim mi?
+Marta: Sì! Ci vediamo alle sette al bar. | Evet! Yedide barda görüşürüz.
+? Film saat kaçta? | 20.45 | 21.15 | 19.00
+? Hangi gün buluşuyorlar? | Pazar | Cumartesi | Cuma
+
+# 9 | A1 | Nereye? | Gideceğin yeri ve yolu söylersin
+## Vado, vai, va
+! **Andare** (gitmek) düzensiz: vado, vai, va, andiamo, andate, vanno. **Şehir** için **a**, **ülke** için **in**: vado **a** Roma, vado **in** Italia. Türkçede ikisi de -e.
+andare | gitmek | to go
+vado | gidiyorum
+vai | gidiyorsun
+la città | şehir | city
+il paese | ülke, kasaba | country
+l'Italia | İtalya
+la Turchia | Türkiye
+> Domani [vado|vai|va] a Roma. | Yarın Roma'ya gidiyorum.
+> Andiamo [in|a|di] Italia. | İtalya'ya gidiyoruz.
+> Vai [a|in|di] Milano in treno? | Milano'ya trenle mi gidiyorsun?
+> I miei amici vanno in Turchia. | Arkadaşlarım Türkiye'ye gidiyor.
+> Roma è una città bellissima. | Roma çok güzel bir şehir.
+## In centro, al mare
+! Yerlerin bir kısmı **a**, bir kısmı **in** ister, ezberlenir: a casa, a scuola, **al** mare, **al** cinema ama in ufficio, in centro, in palestra, in banca. Hem "-e" hem "-de" demektir.
+il centro | merkez | center
+il mare | deniz | sea
+la montagna | dağ | mountain
+la stazione | istasyon, gar | station
+la banca | banka | bank
+il ristorante | restoran | restaurant
+il cinema | sinema | cinema
+> Sabato andiamo [al|in|a] mare. | Cumartesi denize gidiyoruz.
+> Vado [in|al|a] centro con Anna. | Anna'yla merkeze gidiyorum.
+> Siamo al ristorante. | Restorandayız.
+> Dove vai? - Alla stazione. | Nereye gidiyorsun? - İstasyona.
+> D'estate vanno in montagna. | Yazın dağa giderler.
+## Vengo da
+! **Venire** (gelmek): vengo, vieni, viene, veniamo, venite, vengono. **da** = -den: vengo **da** Istanbul. Birinin yanına gitmek de da ile: vado **dal** medico = doktora.
+venire | gelmek | to come
+vengo | geliyorum
+vieni | geliyorsun
+da | -den, -dan | from
+la festa | parti, bayram | party
+perché | neden, çünkü | why, because
+volentieri | seve seve, memnuniyetle
+> [Vengo|Vieni|Viene] da Istanbul. | İstanbul'dan geliyorum.
+> Oggi vado [dal|al|in] medico. | Bugün doktora gidiyorum.
+> Vieni alla festa? - Volentieri! | Partiye geliyor musun? - Seve seve!
+> Perché non vieni con noi? | Neden bizimle gelmiyorsun?
+> Non vengo perché sono stanco. | Gelmiyorum çünkü yorgunum.
+## A destra, a sinistra
+! Yol sorarken: **Scusi, dov'è la stazione?** Yol tarifinde en çok duyacakların: dritto (düz), a destra (sağa), a sinistra (sola), girare (dönmek).
+a destra | sağa, sağda | right
+a sinistra | sola, solda | left
+dritto | düz | straight
+girare | dönmek | to turn
+la strada | yol, sokak | street
+la piazza | meydan | square
+vicino | yakın | near
+> Vai dritto e poi giri [a destra|dritta|il destro]. | Düz git, sonra sağa dön.
+> La banca è [a sinistra|sinistro|in sinistra]. | Banka solda.
+> Scusi, c'è una farmacia qui vicino? | Affedersiniz, yakında bir eczane var mı?
+> La piazza è molto vicina. | Meydan çok yakın.
+> È la prima strada a destra. | Sağdan ilk sokak.
+## Sopra, sotto, davanti
+! Yer kelimeleri isimden önce gelir: **sotto il tavolo** = masanın altında. Bazıları **a** veya **di** ister: **davanti alla** banca, **vicino al** bar.
+sopra | üstünde | above
+sotto | altında | under
+davanti a | önünde | in front of
+dietro | arkasında | behind
+accanto a | yanında | next to
+lontano | uzak | far
+l'albergo | otel | hotel
+> Il gatto è [sotto|destra|lontano] il letto. | Kedi yatağın altında.
+> L'albergo è [davanti alla|davanti la|davanti] stazione. | Otel istasyonun önünde.
+> Abito accanto a un supermercato. | Bir süpermarketin yanında oturuyorum.
+> Dietro la scuola c'è un parco. | Okulun arkasında bir park var.
+> Il mare è lontano? | Deniz uzak mı?
+@ Yol tarifi
+Ece: Scusi, dov'è la stazione? | Affedersiniz, istasyon nerede?
+Signore: Non è lontana. Vai dritto, poi giri a destra. | Uzak değil. Düz git, sonra sağa dön.
+Ece: La prima strada? | İlk sokak mı?
+Signore: No, la seconda. La stazione è davanti a un albergo. | Hayır, ikinci. İstasyon bir otelin önünde.
+Ece: C'è anche un bar? | Bir bar da var mı?
+Signore: Sì, accanto alla banca, in piazza. | Evet, bankanın yanında, meydanda.
+Ece: Grazie mille, arrivederci! | Çok teşekkürler, hoşça kalın!
+? Ece hangi sokaktan dönecek? | İkinci sokaktan sağa | İlk sokaktan sağa | İkinci sokaktan sola
+? Bar nerede? | Bankanın yanında | Otelin içinde | İstasyonda
+
+# 10 | A1 | Market | Alışveriş yapar, miktar söylersin
+## Al supermercato
+! **fare la spesa** market alışverişi, **fare shopping** giyim alışverişidir. **mi serve** = bana lazım: Mi serve il pane.
+il supermercato | süpermarket | supermarket
+la spesa | market alışverişi | groceries
+la frutta | meyve | fruit
+la verdura | sebze | vegetables
+la carne | et | meat
+il pesce | balık | fish
+il formaggio | peynir | cheese
+> Il sabato [faccio|ho|sono] la spesa. | Cumartesileri market alışverişi yaparım.
+> Non mangio la [carne|acqua|spesa]. | Et yemem.
+> Compriamo la frutta e la verdura al mercato. | Meyve ve sebzeyi pazardan alırız.
+> Questo formaggio è molto buono. | Bu peynir çok güzel.
+> Il venerdì mia nonna cucina il pesce. | Ninem cumaları balık pişirir.
+## Un chilo di mele
+! Miktardan sonra hep **di** gelir: un chilo **di** mele, una bottiglia **di** vino. Türkçede bu parça yok. 100 gram = **un etto**, şarküteride çok duyarsın.
+un chilo | bir kilo | a kilo
+mezzo chilo | yarım kilo | half a kilo
+un etto | yüz gram | 100 grams
+la bottiglia | şişe | bottle
+la mela | elma | apple
+il pomodoro | domates | tomato
+l'uovo | yumurta | egg
+> Vorrei un chilo [di|da|con] pomodori. | Bir kilo domates istiyorum.
+> Due etti [di|del|a] prosciutto, per favore. | İki yüz gram jambon lütfen.
+> Una bottiglia di acqua, grazie. | Bir şişe su, teşekkürler.
+> Mezzo chilo di mele rosse. | Yarım kilo kırmızı elma.
+> Ci sono sei uova in cucina. | Mutfakta altı yumurta var.
+## Del pane, dell'olio
+! "Biraz / birkaç" için **di + the**: **del** pane (biraz ekmek), **della** frutta, **delle** mele (birkaç elma). İngilizcedeki "some" gibi.
+del, della | biraz | some
+dei, delle | birkaç, biraz | some
+l'olio | yağ | oil
+il burro | tereyağı | butter
+il sale | tuz | salt
+la pasta | makarna | pasta
+il riso | pirinç | rice
+> Compro [del|di|dei] pane. | Biraz ekmek alıyorum.
+> Ci sono [delle|della|del] mele? | Elma var mı?
+> Vorrei della frutta. | Biraz meyve istiyorum.
+> In cucina c'è dell'olio ma non c'è il sale. | Mutfakta yağ var ama tuz yok.
+> Stasera mangiamo il riso con le verdure. | Bu akşam sebzeli pilav yiyoruz.
+## Preferisco questo
+! Bazı **-ire** fiillerinde araya **-isc-** girer: prefer**isc**o, prefer**isc**i, prefer**isc**e, prefer**isc**ono. noi ve voi'de girmez: preferiamo. capire ve finire de böyle.
+preferire | tercih etmek | to prefer
+capire | anlamak | to understand
+quale | hangi, hangisi | which
+quello | şu, o (erkek kelime) | that
+quella | şu, o (dişi kelime) | that
+fresco | taze, serin | fresh
+maturo | olgun | ripe
+> [Preferisco|Prefero|Preferisce] il pesce. | Balığı tercih ederim.
+> Loro non [capiscono|capono|capiamo] il turco. | Türkçe anlamıyorlar.
+> Quale vino preferisci? - Quello rosso. | Hangi şarabı tercih edersin? - Kırmızı olanı.
+> Il pane è fresco? | Ekmek taze mi?
+> Noi preferiamo il mare. | Biz denizi tercih ederiz.
+## Basta così
+! Tezgâhta: **Mi dica** (buyurun, söyleyin), **Altro?** (başka?), **Basta così** (bu kadar yeter). Sıra için **numero** alınır, "Chi è il prossimo?" = Sıradaki kim?
+basta così | bu kadar yeter | that's all
+altro | başka | other
+troppo | fazla, çok fazla | too much
+caro | pahalı; sevgili | expensive, dear
+la busta | poşet, zarf | bag
+la cassa | kasa | checkout
+abbastanza | yeterince | enough
+> Altro? - No, [basta così|troppo|abbastanza]. | Başka? - Hayır, bu kadar yeter.
+> È [troppo|altro|basta] caro! | Çok pahalı!
+> Vorrei anche una busta. | Bir poşet de istiyorum.
+> La cassa è lì, a destra. | Kasa orada, sağda.
+> Abbiamo abbastanza pane? | Yeterince ekmeğimiz var mı?
+@ Şarküteride
+Commesso: Buongiorno, mi dica. | Günaydın, buyurun.
+Selin: Vorrei due etti di formaggio. | İki yüz gram peynir istiyorum.
+Commesso: Quale? Questo è molto fresco. | Hangisi? Bu çok taze.
+Selin: Va bene, quello. Quanto costa il prosciutto? | Tamam, o. Jambon ne kadar?
+Commesso: Tre euro all'etto. | Yüz gramı üç avro.
+Selin: È un po' caro. Solo il formaggio, grazie. | Biraz pahalı. Sadece peynir, teşekkürler.
+Commesso: Altro? | Başka?
+Selin: No, basta così. Dov'è la cassa? | Hayır, bu kadar. Kasa nerede?
+? Selin ne aldı? | 200 gram peynir | 200 gram jambon | İkisini de
+? Jambonu neden almadı? | Pahalı buldu | Taze değildi | Et yemiyor

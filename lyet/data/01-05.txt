@@ -1,0 +1,408 @@
+# 1 | A1 | İlk selam | Selam verir, adını söylersin
+## Ciao!
+! İtalyanca yazıldığı gibi okunur, Türkçeye çok yakındır. Dikkat: **c** harfi e ve i'den önce ç gibi (ciao), diğer yerlerde k gibi (come) okunur.
+ciao | selam, hoşça kal
+buongiorno | günaydın, iyi günler
+buonasera | iyi akşamlar
+grazie | teşekkürler
+prego | rica ederim, buyurun
+sì | evet
+no | hayır
+> Ciao, Marco! | Selam Marco!
+> Buongiorno, Anna. | Günaydın Anna.
+> Sì, grazie. | Evet, teşekkürler.
+> No, grazie. | Hayır, teşekkürler.
+> Grazie! - [Prego|Ciao|No]! | Teşekkürler! - Rica ederim!
+## Io sono
+! **Essere** olmak demek. io sono = ben -im, tu sei = sen -sin. Türkçedeki gibi özne çoğu zaman söylenmez: **Sono Marco** yeter.
+io | ben
+tu | sen
+sono | (ben) -im
+sei | (sen) -sin
+e | ve
+piacere | memnun oldum
+chi | kim
+> Io [sono|sei|è] Marco. | Ben Marco'yum.
+> Tu [sei|sono|è] Anna? | Sen Anna mısın?
+> Chi sei? | Sen kimsin?
+> Sono Luca, piacere. | Ben Luca, memnun oldum.
+> Ciao, io sono Sara. E tu? | Selam, ben Sara. Ya sen?
+## Come ti chiami?
+! Ad sormak ve söylemek kalıptır, parça parça düşünme: **Come ti chiami?** = Adın ne? **Mi chiamo Elif** = Adım Elif. **ch** her zaman k okunur: chi, chiamo.
+come | nasıl
+mi chiamo | adım ...
+ti chiami | adın ...
+il nome | ad, isim
+il cognome | soyadı
+scusa | pardon, affedersin
+anche | de, da (dahi)
+> Come [ti chiami|mi chiamo|sono]? | Adın ne?
+> [Mi chiamo|Ti chiami|Sei] Elif. | Adım Elif.
+> Piacere, io sono Paolo. | Memnun oldum, ben Paolo.
+> Scusa, come ti chiami? | Pardon, adın ne?
+> Anche io mi chiamo Sara. | Benim de adım Sara.
+## Come stai?
+! **Stare** hâl hatır sorarken kullanılır: **Come stai?** = Nasılsın? **Sto bene** = İyiyim. Cevapta essere değil stare var.
+come stai | nasılsın
+sto | (ben) ...-im (hâlim)
+bene | iyi
+male | kötü
+così così | şöyle böyle
+molto | çok
+non | değil, -me/-ma
+> Ciao Luca, come [stai|sei|chiami]? | Selam Luca, nasılsın?
+> [Sto|Sono|Sei] bene, grazie. E tu? | İyiyim, teşekkürler. Ya sen?
+> Sto molto bene. | Çok iyiyim.
+> Non sto bene. | İyi değilim.
+> Anche io sto così così. | Ben de şöyle böyleyim.
+## Arrivederci
+! Birine "siz" diye seslenirken **Lei** kullanılır: **Come sta?** = Nasılsınız? Arkadaşa **ciao** ve **come stai**, tanımadığın büyüklere **buongiorno** ve **come sta**.
+arrivederci | hoşça kalın, görüşürüz
+a domani | yarın görüşürüz
+buonanotte | iyi geceler
+signore | bey, beyefendi
+signora | hanım, hanımefendi
+Lei | siz (tek kişi, kibar)
+per favore | lütfen
+> Buongiorno, signora. Come [sta|stai|sto]? | Günaydın hanımefendi. Nasılsınız?
+> Bene, grazie. E Lei? | İyiyim, teşekkürler. Ya siz?
+> Arrivederci, signor Rossi! | Hoşça kalın Rossi Bey!
+> Buonanotte, a domani. | İyi geceler, yarın görüşürüz.
+> Lei è il signor Bianchi? | Siz Bianchi Bey misiniz?
+@ Yeni komşu
+Anna: Buongiorno! | Günaydın!
+Kerem: Buongiorno, signora. Come sta? | Günaydın hanımefendi. Nasılsınız?
+Anna: Bene, grazie. Come ti chiami? | İyiyim, teşekkürler. Adın ne?
+Kerem: Mi chiamo Kerem. E Lei? | Adım Kerem. Ya siz?
+Anna: Io sono Anna. Piacere! | Ben Anna. Memnun oldum!
+Kerem: Piacere, signora Anna. Arrivederci! | Memnun oldum Anna Hanım. Hoşça kalın!
+? Anna nasıl? | İyi | Kötü | Şöyle böyle
+? Kerem neden "Come sta?" diyor? | Kibar konuşuyor | Adını soruyor | Vedalaşıyor
+
+# 2 | A1 | Ben kimim | Nereli olduğunu ve ne iş yaptığını söylersin
+## Sono turco, sono turca
+! İtalyancada kelimelerin cinsiyeti vardır. Erkek **-o**, kadın **-a** ile biter: turc**o** / turc**a**. Kendin için de buna göre konuşursun. **-e** ile bitenler (francese) ikisi için aynıdır.
+turco | Türk (erkek)
+turca | Türk (kadın)
+italiano | İtalyan (erkek), İtalyanca
+italiana | İtalyan (kadın)
+francese | Fransız
+di dove sei | nerelisin
+di | -in, -li, -den
+> Sono Ali, sono [turco|turca|italiana]. | Ben Ali, Türküm.
+> Elif è [turca|turco|italiano]. | Elif Türk.
+> Di dove sei? - Sono di Ankara. | Nerelisin? - Ankaralıyım.
+> Tu sei italiana? - No, sono francese. | Sen İtalyan mısın? - Hayır, Fransızım.
+> Non sono italiano, sono turco. | İtalyan değilim, Türküm.
+## Lui, lei
+! Türkçedeki tek "o" İtalyancada ikiye ayrılır: **lui** erkek, **lei** kadın. İkisi de **è** ile gider. Dikkat: **è** (-dir) ile **e** (ve) farklıdır.
+lui | o (erkek)
+lei | o (kadın)
+è | -dir, (o) ...
+amico | arkadaş (erkek)
+amica | arkadaş (kadın)
+un | bir (erkek kelime)
+una | bir (dişi kelime)
+> Lui [è|e|sei] Marco. | O Marco.
+> Lei è una [amica|amico|signore]. | O bir arkadaş (kadın).
+> Chi è lui? - È un amico. | O kim? - Bir arkadaş.
+> Lei è Giulia ed è italiana. | O Giulia ve İtalyan.
+> Anna è una amica di Sara. | Anna, Sara'nın bir arkadaşı.
+## Noi, voi, loro
+! Çoğulda: **noi siamo** biziz, **voi siete** sizsiniz, **loro sono** onlar. Dikkat: **sono** hem "ben -im" hem "onlar" demektir, özneye bak.
+noi | biz
+voi | siz (birden çok kişi)
+loro | onlar
+siamo | (biz) -iz
+siete | (siz) -siniz
+turchi | Türkler
+italiani | İtalyanlar
+> Noi [siamo|siete|sono] turchi. | Biz Türküz.
+> Voi [siete|siamo|sei] italiani? | Siz İtalyan mısınız?
+> Loro [sono|siamo|è] amici. | Onlar arkadaş.
+> Di dove siete? | Nerelisiniz?
+> Io e Marco siamo amici. | Ben ve Marco arkadaşız.
+## Che lavoro fai?
+! Meslek sorusu **Che lavoro fai?** kelimesi kelimesine "ne iş yaparsın". Cevapta bir demeye gerek yok: **Sono studente**.
+il lavoro | iş
+che lavoro fai | ne iş yaparsın
+studente | öğrenci (erkek)
+studentessa | öğrenci (kadın)
+cuoco | aşçı
+medico | doktor
+insegnante | öğretmen
+> Che lavoro fai? - Sono [studente|lavoro|nome]. | Ne iş yaparsın? - Öğrenciyim.
+> Anna è insegnante. | Anna öğretmen.
+> Marco è un cuoco italiano. | Marco İtalyan bir aşçı.
+> Lei è medico? - No, è studentessa. | O doktor mu? - Hayır, öğrenci.
+> Non sono medico, sono cuoco. | Doktor değilim, aşçıyım.
+## Parlo un po' di italiano
+! **Parlare** konuşmak: io parl**o**, tu parl**i**. Dil adları küçük harfle yazılır: italiano, turco, inglese.
+parlo | konuşuyorum
+parli | konuşuyorsun
+inglese | İngiliz, İngilizce
+un po' | biraz
+capisco | anlıyorum
+non capisco | anlamıyorum
+solo | sadece
+> [Parli|Parlo|Sei] inglese? | İngilizce konuşuyor musun?
+> [Parlo|Parli|Sono] un po' di italiano. | Biraz İtalyanca konuşuyorum.
+> Scusa, non capisco. | Pardon, anlamıyorum.
+> Parlo turco e inglese. | Türkçe ve İngilizce konuşuyorum.
+> Capisco solo un po'. | Sadece biraz anlıyorum.
+@ Partide
+Giulia: Ciao! Io sono Giulia. E tu, come ti chiami? | Selam! Ben Giulia. Ya sen, adın ne?
+Deniz: Ciao, mi chiamo Deniz. | Selam, adım Deniz.
+Giulia: Di dove sei? | Nerelisin?
+Deniz: Sono turco, di Izmir. E tu sei italiana? | Türküm, İzmirliyim. Sen İtalyan mısın?
+Giulia: Sì, sono di Milano. Che lavoro fai? | Evet, Milanoluyum. Ne iş yaparsın?
+Deniz: Sono cuoco. Scusa, parlo solo un po' di italiano. | Aşçıyım. Pardon, sadece biraz İtalyanca konuşuyorum.
+Giulia: No, parli molto bene! | Hayır, çok iyi konuşuyorsun!
+? Giulia nereli? | Milano | İzmir | Ankara
+? Deniz ne iş yapıyor? | Aşçı | Öğretmen | Doktor
+
+# 3 | A1 | Çevremdeki şeyler | Eşyaları adlandırır, ne olduğunu sorarsın
+## Un libro, una borsa
+! Nesnelerin de cinsiyeti var: **-o** bitenler genelde erkek (**un** libro), **-a** bitenler dişi (**una** borsa). Kelimeyi hep başındaki parçayla birlikte ezberle.
+il libro | kitap
+la borsa | çanta
+il telefono | telefon
+la penna | kalem
+la chiave | anahtar
+la casa | ev
+la macchina | araba
+> È [un|una|la] libro. | Bir kitap.
+> È [una|un|il] borsa. | Bir çanta.
+> Io sono a casa. | Ben evdeyim.
+> È una macchina italiana. | İtalyan arabası.
+> Non è un telefono, è un libro. | Telefon değil, kitap.
+## Il o la?
+! **il** ve **la** belli bir şeyi gösterir, İngilizcedeki "the" gibi. Türkçede karşılığı yok: **la chiave** = anahtar (bildiğimiz). **-e** ile bitenler her iki cinsten olabilir: il nome, la chiave.
+il tavolo | masa
+la sedia | sandalye
+la porta | kapı
+la finestra | pencere
+il letto | yatak
+il bagno | banyo, tuvalet
+dove | nerede
+> Dov'è [il|la|una] telefono? | Telefon nerede?
+> Dov'è [la|il|un] chiave? | Anahtar nerede?
+> Scusi, dov'è il bagno? | Affedersiniz, tuvalet nerede?
+> La porta è qui. | Kapı burada.
+> Il libro è di Marco. | Kitap Marco'nun.
+## Che cos'è?
+! **questo** / **questa** = bu. Gösterdiği şeyin cinsiyetine uyar: questo libro, questa penna. **Che cos'è?** = Bu ne?
+che cos'è | (bu) ne, nedir
+questo | bu (erkek kelime)
+questa | bu (dişi kelime)
+la cosa | şey
+qui | burada
+lì | orada
+come si dice | nasıl denir
+> Che cos'è [questo|questa|una]? | Bu ne?
+> [Questa|Questo|Un] è una penna. | Bu bir kalem.
+> Come si dice "masa" in italiano? | İtalyancada "masa" nasıl denir?
+> Questo telefono è di Anna. | Bu telefon Anna'nın.
+> La borsa è lì. | Çanta orada.
+## Grande e piccolo
+! Sıfat ismin cinsiyetine uyar ve çoğu zaman **arkasından** gelir: una casa piccol**a**, un tavolo piccol**o**. **-e** ile bitenler değişmez: grande.
+grande | büyük
+piccolo | küçük
+nuovo | yeni
+vecchio | eski, yaşlı
+bello | güzel
+brutto | çirkin, kötü
+ma | ama
+> La casa è [piccola|piccolo|un]. | Ev küçük.
+> Il telefono è [nuovo|nuova|una]. | Telefon yeni.
+> È una macchina vecchia ma bella. | Eski ama güzel bir araba.
+> Il bagno è grande. | Banyo büyük.
+> Questa borsa è brutta. | Bu çanta çirkin.
+## C'è
+! Türkçedeki "var" = **c'è** (tek), **ci sono** (çok). "Yok" = **non c'è**. Yani "Evde masa var" = In casa **c'è** un tavolo.
+c'è | var (tek)
+ci sono | var (çok)
+in | -de, -da, içinde
+la stanza | oda
+la cucina | mutfak
+la luce | ışık
+il computer | bilgisayar
+> In casa [c'è|ci sono|sono] una cucina grande. | Evde büyük bir mutfak var.
+> Non [c'è|sei|sono] la luce. | Elektrik yok.
+> C'è un bagno qui? | Burada tuvalet var mı?
+> Nella stanza c'è un letto. | Odada bir yatak var.
+> Marco non c'è. | Marco yok.
+@ Yeni ev
+Sara: Ciao Emre! Questa è la casa nuova? | Selam Emre! Yeni ev bu mu?
+Emre: Sì! È piccola ma bella. | Evet! Küçük ama güzel.
+Sara: Dov'è la cucina? | Mutfak nerede?
+Emre: È qui. C'è un tavolo e c'è una finestra grande. | Burada. Bir masa var ve büyük bir pencere var.
+Sara: Bella! E il bagno? | Güzel! Ya banyo?
+Emre: Il bagno è lì, ma non c'è la luce! | Banyo orada, ama elektrik yok!
+? Ev nasıl? | Küçük ama güzel | Büyük ve yeni | Eski ve çirkin
+? Banyoda ne eksik? | Işık | Kapı | Pencere
+
+# 4 | A1 | Ailem | Aileni tanıtır, yaşını söylersin
+## Ho, hai, ha
+! **Avere** sahip olmak. "Kitabım var" = **Ho** un libro ("bir kitaba sahibim"). Baştaki **h** hiç okunmaz: ho = o.
+ho | (bende) var
+hai | (sende) var
+ha | (onda) var
+il fratello | erkek kardeş
+la sorella | kız kardeş
+il cane | köpek
+il gatto | kedi
+> [Ho|Hai|Ha] un fratello. | Bir erkek kardeşim var.
+> Tu [hai|ho|ha] una sorella? | Kız kardeşin var mı?
+> Marco [ha|ho|hai] un cane grande. | Marco'nun büyük bir köpeği var.
+> Non ho la macchina. | Arabam yok.
+> Anna ha un gatto piccolo. | Anna'nın küçük bir kedisi var.
+## Mia madre, mio padre
+! "Benim" de cinsiyete uyar: **mio** padre, **mia** madre. Tek bir aile bireyinde başa il/la gelmez; diğer şeylerde gelir: **la mia** casa.
+il padre | baba
+la madre | anne
+mio | benim (erkek kelime)
+mia | benim (dişi kelime)
+tuo | senin (erkek kelime)
+tua | senin (dişi kelime)
+la famiglia | aile
+> [Mia|Mio|Il mio] madre è turca. | Annem Türk.
+> [Mio|Mia|La mia] padre è medico. | Babam doktor.
+> Come si chiama tuo fratello? | Erkek kardeşinin adı ne?
+> La mia famiglia è grande. | Ailem büyük.
+> Dov'è la tua borsa? | Çantan nerede?
+## Quanti anni hai?
+! Yaş İtalyancada **avere** ile söylenir: **Ho 20 anni** = "20 yıla sahibim". Sono 20 anni denmez. Konuşurken venti anni kaynaşır: **vent'anni**.
+uno, due, tre | bir, iki, üç
+quattro, cinque | dört, beş
+sei, sette | altı, yedi
+otto, nove, dieci | sekiz, dokuz, on
+venti | yirmi
+l'anno | yıl
+quanti anni hai | kaç yaşındasın
+> Quanti anni [hai|sei|ho]? | Kaç yaşındasın?
+> [Ho|Sono|Hai] vent'anni. | Yirmi yaşındayım.
+> Mia sorella ha dieci anni. | Kız kardeşim on yaşında.
+> Il mio gatto ha due anni. | Kedim iki yaşında.
+> Non ho vent'anni. | Yirmi yaşında değilim.
+## Abbiamo una casa
+! Avere'nin çoğulu: **noi abbiamo**, **voi avete**, **loro hanno**. hanno da "anno" gibi okunur, h sessiz.
+abbiamo | (bizde) var
+avete | (sizde) var
+hanno | (onlarda) var
+il figlio | oğul
+la figlia | kız (evlat)
+il marito | koca
+la moglie | eş, karı
+> Noi [abbiamo|avete|hanno] una casa piccola. | Küçük bir evimiz var.
+> Loro [hanno|abbiamo|ha] un figlio. | Onların bir oğlu var.
+> Avete un cane? | Köpeğiniz var mı?
+> Mia moglie è italiana. | Eşim İtalyan.
+> Sara e suo marito hanno una figlia. | Sara ve kocasının bir kızı var.
+## Il mio ragazzo, la mia ragazza
+! **suo / sua** = onun. Sahibin değil, sahip olunan şeyin cinsiyetine uyar: **la sua macchina** hem "erkeğin arabası" hem "kadının arabası" olabilir.
+il ragazzo | oğlan, erkek arkadaş
+la ragazza | kız, kız arkadaş
+suo | onun (erkek kelime)
+sua | onun (dişi kelime)
+il nonno | dede
+la nonna | nine
+con | ile
+> La mia [ragazza|ragazzo|fratello] si chiama Elif. | Kız arkadaşımın adı Elif.
+> Marco e [sua|suo|mio] sorella sono qui. | Marco ve kız kardeşi burada.
+> Mia nonna ha un gatto. | Ninemin bir kedisi var.
+> Sono a casa con mio nonno. | Evde dedemle birlikteyim.
+> Il suo ragazzo è simpatico? | Erkek arkadaşı sempatik mi?
+@ Fotoğraftakiler
+Luca: Chi è questo? | Bu kim?
+Elif: È mio fratello. Si chiama Can. | Erkek kardeşim. Adı Can.
+Luca: Quanti anni ha? | Kaç yaşında?
+Elif: Ha dieci anni. E questa è mia madre. | On yaşında. Bu da annem.
+Luca: È bella! E tuo padre? | Güzelmiş! Ya baban?
+Elif: Mio padre è qui, con il cane. | Babam burada, köpekle.
+Luca: Avete una bella famiglia! | Güzel bir aileniz var!
+? Can kaç yaşında? | On | Yirmi | İki
+? Köpeğin yanında kim var? | Babası | Annesi | Dedesi
+
+# 5 | A1 | Barda | Kahve söyler, fiyat sorarsın
+## Vorrei un caffè
+! Sipariş verirken **voglio** (istiyorum) kaba kaçar. **Vorrei** (isterdim) kullan: **Vorrei un caffè, per favore**. Barda düz "caffè" espresso demektir.
+vorrei | istiyorum (kibar)
+il caffè | kahve (espresso)
+il cappuccino | kapuçino
+il cornetto | kruvasan
+l'acqua | su
+il tè | çay
+il bar | bar, kafe
+> [Vorrei|Voglio|Ho] un caffè, per favore. | Bir kahve istiyorum lütfen.
+> Un cappuccino e un cornetto, grazie. | Bir kapuçino ve bir kruvasan, teşekkürler.
+> Vorrei un tè con il latte. | Sütlü bir çay istiyorum.
+> C'è un bar qui? | Burada bir bar var mı?
+> Per me un'acqua, grazie. | Bana bir su, teşekkürler.
+## Quanto costa?
+! Fiyat sorma: tek şey için **Quanto costa?**, hesap için **Quant'è?** "2,50" = **due euro e cinquanta**.
+quanto costa | ne kadar (fiyat)
+quant'è | (toplam) ne kadar
+l'euro | avro
+undici, dodici | on bir, on iki
+tredici, quattordici | on üç, on dört
+quindici | on beş
+cinquanta | elli
+> Quanto [costa|è|sono] un cornetto? | Bir kruvasan ne kadar?
+> Un euro e cinquanta. | Bir avro elli.
+> Quant'è? - Quindici euro. | Ne kadar? - On beş avro.
+> Il caffè costa un euro. | Kahve bir avro.
+> Quanto costa questo libro? | Bu kitap ne kadar?
+## Lo zucchero, l'acqua
+! Erkek kelimelerde **z** veya **s + ünsüz** ile başlıyorsa **il** değil **lo**, **un** değil **uno**: lo zucchero, uno studente. Ünlüyle başlayan her kelimede **l'**: l'acqua, l'amico.
+lo zucchero | şeker
+il latte | süt
+lo studente | öğrenci
+lo zaino | sırt çantası
+l'aranciata | portakallı gazoz
+il succo | meyve suyu
+senza | -siz, -sız, olmadan
+> Un caffè senza [zucchero|acqua|bar]. | Şekersiz bir kahve.
+> Dov'è [lo|il|la] zucchero? | Şeker nerede?
+> [L'|La |Il ]acqua è qui. | Su burada.
+> È [uno|un|una] studente turco. | Türk bir öğrenci.
+> Vorrei un succo senza zucchero. | Şekersiz bir meyve suyu istiyorum.
+## Ho fame
+! Açlık, susuzluk da **avere** ile: **ho fame** = açım, **ho sete** = susadım, **ho sonno** = uykum var.
+la fame | açlık
+la sete | susuzluk
+il panino | sandviç
+la pizza | pizza
+il pane | ekmek
+il gelato | dondurma
+allora | o zaman, peki
+> [Ho|Sono|Sto] fame. | Açım.
+> Hai [sete|fame|acqua]? - Sì, vorrei un'acqua. | Susadın mı? - Evet, bir su istiyorum.
+> Allora, un panino e un'aranciata. | Peki, bir sandviç ve bir portakallı gazoz.
+> Non ho molta fame. | Pek aç değilim.
+> Il gelato è molto buono. | Dondurma çok güzel.
+## Il conto, per favore
+! **Posso ...?** = ...-ebilir miyim? En işe yarar kalıplardan: **Posso pagare?** Ödeyebilir miyim? Arkasından fiil hep mastar gelir.
+il conto | hesap
+posso | -ebilirim, ...-ebilir miyim
+pagare | ödemek
+la carta | kart, kâğıt
+i contanti | nakit
+lo scontrino | fiş
+ecco | işte, buyurun
+> Il [conto|costo|nome], per favore. | Hesap lütfen.
+> Posso [pagare|pago|paghi] con la carta? | Kartla ödeyebilir miyim?
+> Ecco lo scontrino. | Buyurun, fiş.
+> Non ho contanti. | Nakitim yok.
+> Ecco a Lei, grazie. | Buyurun, teşekkürler.
+@ Sabah kahvesi
+Barista: Buongiorno! | Günaydın!
+Can: Buongiorno. Vorrei un cappuccino e un cornetto. | Günaydın. Bir kapuçino ve bir kruvasan istiyorum.
+Barista: Con lo zucchero? | Şekerli mi?
+Can: No, senza zucchero. Quant'è? | Hayır, şekersiz. Ne kadar?
+Barista: Due euro e cinquanta. | İki avro elli.
+Can: Posso pagare con la carta? | Kartla ödeyebilir miyim?
+Barista: Certo. Ecco lo scontrino. | Tabii. Buyurun, fiş.
+Can: Grazie, buona giornata! | Teşekkürler, iyi günler!
+? Can nasıl ödüyor? | Kartla | Nakitle | Ödemiyor
+? Toplam ne kadar? | 2,50 avro | 5 avro | 1,50 avro

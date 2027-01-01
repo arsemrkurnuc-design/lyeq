@@ -1,0 +1,584 @@
+# 54 | B2 | Sağlık ve hukuk | Karmaşık işleri anlar, haklarını sorarsın
+## Dallo specialista
+! Randevu sistemi: aile hekimi **l'impegnativa** (sevk) yazar, **il CUP** üzerinden randevu alınır, **il ticket** katkı payıdır. **gli esami del sangue** = kan tahlili.
+l'impegnativa | sevk kâğıdı | referral
+il ticket | katkı payı | co-payment
+gli esami del sangue | kan tahlili | blood tests
+lo specialista | uzman | specialist
+l'intervento | ameliyat; müdahale | surgery
+la cura | tedavi, bakım | treatment
+misurare la pressione | tansiyon ölçmek | to take blood pressure
+> Senza [impegnativa|impegno|impegnato] non si può prenotare. | Sevk olmadan randevu alınamıyor.
+> Devo fare gli esami del [sangue|sale|sanguinare]. | Kan tahlili yaptırmam lazım.
+> Il medico mi ha misurato la pressione. | Doktor tansiyonumu ölçtü.
+> L'intervento è andato bene. | Ameliyat iyi geçti.
+> Quanto costa il ticket? | Katkı payı ne kadar?
+## Spiegare i sintomi
+! Ayrıntılı anlatmak: **un dolore acuto** (keskin ağrı), **mi gira la testa** (başım dönüyor), **ho la nausea** (midem bulanıyor), **va e viene** (gelip gidiyor), **da quando** ...
+mi gira la testa | başım dönüyor | I feel dizzy
+la nausea | mide bulantısı | nausea
+il sintomo | belirti | symptom
+acuto | keskin, şiddetli | sharp, acute
+svanire | geçmek, kaybolmak | to fade away
+peggiorare | kötüleşmek | to get worse
+la ferita | yara | wound
+> Mi [gira|giro|girano] la testa quando mi alzo. | Kalktığımda başım dönüyor.
+> Il dolore va e [viene|venga|vengo]. | Ağrı gelip gidiyor.
+> Da quando sono comparsi i sintomi? | Belirtiler ne zamandır var?
+> La situazione è peggiorata stanotte. | Durum bu gece kötüleşti.
+> Ho la nausea da stamattina. | Bu sabahtan beri midem bulanıyor.
+## Una denuncia
+! Karakolda: **sporgere denuncia** (şikâyetçi olmak, suç duyurusu), **il furto** (hırsızlık), **lo smarrimento** (kayıp), **il verbale**. Edilgen çok işe yarar: **Mi è stato rubato** il portafoglio.
+la denuncia | suç duyurusu, ihbar | police report
+il furto | hırsızlık | theft
+mi è stato rubato | (benden) çalındı | I had ... stolen
+lo smarrimento | kayıp, kaybetme | loss
+descrivere | tarif etmek, betimlemek | to describe
+bloccare | bloke etmek, durdurmak | to block
+la truffa | dolandırıcılık | scam
+> Mi è stato [rubato|rubare|rubata] il portafoglio. | Cüzdanım çalındı.
+> Vorrei [sporgere|spargere|spingere] denuncia. | Şikâyetçi olmak istiyorum.
+> Ho bloccato subito la carta. | Kartı hemen bloke ettim.
+> Può descrivere il ladro? | Hırsızı tarif edebilir misiniz?
+> Attenzione, è una truffa! | Dikkat, bu bir dolandırıcılık!
+## Leggere un contratto
+! Sözleşme dili: **il presente contratto** (işbu sözleşme), **le parti** (taraflar), **il preavviso** (ihbar süresi), **la clausola** (madde), **recedere** (cayma), **salvo** (hariç).
+il preavviso | ihbar süresi, önceden haber | notice
+la clausola | (sözleşme) madde | clause
+recedere da | caymak, feshetmek | to withdraw from
+salvo | hariç, -mediği sürece | except
+la penale | cayma bedeli | penalty
+valido | geçerli | valid
+la durata | süre | duration
+> Il [preavviso|previsto|preavvisato] è di sei mesi. | İhbar süresi altı ay.
+> Posso [recedere|ricevere|ricredere] dal contratto? | Sözleşmeden cayabilir miyim?
+> Il contratto ha una durata di quattro anni. | Sözleşme dört yıl süreli.
+> Non avevo letto quella clausola. | O maddeyi okumamıştım.
+> Aperto tutti i giorni, salvo il lunedì. | Pazartesi hariç her gün açık.
+## Far valere i propri diritti
+! Hakkını kibar ama net savun: **Mi risulta che** (benim bildiğim), **Ai sensi della legge** (yasa gereği), **Pretendo una risposta scritta** (yazılı cevap istiyorum), **Mi vedo costretto a** (zorunda kalıyorum).
+far valere | geçerli kılmak, savunmak | to assert
+mi risulta che | bildiğim kadarıyla | as far as I know
+costretto a | -meye mecbur | forced to
+l'avvocato | avukat | lawyer
+per iscritto | yazılı olarak | in writing
+il ricorso | itiraz (resmî) | appeal
+spettare a | hakkı olmak, düşmek | to be due to
+> Mi vedo [costretto|costruito|costrizione] a rivolgermi a un avvocato. | Bir avukata başvurmak zorunda kalıyorum.
+> Vorrei una risposta [per iscritto|scrivendo di|da scritta]. | Yazılı bir cevap istiyorum.
+> Mi risulta che le spese spettino al proprietario. | Bildiğim kadarıyla masraflar ev sahibine ait.
+> Ho fatto ricorso contro la multa. | Cezaya itiraz ettim.
+> Bisogna far valere i propri diritti. | Haklarını savunmak lazım.
+@ Karakolda
+Agente: Buonasera, mi dica. | İyi akşamlar, buyurun.
+Sude: Vorrei sporgere denuncia. Mi è stato rubato lo zaino in metropolitana. | Şikâyetçi olmak istiyorum. Metroda sırt çantam çalındı.
+Agente: A che ora è successo? | Saat kaçta oldu?
+Sude: Verso le sei. Me ne sono accorta quando stavo per scendere. | Altı gibi. İnmek üzereyken fark ettim.
+Agente: Cosa c'era dentro? | İçinde ne vardı?
+Sude: Il portatile e i documenti. La carta l'ho già bloccata. | Dizüstü bilgisayar ve kimlikler. Kartı çoktan bloke ettim.
+Agente: Ha fatto bene. Ha visto qualcuno? | İyi yapmışsınız. Birini gördünüz mü?
+Sude: Un ragazzo alto con un cappello nero, ma non ne sono sicura. | Siyah şapkalı uzun bir genç, ama emin değilim.
+Agente: Le do una copia del verbale: le servirà per i nuovi documenti. | Size tutanağın bir kopyasını vereyim: yeni kimlikler için lazım olacak.
+? Sude ne zaman fark etmiş? | İnerken | Binerken | Evde
+? Tutanak neye yarayacak? | Yeni kimlik çıkarmaya | Para iadesine | Metro kartına
+
+# 55 | B2 | Yazı dili | Resmî metin okur ve yazarsın
+## Una lettera formale
+! İskelet: **Spettabile azienda,** / **Gentile dottore,** → **Con la presente** (bu yazıyla) → **Le sarei grato se potesse** (-ebilirseniz minnettar olurum) → **In attesa di un Suo riscontro** → **Distinti saluti**.
+spettabile | sayın (kurum) | dear (company)
+con la presente | bu yazı ile | hereby
+le sarei grato se | minnettar olurum | I would be grateful if
+il riscontro | cevap, dönüş | reply, feedback
+sottoscritto | aşağıda imzası olan | undersigned
+richiedere | talep etmek | to request
+cortesemente | nazikçe, lütfen | kindly
+> Le sarei grato se [potesse|può|potrà] rispondermi. | Cevap verebilirseniz minnettar olurum.
+> In attesa di un Suo [riscontro|risposto|ritrovo], porgo distinti saluti. | Dönüşünüzü bekler, saygılar sunarım.
+> Con la presente richiedo il rimborso. | Bu yazı ile para iadesi talep ediyorum.
+> Vi chiedo cortesemente di confermare. | Onaylamanızı rica ederim.
+> Il sottoscritto dichiara quanto segue. | Aşağıda imzası olan kişi şunları beyan eder.
+## Titoli e riassunti
+! Özet çıkarmak: **Il testo tratta di** (metin -i ele alıyor), **L'autore sostiene che** (yazar savunuyor ki), **mette in evidenza** (vurguluyor), **in altre parole** (başka deyişle).
+trattare di | -i ele almak | to deal with
+l'autore | yazar | author
+mettere in evidenza | vurgulamak | to highlight
+in altre parole | başka bir deyişle | in other words
+il riassunto | özet | summary
+il brano | parça, metin | passage
+criticare | eleştirmek | to criticize
+> Il testo [tratta|tratto|trattare] di immigrazione. | Metin göçü ele alıyor.
+> L'autore [sostiene|sostiene di|sostenne stato] che la scuola sia fondamentale. | Yazar okulun temel olduğunu savunuyor.
+> In altre parole, non basta. | Başka bir deyişle, yetmez.
+> L'articolo mette in evidenza un problema serio. | Makale ciddi bir sorunu vurguluyor.
+> Devo scrivere un riassunto del brano. | Metnin özetini yazmam lazım.
+## Nominalizzare
+! Yazı dili fiili isme çevirir: aumentare → **l'aumento**, crescere → **la crescita**, costruire → **la costruzione**, cambiare → **il cambiamento**. "Fiyatlar arttı" → **l'aumento dei prezzi**.
+la costruzione | inşaat, yapım | construction
+il cambiamento | değişim | change
+la chiusura | kapanış | closure
+l'apertura | açılış | opening
+la riduzione | azalma, indirim | reduction
+la diffusione | yayılma | spread
+verificarsi | meydana gelmek | to occur
+> L'[aumento|aumentare|aumentato] dei prezzi preoccupa tutti. | Fiyat artışı herkesi endişelendiriyor.
+> Dopo la [chiusura|chiudere|chiuso] della fabbrica, molti sono partiti. | Fabrikanın kapanmasından sonra birçok kişi gitti.
+> Si è verificato un grande cambiamento. | Büyük bir değişim meydana geldi.
+> L'apertura è prevista per marzo. | Açılış mart için öngörülüyor.
+> La diffusione di internet ha cambiato tutto. | İnternetin yayılması her şeyi değiştirdi.
+## Connettivi eleganti
+! Yazı bağlaçları: **pertanto** (bu nedenle), **ovvero** (yani, başka deyişle), **bensì** (değil, ... -dir), **qualora** + congiuntivo (-diği takdirde), **in quanto** (çünkü), **nonché** (ve ayrıca).
+pertanto | bu nedenle | therefore
+ovvero | yani, başka deyişle | that is, namely
+bensì | aksine, ... değil ... | but rather
+qualora | -diği takdirde | should, in case
+in quanto | çünkü, -dığı için | as, since
+nonché | ve ayrıca | as well as
+il quesito | soru (resmî) | question
+> Qualora [avesse|avrebbe|aveva] domande, mi contatti. | Sorunuz olduğu takdirde benimle iletişime geçin.
+> Non è un costo, [bensì|però non|sebbene] un investimento. | Bu bir masraf değil, yatırım.
+> Il modulo è incompleto, pertanto non è valido. | Form eksik, bu nedenle geçerli değil.
+> Non può partecipare in quanto minorenne. | Reşit olmadığı için katılamaz.
+> Il settimo giorno, ovvero domenica. | Yedinci gün, yani pazar.
+## Scrivere un'opinione
+! Denemede üç paragraf: konu (**Oggi si discute molto di**), iki taraf (**C'è chi sostiene che ... c'è invece chi**), sonuç (**Alla luce di quanto detto**, söylenenlerin ışığında).
+c'è chi | kimileri ...-ıyor | there are those who
+alla luce di | ışığında | in light of
+il dibattito | tartışma | debate
+favorevole | lehte, olumlu | in favor
+contrario | karşı, aleyhte | against
+valutare | değerlendirmek | to evaluate
+la prospettiva | bakış açısı, perspektif | perspective
+> C'è [chi|che|cui] è favorevole e chi è contrario. | Kimi yana kimi karşı.
+> Alla [luce|lume di|luna] di quanto detto, è una scelta giusta. | Söylenenlerin ışığında bu doğru bir seçim.
+> Il dibattito è ancora aperto. | Tartışma hâlâ sürüyor.
+> Bisogna valutare i pro e i contro. | Artıları ve eksileri değerlendirmek lazım.
+> Vista da questa prospettiva, la cosa cambia. | Bu açıdan bakınca iş değişiyor.
+@ Mektubu düzeltmek
+Nehir: Mi controlli questa lettera per il Comune? | Belediyeye yazdığım şu mektubu kontrol eder misin?
+Pietro: "Ciao, voglio sapere perché la strada è chiusa." Nehir, no! | "Selam, yol neden kapalı bilmek istiyorum." Nehir, olmaz!
+Nehir: Troppo informale? | Çok mu samimi?
+Pietro: Direi! Scrivi: "Spettabile Comune, con la presente chiedo informazioni sulla chiusura della strada." | Hem de nasıl! Şöyle yaz: "Sayın Belediye, bu yazı ile yolun kapanması hakkında bilgi rica ediyorum."
+Nehir: E poi? | Sonra?
+Pietro: "Vi sarei grata se poteste indicarmi la data di apertura." | "Açılış tarihini belirtebilirseniz minnettar olurum."
+Nehir: E alla fine "baci"? | Sonuna da "öptüm" mü?
+Pietro: "Distinti saluti"! | "Saygılarımla"!
+? Nehir neyi soruyor? | Yolun neden kapalı olduğunu | Otobüs saatlerini | Vergisini
+? Pietro'ya göre mektubun sorunu ne? | Fazla samimi | Fazla uzun | Fazla resmî
+
+# 56 | B2 | Doğa ve yolculuk | İtalya'yı anlatırsın
+## Il paesaggio italiano
+! Coğrafya: **la pianura** (ova), **la collina** (tepe), **la costa** (kıyı), **il lago**, **il fiume**, **la penisola** (yarımada). Bölge: **la regione** (20 tane), sonra **la provincia**, **il comune**.
+la collina | tepe | hill
+la pianura | ova | plain
+la costa | kıyı | coast
+il fiume | nehir | river
+il lago | göl | lake
+la regione | bölge | region
+l'isola | ada | island
+> L'Italia ha venti [regioni|regione|ragioni]. | İtalya'nın yirmi bölgesi var.
+> Il Po è il [fiume|fumo|fiore] più lungo d'Italia. | Po, İtalya'nın en uzun nehridir.
+> La Toscana è famosa per le sue colline. | Toskana tepeleriyle ünlüdür.
+> La Sicilia è un'isola meravigliosa. | Sicilya harika bir ada.
+> Abbiamo fatto il giro del lago in bicicletta. | Gölün çevresini bisikletle dolaştık.
+## Nord e sud
+! Yönler: **il Nord, il Sud, il Centro**, sıfat: **settentrionale** (kuzey), **meridionale** (güney). **il dialetto** her yerde değişir. **il divario** = aradaki uçurum.
+settentrionale | kuzey(li) | northern
+meridionale | güney(li) | southern
+il dialetto | lehçe | dialect
+il divario | uçurum, fark | gap
+lo stereotipo | klişe, kalıp yargı | stereotype
+accogliente | sıcakkanlı, konuksever | welcoming
+l'usanza | âdet | custom
+> Nell'Italia [meridionale|meridionali|mezzogiorno] si cena tardi. | Güney İtalya'da akşam yemeği geç yenir.
+> Mio suocero parla solo in [dialetto|dialogo|diletto]. | Kayınpederim sadece lehçe konuşuyor.
+> È uno stereotipo, non è sempre vero. | Bu bir klişe, her zaman doğru değil.
+> La gente del sud è molto accogliente. | Güney insanı çok konuksever.
+> Ogni regione ha le sue usanze. | Her bölgenin kendi âdetleri var.
+## Viaggiare bene
+! Seyahat önerileri: **vale la pena di**, **da non perdere** (kaçırılmaz), **fuori stagione** (sezon dışı), **la meta** (varış yeri), **itinerario** (rota), **affollato** (kalabalık).
+la meta | varış yeri, hedef | destination
+l'itinerario | rota, güzergâh | itinerary
+affollato | kalabalık | crowded
+da non perdere | kaçırılmaması gereken | not to be missed
+fuori stagione | sezon dışı | off-season
+il borgo | (tarihî) küçük kasaba | hamlet, village
+esplorare | keşfetmek | to explore
+> D'estate Venezia è troppo [affollata|affollato|folla]. | Yazın Venedik çok kalabalık.
+> È uno spettacolo da non [perdere|perso|perda]. | Kaçırılmaması gereken bir gösteri.
+> Conviene viaggiare fuori stagione. | Sezon dışı gezmek daha mantıklı.
+> Abbiamo esplorato un borgo medievale. | Orta Çağ'dan kalma bir kasabayı keşfettik.
+> La prossima meta sarà la Puglia. | Bir sonraki durak Puglia olacak.
+## Il maltempo
+! Hava haberi: **rovesci** (sağanak), **temporali** (fırtınalı yağış), **allerta rossa** (kırmızı alarm), **l'alluvione** (sel), **il terremoto** (deprem), **la siccità** (kuraklık).
+il temporale | fırtınalı yağmur | thunderstorm
+l'alluvione | sel | flood
+il terremoto | deprem | earthquake
+la siccità | kuraklık | drought
+la scossa | sarsıntı; çarpılma | shock, tremor
+il danno | hasar | damage
+evacuare | tahliye etmek | to evacuate
+> È stata [avvertita|avvertito|avvertire] una scossa di terremoto. | Bir deprem sarsıntısı hissedildi.
+> L'alluvione ha causato gravi [danni|danno|donne]. | Sel ağır hasara yol açtı.
+> È previsto un temporale per stanotte. | Bu gece fırtınalı yağmur bekleniyor.
+> La siccità minaccia l'agricoltura. | Kuraklık tarımı tehdit ediyor.
+> Gli abitanti sono stati evacuati. | Sakinler tahliye edildi.
+## Cucina regionale
+! Her yemeğin bir memleketi var: **la carbonara** Roma, **il risotto** Milano, **il pesto** Genova, **la pizza** Napoli. Mutfak fiilleri: **soffriggere** (kavurmak), **scolare** (süzmek), **assaggiare**, **condire**.
+condire | soslamak, çeşnilendirmek | to season, to dress
+soffriggere | hafifçe kavurmak | to sauté
+scolare | süzmek | to drain
+l'aglio | sarımsak | garlic
+la cipolla | soğan | onion
+cuocere | pişmek, pişirmek | to cook
+al dente | diri, dişe gelir | al dente
+> [Scolate|Scolare voi|Scolando] la pasta al dente. | Makarnayı diri süzün.
+> Nella carbonara non [ci va|ci vada|va ci] la panna! | Carbonaraya krema konmaz!
+> Fate soffriggere l'aglio nell'olio. | Sarımsağı yağda kavurun.
+> L'insalata va condita all'ultimo momento. | Salata son anda soslanmalı.
+> Lasciate cuocere per venti minuti. | Yirmi dakika pişmeye bırakın.
+@ Carbonara kavgası
+Romana: Ma cosa stai mettendo in quella padella? | O tavaya ne koyuyorsun sen?
+Okan: La panna. Per la carbonara. | Krema. Carbonara için.
+Romana: La panna?! Se ti vedesse mia nonna, sverrebbe! | Krema mı?! Ninem seni görse bayılırdı!
+Okan: E allora cosa ci va? | Peki ne konur?
+Romana: Uova, pecorino, guanciale e pepe. Nient'altro. | Yumurta, pecorino, guanciale ve karabiber. Başka hiçbir şey.
+Okan: Io non mangio maiale. Posso usare il manzo? | Ben domuz yemem. Dana kullanabilir miyim?
+Romana: Si può, ma non chiamarla carbonara! | Olur ama ona carbonara deme!
+Okan: Va bene: pasta alla turca. Assaggia! | Tamam: Türk usulü makarna. Tat bakalım!
+Romana: Mmm... detto tra noi, mica male. | Mmm... laf aramızda, hiç fena değil.
+? Romana neye kızıyor? | Kremaya | Dana etine | Makarnaya
+? Okan neden guanciale kullanmıyor? | Domuz yemiyor | Pahalı | Bulamadı
+
+# 57 | B2 | İnsan ilişkileri | İnce konuları zarifçe konuşursun
+## Litigare bene
+! Kırmadan tartışmak: **Quando fai così, mi sento ...** (böyle yapınca ... hissediyorum), **Mettiti nei miei panni** (kendini yerime koy), **Ti vengo incontro** (orta yolu bulayım), **il compromesso**.
+mettersi nei panni di | kendini yerine koymak | to put oneself in someone's shoes
+venire incontro | orta yolda buluşmak, anlayış göstermek | to meet halfway
+il compromesso | uzlaşma | compromise
+ferire | yaralamak, incitmek | to hurt
+il fraintendimento | yanlış anlama | misunderstanding
+riconciliarsi | barışmak | to reconcile
+ragionevole | makul | reasonable
+> Mettiti nei miei [panni|pani|piani]! | Kendini benim yerime koy!
+> Non volevo [ferirti|ferito|ferite]. | Seni incitmek istemedim.
+> Troviamo un compromesso. | Bir uzlaşma bulalım.
+> Ti vengo incontro: pago io la metà. | Orta yolu bulalım: yarısını ben ödeyeyim.
+> Si sono riconciliati dopo anni. | Yıllar sonra barıştılar.
+## Genitori e figli
+! Aile kelimeleri: **crescere** (büyümek, büyütmek), **viziare** (şımartmak), **severo** (sert), **la generazione**, **andarsene di casa** (evden ayrılmak), **il suocero** (kayınpeder).
+crescere | büyümek, büyütmek | to grow (up)
+viziare | şımartmak | to spoil
+severo | sert, katı | strict
+la generazione | kuşak | generation
+il suocero | kayınpeder | father-in-law
+il cugino | kuzen | cousin
+educare | terbiye etmek, yetiştirmek | to bring up
+> Sono [cresciuto|crescere|crescito] in una famiglia numerosa. | Kalabalık bir ailede büyüdüm.
+> I nonni [viziano|vizio|viziate] sempre i nipoti. | Dedeler nineler torunları hep şımartır.
+> Mio padre era severo ma giusto. | Babam sertti ama adildi.
+> Me ne sono andato di casa a vent'anni. | Yirmi yaşında evden ayrıldım.
+> Ogni generazione ha le sue idee. | Her kuşağın kendi fikirleri var.
+## Dire di no
+! Kibarca reddetmek: **Ti ringrazio, ma** ..., **Mi piacerebbe, però** ..., **Preferirei di no** (etmemeyi tercih ederim), **Non me la sento** (kendimi hazır hissetmiyorum), **Passo** (ben almayayım).
+non me la sento | içimden gelmiyor, hazır değilim | I don't feel up to it
+preferirei di no | etmemeyi tercih ederim | I'd rather not
+la scusa | bahane; özür | excuse
+inventare | uydurmak, icat etmek | to make up
+il limite | sınır | limit
+porre | koymak, yöneltmek | to put, to pose
+sentirsi in colpa | suçlu hissetmek | to feel guilty
+> Non me la [sento|senti|sentire] di venire. | Gelmeye içim elvermiyor.
+> Ti ringrazio, ma [preferirei|preferissi|preferito] di no. | Teşekkür ederim ama istemem.
+> Non inventare scuse! | Bahane uydurma!
+> Ho imparato a porre dei limiti. | Sınır koymayı öğrendim.
+> Non devi sentirti in colpa. | Suçlu hissetmene gerek yok.
+## Fare complimenti
+! İltifat ve cevabı: **Ti trovo bene** (iyi görünüyorsun), **Hai buon gusto** (zevklisin), **Sei troppo gentile** (çok naziksin). Ev ziyaretinde: **Non dovevi disturbarti!** (zahmet etmişsin).
+ti trovo bene | iyi görünüyorsun | you look well
+non dovevi disturbarti | zahmet etmişsin | you shouldn't have
+l'ospite | misafir; ev sahibi | guest; host
+apprezzare | takdir etmek, beğenmek | to appreciate
+la stima | saygı, itibar | esteem
+lusingato | gururu okşanmış | flattered
+cordiale | içten, samimi | cordial
+> Ti [trovo|trovi|trovare] bene, sei in forma! | İyi görünüyorsun, formdasın!
+> Ma non [dovevi|devi di|dovresti di] disturbarti! | Zahmet etmişsin!
+> Apprezzo molto la tua sincerità. | Samimiyetini çok takdir ediyorum.
+> Gli ospiti arrivano alle otto. | Misafirler sekizde geliyor.
+> Ho molta stima di lui. | Ona büyük saygım var.
+## Nostalgia di casa
+! Derin duygular: **mi viene da piangere** (ağlayasım geliyor), **mi sento a cavallo tra due mondi** (iki dünya arasında), **col passare del tempo** (zamanla), **ne è valsa la pena** (değdi).
+mi viene da | ...-esim geliyor | I feel like (crying...)
+col passare del tempo | zamanla | as time goes by
+ne è valsa la pena | değdi | it was worth it
+sradicato | köksüz, yerinden kopmuş | uprooted
+il legame | bağ | bond
+adattarsi | uyum sağlamak | to adapt
+ripensarci | yeniden düşünmek | to think again
+> Quando sento quella canzone mi viene da [piangere|piango|pianto]. | O şarkıyı duyunca ağlayasım geliyor.
+> Ne è [valsa|valuta|valere] la pena. | Değdi.
+> Col passare del tempo ci si adatta. | Zamanla insan uyum sağlıyor.
+> Il legame con la mia terra è forte. | Memleketimle bağım güçlü.
+> Se ci ripenso, rifarei tutto. | Düşününce, hepsini yeniden yapardım.
+@ Akşam yemeğinde
+Suocera: Ti trovo bene, Defne! Mangia ancora un po'. | İyi görünüyorsun Defne! Biraz daha ye.
+Defne: Grazie, signora, è buonissimo, ma non ce la faccio più! | Teşekkürler hanımefendi, çok lezzetli ama artık yiyemeyeceğim!
+Suocera: Ma se non hai mangiato niente! | Hiçbir şey yemedin ki!
+Defne: Tre piatti! Mia madre fa lo stesso, mi sembra di essere a casa. | Üç tabak! Annem de aynısını yapar, evdeymişim gibi geliyor.
+Suocera: Ti manca? | Özlüyor musun?
+Defne: Sì, soprattutto durante le feste. Ma col passare del tempo ho trovato una seconda famiglia qui. | Evet, özellikle bayramlarda. Ama zamanla burada ikinci bir aile buldum.
+Suocera: Adesso mi fai piangere. Allora, il dolce? | Şimdi ağlatacaksın beni. Peki, tatlı?
+Defne: Preferirei di no... va bene, un pezzettino! | Almasam... peki, küçücük bir parça!
+? Defne kaç tabak yemiş? | Üç | Bir | İki
+? Defne en çok ne zaman özlüyor? | Bayramlarda | Akşamları | Kışın
+
+# 58 | B2 | Kültür | Edebiyat, müzik ve mizahtan konuşursun
+## La canzone
+! İtalyan şarkı sözünde şiirsel kısaltmalar: **amor**, **cuor**, **far**. **il ritornello** (nakarat), **il testo** (söz), **la strofa**, **il cantautore** (kendi şarkısını yazan). Dil için en iyi egzersiz: bir şarkıyı ezberle.
+il testo | söz, metin | lyrics, text
+il ritornello | nakarat | chorus
+il cantautore | söz yazarı şarkıcı | singer-songwriter
+il cuore | kalp | heart
+orecchiabile | akılda kalıcı | catchy
+l'anima | ruh | soul
+emozionare | duygulandırmak, heyecanlandırmak | to move, to thrill
+> Questo ritornello è molto [orecchiabile|orecchini|orecchio]. | Bu nakarat çok akılda kalıcı.
+> So il [testo|teste|test] a memoria. | Sözlerini ezbere biliyorum.
+> È una canzone che viene dal cuore. | Kalpten gelen bir şarkı.
+> De André era un grande cantautore. | De André büyük bir söz yazarı şarkıcıydı.
+> La musica dal vivo mi emoziona. | Canlı müzik beni heyecanlandırıyor.
+## Letteratura
+! Yazarlar: **Dante**, **Calvino**, **Elena Ferrante**, **Primo Levi**. Anlatmak: **narra di** (-i anlatır), **la voce narrante** (anlatıcı), **l'opera**, **il verso** (dize), **il capitolo**.
+il capitolo | bölüm (kitap) | chapter
+il verso | dize | verse, line
+la poesia | şiir | poetry, poem
+il narratore | anlatıcı | narrator
+il lettore | okur | reader
+ispirarsi a | -den esinlenmek | to be inspired by
+immergersi | dalmak, kendini kaptırmak | to immerse oneself
+> Il romanzo si [ispira|ispirare|aspira] a una storia vera. | Roman gerçek bir hikâyeden esinleniyor.
+> Ho letto il primo [capitolo|capitale|capello]. | İlk bölümü okudum.
+> Mi sono immerso nella lettura. | Kendimi okumaya kaptırdım.
+> Qual è il tuo verso preferito? | En sevdiğin dize hangisi?
+> Il narratore parla in prima persona. | Anlatıcı birinci tekil kişiyle konuşuyor.
+## Ridere in italiano
+! Mizah: **la barzelletta** (fıkra), **la battuta** (espri), **il doppio senso** (çift anlam), **fare lo spiritoso** (şaklabanlık yapmak), **non c'è niente da ridere** (gülünecek bir şey yok).
+la barzelletta | fıkra | joke
+la battuta | espri | quip
+spiritoso | esprili | witty
+il doppio senso | çift anlam | double meaning
+ridicolo | gülünç | ridiculous
+offensivo | kırıcı, saldırgan | offensive
+cogliere | yakalamak, anlamak; toplamak | to grasp, to pick
+> Ti racconto una [barzelletta|bolletta|bicicletta]. | Sana bir fıkra anlatayım.
+> Non ho [colto|coglie|cogliere] la battuta. | Espriyi anlamadım.
+> Era una battuta, non volevo essere offensivo. | Espriydi, kırıcı olmak istemedim.
+> Marco fa sempre lo spiritoso. | Marco hep şaklabanlık yapar.
+> C'è un doppio senso nella frase. | Cümlede çift anlam var.
+## Cinema e televisione
+! Açık görüş: **sottovalutato** (değeri bilinmemiş), **sopravvalutato** (abartılmış), **il capolavoro**, **la colonna sonora** (film müziği), **doppiato** (dublajlı), **la sceneggiatura** (senaryo).
+la colonna sonora | film müziği | soundtrack
+doppiato | dublajlı | dubbed
+la sceneggiatura | senaryo | screenplay
+sopravvalutato | abartılmış | overrated
+sottovalutato | değeri bilinmemiş | underrated
+girare un film | film çekmek | to shoot a film
+la pellicola | film (şeridi) | film
+> Secondo me è un film [sopravvalutato|sopravvaluto|sopra valutare]. | Bence abartılmış bir film.
+> Il film è stato [girato|giro|girare] a Matera. | Film Matera'da çekildi.
+> La colonna sonora è di Ennio Morricone. | Film müziği Ennio Morricone'nin.
+> Preferisco la versione originale, non doppiata. | Dublajsız, orijinal sürümü tercih ederim.
+> La sceneggiatura ha vinto un premio. | Senaryo ödül kazandı.
+## Arte di arrangiarsi
+! **L'arte di arrangiarsi** = iş bitiricilik, yokluktan çözüm üretme sanatı. **la bella figura** (iyi izlenim) ve **la brutta figura** (rezil olmak) İtalyan kültürünün anahtar kavramları.
+arrangiarsi | başının çaresine bakmak | to get by, to manage
+la bella figura | iyi izlenim | good impression
+la brutta figura | rezil olma, kötü izlenim | bad impression
+fare bella figura | iyi izlenim bırakmak | to make a good impression
+furbo | kurnaz, uyanık | cunning
+ingegnoso | yaratıcı, hünerli | ingenious
+la mentalità | zihniyet | mindset
+> Ho fatto una brutta [figura|figurina|faccia di]! | Rezil oldum!
+> Mi [arrangio|arranco|arrangiare] da solo, grazie. | Ben kendi başımın çaresine bakarım, sağ ol.
+> Si veste così per fare bella figura. | İyi izlenim bırakmak için böyle giyiniyor.
+> È un tipo furbo, sta' attento. | Kurnaz biri, dikkat et.
+> Che soluzione ingegnosa! | Ne yaratıcı bir çözüm!
+@ Kitap kulübü
+Ludovica: Allora, cosa vi è sembrato il romanzo? | Eee, romanı nasıl buldunuz?
+Tarık: Mi sono immerso subito. La protagonista sembra vera. | Hemen kaptırdım kendimi. Başkarakter gerçek gibi.
+Ludovica: Infatti si ispira a una storia vera. Nicola? | Nitekim gerçek bir hikâyeden esinlenmiş. Nicola?
+Nicola: Sarò sincero: l'ho trovato sopravvalutato. | Samimi olacağım: abartılmış buldum.
+Ludovica: Addirittura! E perché? | O kadar mı! Neden?
+Nicola: I primi capitoli sono lentissimi. Se non l'avessi letto per il gruppo, l'avrei lasciato. | İlk bölümler çok yavaş. Grup için okumasaydım bırakırdım.
+Tarık: Ma il finale ripaga, dai! | Ama sonu değiyor, hadi!
+Nicola: Il finale... non l'ho ancora letto. | Sonunu... daha okumadım.
+Ludovica: Nicola! Che brutta figura! | Nicola! Ne rezillik!
+? Nicola neyi itiraf ediyor? | Sonunu okumadığını | Kitabı kaybettiğini | Filmini izlediğini
+? Tarık'ın fikri ne? | Çok beğendi | Sıkıldı | Okumadı
+
+# 59 | B2 | Hızlı İtalyanca | Gerçek konuşmayı yakalarsın
+## Cosa si mangia nelle parole
+! Hızlı konuşmada: **questa → 'sta**, **che cosa → che / cosa**, **un po' → 'n po'**, **va bene → vabbè** (neyse, peki), **bene bene → be'** (şey, yani). Sen söyleme, ama tanı.
+vabbè | neyse, peki tamam | oh well
+be' | şey, yani | well
+mah | bilmem ki, hım | hmm
+tipo | mesela, gibi (konuşma dili) | like
+praticamente | yani, pratikte | basically
+macché | ne münasebet, yok canım | no way
+cavolo | vay be, hay aksi; lahana | damn (mild); cabbage
+> [Vabbè|Va bello|Bene va], ci vediamo domani. | Neyse, yarın görüşürüz.
+> Arrabbiato io? [Macché|Perché|Siccome]! | Ben mi kızgınım? Yok canım!
+> C'erano tipo cento persone. | Yüz kişi falan vardı.
+> Be', dipende. | Şey, duruma göre.
+> Ecco, è proprio questo il problema. | İşte, sorun tam da bu.
+## Verbi che fanno tutto
+! Az fiille çok iş: **buttare giù** (yıkmak; karalamak), **tirare fuori** (çıkarmak), **mettere su** (kurmak), **andare via**, **saltare fuori** (ortaya çıkmak), **tirare avanti** (idare etmek).
+tirare fuori | çıkarmak | to take out
+buttare giù | yıkmak; karalamak | to knock down; to jot down
+saltare fuori | ortaya çıkmak | to turn up
+mettere su | kurmak (iş, ev) | to set up
+tirare avanti | idare etmek, geçinmek | to get by
+dare retta | kulak asmak, söz dinlemek | to listen to
+darsi una mossa | kımıldamak, acele etmek | to get a move on
+> Alla fine le chiavi sono [saltate|saltato|salate] fuori. | Sonunda anahtarlar ortaya çıktı.
+> Hanno [messo|mettere|mosso] su un'azienda da soli. | Kendi başlarına şirket kurdular.
+> Dammi retta, lascia perdere. | Beni dinle, boş ver.
+> Come va? - Si tira avanti. | Nasıl gidiyor? - İdare ediyoruz.
+> Tira fuori il telefono. | Telefonu çıkar.
+## Gergo dei giovani
+! Gençlerin dili: **che figata** (çok süper), **che sfiga** (ne şanssızlık), **un casino** (bir dünya; karmaşa), **spaccare** (süper olmak), **sclerare** (kafayı yemek). Patronla kullanma!
+che figata | çok süper (argo) | how cool
+che sfiga | ne şanssızlık (argo) | what bad luck
+un casino | bir dünya; karmaşa (argo) | a lot; a mess
+spaccare | kırmak; süper olmak (argo) | to rock
+beccare | yakalamak, rastlamak (argo) | to catch, to run into
+la roba | eşya, şey | stuff
+il tipo | tip, adam | guy
+> Che [figata|fighetta di|figura] questo concerto! | Bu konser çok süper!
+> Ho un [casino|casina|casinò] di cose da fare. | Yapacak bir dünya işim var.
+> Ho beccato tuo fratello in centro. | Merkezde kardeşine rastladım.
+> Di chi è questa roba? | Bu eşyalar kimin?
+> Che sfiga, ha iniziato a piovere! | Ne şanssızlık, yağmur başladı!
+## Capire al telefono
+! Anlamadığında doğal kurtarma: **Non ti sento bene**, **Cade la linea** (hat kesiliyor), **Puoi ripetere l'ultima parte?**, **Come, scusa?**, **Fammi capire** (dur anlayayım).
+cade la linea | hat kesiliyor | the line is dropping
+fammi capire | dur anlayayım | let me understand
+come, scusa? | efendim, ne dedin? | sorry, what?
+in vivavoce | hoparlörde | on speaker
+il segnale | sinyal, işaret | signal
+riattaccare | (telefonu) kapatmak | to hang up
+l'interferenza | parazit, karışma | interference
+> [Fammi|Mi fa|Fai me] capire: vieni o non vieni? | Dur anlayayım: geliyor musun gelmiyor musun?
+> Non c'è [segnale|segnato|segreto] qui. | Burada sinyal yok.
+> Ti metto in vivavoce. | Seni hoparlöre alıyorum.
+> Ha riattaccato senza salutare. | Vedalaşmadan kapattı.
+> Aspetta, cade la linea. | Dur, hat kesiliyor.
+## Dibattito
+! Sözü alıp vermek: **Se posso aggiungere** (ekleyebilirsem), **Mi permetta di finire** (bitirmeme izin verin), **Su questo punto** (bu noktada), **Non è questo il punto** (mesele bu değil), **Mi spiego meglio** (daha iyi açıklayayım).
+se posso aggiungere | ekleyebilirsem | if I may add
+mi permetta di | izin verin ...-eyim | allow me to
+non è questo il punto | mesele bu değil | that's not the point
+mi spiego meglio | daha iyi açıklayayım | let me explain better
+contraddire | çelişmek, karşı çıkmak | to contradict
+pertinente | ilgili, yerinde | relevant
+la parola | söz, kelime | word, floor
+> Mi [permetta|permetto|permesso] di finire. | İzin verin bitireyim.
+> Non è questo il [punto|ponte|posto]. | Mesele bu değil.
+> Mi spiego meglio con un esempio. | Bir örnekle daha iyi açıklayayım.
+> Non vorrei contraddirla, ma i dati dicono altro. | Size karşı çıkmak istemem ama veriler başka söylüyor.
+> Lascio la parola al collega. | Sözü meslektaşıma bırakıyorum.
+@ Arkadaş grubu
+Edo: Raga, che figata ieri sera! | Gençler, dün akşam ne süperdi!
+Mira: Be', tranne quando Simo ha perso il telefono. | Şey, Simo'nun telefonunu kaybetmesi dışında.
+Simo: Che sfiga! Poi però è saltato fuori. | Ne şanssızlık! Ama sonra ortaya çıktı.
+Edo: Dov'era? | Neredeydi?
+Simo: In tasca a Edo. | Edo'nun cebinde.
+Edo: Macché! L'hai messo tu lì! | Yok canım! Oraya sen koydun!
+Mira: Vabbè, ragazzi. Stasera ci becchiamo? | Neyse gençler. Bu akşam buluşuyor muyuz?
+Simo: Io ho un casino di roba da fare, mi sa che passo. | Yapacak bir dünya işim var, galiba ben yokum.
+Mira: Dai, dammi retta: due ore e poi a casa. | Hadi, beni dinle: iki saat, sonra eve.
+? Telefon neredeydi? | Edo'nun cebinde | Evde | Barda
+? Simo neden gelmek istemiyor? | İşi çok | Yorgun | Kızgın
+
+# 60 | B2 | Son durak | Rotayı tamamlarsın
+## Ripasso: i passati
+! Dört geçmiş bir arada: **mangiavo** (yiyordum), **ho mangiato** (yedim), **avevo mangiato** (yemiştim), **mangiai** (yedim, kitap dili). Seç: sahne mi, olay mı, öncesi mi?
+la memoria | hafıza | memory
+la svolta | dönüm noktası | turning point
+ripercorrere | baştan gözden geçirmek | to retrace
+all'epoca | o zamanlar | back then
+la tappa | durak, aşama | stage
+segnare | işaretlemek, iz bırakmak | to mark
+crescere insieme | birlikte büyümek | to grow together
+> All'epoca [vivevo|ho vissuto|vissi stato] in una stanza piccolissima. | O zamanlar küçücük bir odada yaşıyordum.
+> Quando sono arrivato, loro [erano già usciti|uscivano già|sono già usciti]. | Vardığımda çoktan çıkmışlardı.
+> Quel viaggio ha segnato la mia vita. | O yolculuk hayatıma iz bıraktı.
+> È stata una svolta importante. | Önemli bir dönüm noktasıydı.
+> Ho una pessima memoria per i nomi. | İsim hafızam berbattır.
+## Ripasso: i se
+! Üç koşul: gerçek (Se **posso**, **vengo**), hayal (Se **potessi**, **verrei**), kaçmış (Se **avessi potuto**, **sarei venuto**). se'nin yanına asla condizionale koyma.
+la possibilità | olasılık, imkân | possibility
+reale | gerçek | real
+l'immaginazione | hayal gücü | imagination
+irreale | gerçek dışı | unreal
+avverarsi | gerçekleşmek (dilek) | to come true
+la sfida | meydan okuma, zorluk | challenge
+affrontare una sfida | bir zorlukla yüzleşmek | to take on a challenge
+> Se [potessi|potrei|posso stato] tornare indietro, rifarei tutto. | Geri dönebilsem hepsini yeniden yapardım.
+> Se avessi mollato, non [sarei|fossi|sarò] qui oggi. | Pes etseydim bugün burada olmazdım.
+> Se continui così, ce la farai. | Böyle devam edersen başarırsın.
+> Il mio sogno si è avverato. | Hayalim gerçekleşti.
+> Mi piacciono le sfide. | Zorlukları severim.
+## Ripasso: congiuntivo
+! Kısa liste: düşünce, istek, duygu, zorunluluk, **benché / affinché / prima che / purché**, **chiunque**, en üstünlük. Kesin bilgide ve **secondo me, anche se, mi sa che** ile normal fiil.
+la padronanza | hâkimiyet | mastery
+spontaneo | doğal, kendiliğinden | spontaneous
+l'eccezione | istisna | exception
+memorizzare | ezberlemek | to memorize
+esprimersi | kendini ifade etmek | to express oneself
+la sfumatura | nüans | nuance
+naturale | doğal | natural
+> Benché [sia|è|sarebbe] difficile, mi diverto. | Zor olsa da eğleniyorum.
+> Secondo me [hai|abbia|avessi] ragione. | Bence haklısın.
+> Voglio che tu sappia quanto sei importante. | Ne kadar önemli olduğunu bilmeni istiyorum.
+> Ogni regola ha un'eccezione. | Her kuralın bir istisnası vardır.
+> Ormai mi esprimo in modo naturale. | Artık kendimi doğal ifade ediyorum.
+## Continuare da soli
+! Bundan sonrası hayatın içi: İtalyanca altyazıyla dizi, haftada bir kitap bölümü, günde bir konuşma. **Chi la dura la vince** = sabreden kazanır. Uygulama eski kelimeleri hatırlatmaya devam eder.
+la costanza | istikrar, sebat | perseverance
+mantenersi in esercizio | formda kalmak, pratik yapmak | to keep in practice
+la conversazione | sohbet, konuşma | conversation
+madrelingua | ana dili konuşuru | native speaker
+chi la dura la vince | sabreden kazanır | perseverance pays off
+sfruttare | değerlendirmek; sömürmek | to make the most of
+lo scambio | değişim, takas | exchange
+> Chi la [dura|duro|durare] la vince. | Sabreden kazanır.
+> La [costanza|costante|sostanza] vale più del talento. | Sebat yetenekten değerlidir.
+> Cerco un madrelingua per uno scambio di conversazione. | Karşılıklı konuşma için ana dili İtalyanca olan birini arıyorum.
+> Sfrutta ogni occasione per parlare. | Konuşmak için her fırsatı değerlendir.
+> Bisogna mantenersi in esercizio. | Pratik yapmaya devam etmek lazım.
+## Ce l'hai fatta!
+! 360. güne geldin. Birinci günkü "Ciao, Marco!"dan buraya. Bugünkü cümleleri sesli söyle, sonra İtalyan bir arkadaşına kendi hikâyeni baştan anlat. **Complimenti!**
+complimenti | tebrikler, bravo | well done
+il percorso | yol, süreç | path, journey
+voltarsi indietro | dönüp geriye bakmak | to look back
+fiero | gururlu | proud
+il punto di partenza | başlangıç noktası | starting point
+il punto di arrivo | varış noktası | end point
+d'ora in poi | bundan sonra | from now on
+> [Ce l'hai fatta|Ci l'hai fatto|Ce lo hai fatta]! Sono fiero di te. | Başardın! Seninle gurur duyuyorum.
+> Se mi volto indietro, non [credo|crederei di|credessi] ai miei occhi. | Dönüp geriye bakınca gözlerime inanamıyorum.
+> Non è un punto di arrivo, bensì un punto di partenza. | Bu bir varış değil, başlangıç noktası.
+> D'ora in poi parlerò italiano senza paura. | Bundan sonra İtalyancayı korkmadan konuşacağım.
+> È stato un percorso lungo, ma ne è valsa la pena. | Uzun bir yoldu ama değdi.
+@ Bir yıl sonra, aynı bar
+Barista: Il solito cappuccino? | Her zamanki kapuçino mu?
+Can: Sì, grazie. Ti ricordi la prima volta che sono venuto? | Evet, teşekkürler. İlk geldiğim günü hatırlıyor musun?
+Barista: Certo! Avevi paura persino di chiedere il conto. | Tabii! Hesabı istemeye bile korkuyordun.
+Can: E avevo studiato la frase per mezz'ora prima di entrare. | Girmeden önce cümleyi yarım saat çalışmıştım.
+Barista: E adesso fai pure le battute! | Şimdi espri bile yapıyorsun!
+Can: Se non mi aveste corretto ogni mattina, non ce l'avrei mai fatta. | Her sabah beni düzeltmeseydiniz asla başaramazdım.
+Barista: Macché, è tutto merito tuo. Questo lo offro io. | Yok canım, hepsi senin başarın. Bu benden.
+Can: Non dovevi! Allora domani i cornetti li porto io. | Gerek yoktu! O zaman yarın kruvasanları ben getiriyorum.
+? Can ilk gün neden korkuyordu? | Konuşmaktan | Kahveden | Kalabalıktan
+? Kapuçinoyu kim ödüyor? | Barista | Can | Kimse

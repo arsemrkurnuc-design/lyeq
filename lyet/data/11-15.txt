@@ -1,0 +1,410 @@
+# 11 | A1 | Severim | Zevklerini ve hobilerini anlatırsın
+## Mi piace
+! "Kahveyi severim" = **Mi piace il caffè**, yani "kahve bana hoş gelir". Sevilen şey çoğulsa **piacciono**: Mi piacciono i gatti. Kişi değil, sevilen şey sayılır.
+mi piace | severim, hoşuma gider (tek) | I like
+mi piacciono | severim (çok) | I like
+ti piace | sever misin, hoşuna gider
+il cibo | yiyecek, yemek | food
+gli animali | hayvanlar | animals
+davvero | gerçekten | really
+per niente | hiç (de) | not at all
+> Mi [piace|piacciono|piaccio] il caffè. | Kahveyi severim.
+> Mi [piacciono|piace|piaci] gli animali. | Hayvanları severim.
+> Ti piace il cibo turco? | Türk yemeğini sever misin?
+> Non mi piace per niente. | Hiç hoşuma gitmiyor.
+> Questa musica mi piace davvero! | Bu müzik gerçekten hoşuma gidiyor!
+## Mi piace ballare
+! Eylemi sevdiğini söylerken fiil mastar kalır ve hep **piace** kullanılır: **Mi piace ballare** = dans etmeyi severim. İngilizcedeki "I like to dance" gibi.
+ballare | dans etmek | to dance
+cantare | şarkı söylemek | to sing
+viaggiare | seyahat etmek | to travel
+nuotare | yüzmek | to swim
+correre | koşmak | to run
+giocare a | oynamak (oyun, spor) | to play
+il calcio | futbol | football
+> Mi piace [viaggiare|viaggio|viaggia]. | Seyahat etmeyi severim.
+> Ti piace [correre|corri|corro] la mattina? | Sabahları koşmayı sever misin?
+> Gioco a calcio il giovedì. | Perşembeleri futbol oynarım.
+> Non mi piace cantare davanti alle persone. | İnsanların önünde şarkı söylemeyi sevmem.
+> Mio padre balla molto male. | Babam çok kötü dans eder.
+## Gli piace, le piace
+! "Ona" erkekse **gli**, kadınsa **le**: Gli piace il calcio (o erkek futbol sever). İsimle: **A Marco piace** il calcio, başta **a** şart.
+gli piace | (o erkek) sever | he likes
+le piace | (o kadın) sever | she likes
+ci piace | (biz) severiz | we like
+il gioco | oyun | game
+lo sport | spor | sport
+la canzone | şarkı | song
+preferito | en sevilen, favori | favorite
+> [A Marco|Marco|Di Marco] piace il calcio. | Marco futbolu sever.
+> Anna? [Le|Gli|La] piace la musica italiana. | Anna mı? İtalyan müziğini sever.
+> A noi non piace il pesce. | Biz balık sevmeyiz.
+> Qual è la tua canzone preferita? | En sevdiğin şarkı hangisi?
+> Il mio sport preferito è il nuoto. | En sevdiğim spor yüzme.
+## Anche a me, neanche a me
+! "Ben de": mi piace'ye karşılık **anche a me**, olumsuza karşılık **neanche a me**. Ters düşünüyorsan: **a me no** / **a me sì**.
+anche a me | ben de (severim) | me too
+neanche a me | ben de (sevmem) | me neither
+a me invece no | ama ben sevmem | but I don't
+invece | ise, aksine | instead
+il tempo libero | boş zaman | free time
+il gusto | zevk, tat | taste
+interessante | ilginç | interesting
+> Mi piace il mare. - [Anche a me|Anche io|Neanche a me]! | Denizi severim. - Ben de!
+> Non mi piace il vino. - [Neanche a me|Anche a me|A me no]. | Şarap sevmem. - Ben de.
+> A me piace il cinema, a lei invece no. | Ben sinemayı severim, o ise sevmez.
+> Cosa fai nel tempo libero? | Boş zamanında ne yaparsın?
+> È un libro interessante. | İlginç bir kitap.
+## Il gelato più buono
+! **più** = daha, **il più** = en. **buono** yiyecek için "lezzetli", **bello** görünüş için "güzel", **bravo** kişi için "becerikli". Türkçede üçüne de "güzel" diyebildiğimiz için karışır.
+più | daha, artı | more
+meno | daha az, eksi | less
+buono | iyi, lezzetli | good
+bravo | becerikli, başarılı | good at
+cattivo | kötü (tat, huy) | bad
+dolce | tatlı | sweet
+salato | tuzlu | salty
+> Questa pizza è molto [buona|bella|brava]! | Bu pizza çok lezzetli!
+> Marco è [bravo|buono|bello] in cucina. | Marco mutfakta çok iyi.
+> Il caffè qui è più buono. | Burada kahve daha güzel.
+> Preferisci il dolce o il salato? Il dolce! | Tatlı mı tuzlu mu? Tatlı!
+> Costa di meno al mercato. | Pazarda daha ucuz.
+@ Ortak zevkler
+Nico: Cosa fai nel tempo libero? | Boş zamanında ne yaparsın?
+Zeynep: Mi piace correre e ballare. E a te? | Koşmayı ve dans etmeyi severim. Ya sen?
+Nico: A me piace cucinare. Non mi piace ballare! | Ben yemek yapmayı severim. Dans etmeyi sevmem!
+Zeynep: Ti piacciono i dolci turchi? | Türk tatlılarını sever misin?
+Nico: Sì, davvero! Il mio preferito è il baklava. | Evet, gerçekten! En sevdiğim baklava.
+Zeynep: Anche a me piace! Lo facciamo insieme? | Ben de severim! Birlikte yapalım mı?
+Nico: Volentieri, domenica sono libero. | Seve seve, pazar müsaitim.
+? Nico ne yapmayı sevmez? | Dans etmeyi | Yemek yapmayı | Koşmayı
+? Pazar ne yapacaklar? | Baklava | Koşu | Dans
+
+# 12 | A1 | İsterim, yapabilirim, yapmalıyım | İzin ister, zorunluluk anlatırsın
+## Voglio
+! **Volere** (istemek): voglio, vuoi, vuole, vogliamo, volete, vogliono. Arkasındaki fiil mastar kalır: **Voglio dormire** = uyumak istiyorum. Siparişte vorrei kullanmayı unutma.
+volere | istemek | to want
+voglio | istiyorum
+vuoi | istiyorsun
+imparare | öğrenmek | to learn
+uscire | dışarı çıkmak | to go out
+restare | kalmak | to stay
+qualcosa | bir şey | something
+> [Voglio|Vuoi|Vuole] imparare l'italiano. | İtalyanca öğrenmek istiyorum.
+> Vuoi [uscire|esci|esco] stasera? | Bu akşam dışarı çıkmak ister misin?
+> Vogliono restare a casa. | Evde kalmak istiyorlar.
+> Vuoi mangiare qualcosa? | Bir şey yemek ister misin?
+> Lui non vuole parlare. | O konuşmak istemiyor.
+## Posso?
+! **Potere** (-ebilmek): posso, puoi, può, possiamo, potete, possono. İzin ve rica: **Posso entrare?** Girebilir miyim? **Puoi aiutarmi?** Bana yardım edebilir misin?
+potere | -ebilmek | can, may
+puoi | -ebilirsin
+può | -ebilir
+entrare | girmek | to enter
+aiutare | yardım etmek | to help
+chiedere | sormak, istemek | to ask
+permesso | müsaade (ile), izin | may I come in
+> [Posso|Puoi|Può] entrare? | Girebilir miyim?
+> [Può|Posso|Possono] ripetere, per favore? | Tekrar edebilir misiniz lütfen?
+> Non possiamo venire domani. | Yarın gelemeyiz.
+> Puoi aiutare tuo fratello? | Kardeşine yardım edebilir misin?
+> Posso chiedere una cosa? | Bir şey sorabilir miyim?
+## Devo
+! **Dovere** (-mek zorunda olmak): devo, devi, deve, dobbiamo, dovete, devono. **Non devi** hem "yapmamalısın" hem "mecbur değilsin" olabilir, bağlam belirler.
+dovere | -meli, -mek zorunda | must
+devo | -meliyim
+devi | -melisin
+aspettare | beklemek | to wait
+pulire | temizlemek | to clean
+subito | hemen | immediately
+necessario | gerekli | necessary
+> [Devo|Deve|Devi] lavorare anche sabato. | Cumartesi de çalışmam lazım.
+> [Dobbiamo|Dovete|Devono] aspettare il treno. | Treni beklememiz lazım.
+> Devi studiare di più! | Daha çok çalışmalısın!
+> Devo andare subito. | Hemen gitmem lazım.
+> Chi deve pulire il bagno? | Banyoyu kim temizleyecek?
+## So nuotare
+! "-ebilmek" ikiye ayrılır: **so** nuotare = yüzmeyi bilirim (beceri), **posso** nuotare = yüzebilirim (izin, imkân). Sapere: so, sai, sa, sappiamo, sapete, sanno.
+sapere | bilmek | to know
+so | biliyorum
+sai | biliyorsun
+conoscere | tanımak, bilmek | to know (people)
+guidare | araba kullanmak | to drive
+la lingua | dil | language
+forse | belki | maybe
+> Non [so|posso|conosco] guidare. | Araba kullanmayı bilmiyorum.
+> [Conosco|So|Posso] Marco da due anni. | Marco'yu iki yıldır tanıyorum.
+> Sai dov'è Anna? - No, non lo so. | Anna nerede biliyor musun? - Hayır, bilmiyorum.
+> Quante lingue sai parlare? | Kaç dil konuşabiliyorsun?
+> Forse viene anche lui. | Belki o da gelir.
+## Mi dispiace
+! **Mi dispiace** = üzgünüm (gerçek üzüntü). **Scusa / Scusi** = pardon (dikkat çekme, küçük özür). Reddederken: Mi dispiace, non posso.
+mi dispiace | üzgünüm | I'm sorry
+scusi | affedersiniz | excuse me
+il problema | sorun | problem
+non fa niente | önemli değil | never mind
+certo | tabii, elbette | sure
+impossibile | imkânsız | impossible
+possibile | mümkün | possible
+> [Mi dispiace|Mi piace|Permesso], non posso venire. | Üzgünüm, gelemiyorum.
+> [Il|La|Lo] problema è un altro. | Sorun başka.
+> Puoi aspettare? - Certo! | Bekler misin? - Tabii!
+> Non fa niente, non è un problema. | Önemli değil, sorun değil.
+> È possibile pagare domani? | Yarın ödemek mümkün mü?
+@ Taşınma günü
+Mert: Giulia, puoi aiutare me e Can sabato? | Giulia, cumartesi bana ve Can'a yardım edebilir misin?
+Giulia: Cosa dovete fare? | Ne yapmanız gerekiyor?
+Mert: Dobbiamo portare un letto e un tavolo nella casa nuova. | Yeni eve bir yatak ve bir masa taşımamız gerekiyor.
+Giulia: Mi dispiace, sabato non posso. Devo lavorare. | Üzgünüm, cumartesi olmaz. Çalışmam lazım.
+Mert: Non fa niente. Sai guidare? | Önemli değil. Araba kullanmayı biliyor musun?
+Giulia: Sì, certo. Domenica posso venire con la macchina! | Evet, tabii. Pazar arabayla gelebilirim!
+Mert: Grazie! Poi offro io la pizza. | Teşekkürler! Sonra pizzalar benden.
+? Giulia cumartesi neden gelemiyor? | Çalışıyor | Hasta | Arabası yok
+? Ne taşıyorlar? | Yatak ve masa | Araba | Sandalye ve çanta
+
+# 13 | A1 | Günüm | Sabahtan akşama gününü anlatırsın
+## Mi alzo
+! Kendi üzerinde yaptığın işlerde küçük bir kelime eklenir: **mi** alzo (kalkarım), **ti** alzi, **si** alza. Türkçedeki "yıka-n-mak" gibi. Mastarı **-si** ile biter: alzarsi.
+alzarsi | kalkmak | to get up
+svegliarsi | uyanmak | to wake up
+lavarsi | yıkanmak | to wash
+mi alzo | kalkıyorum
+si alza | (o) kalkıyor
+i denti | dişler | teeth
+la faccia | yüz | face
+> [Mi|Ti|Si] alzo alle sette. | Yedide kalkarım.
+> A che ora [ti|mi|si] svegli? | Kaçta uyanırsın?
+> Marco si lava i denti. | Marco dişlerini fırçalıyor.
+> La domenica mi sveglio tardi. | Pazarları geç uyanırım.
+> Mi lavo la faccia con l'acqua fredda. | Yüzümü soğuk suyla yıkarım.
+## Ci vestiamo
+! Çoğulda: **ci** alziamo, **vi** alzate, **si** alzano. Vücut parçası veya kıyafette "benim" demeye gerek yok: mi metto **la** giacca = ceketimi giyerim.
+vestirsi | giyinmek | to get dressed
+mettersi | giymek, takmak | to put on
+prepararsi | hazırlanmak | to get ready
+la giacca | ceket | jacket
+i vestiti | giysiler | clothes
+la doccia | duş | shower
+veloce | hızlı | fast
+> Noi [ci|vi|si] prepariamo insieme. | Birlikte hazırlanıyoruz.
+> I bambini [si|ci|vi] vestono da soli. | Çocuklar kendi başlarına giyiniyor.
+> Mi metto la giacca, fa freddo. | Ceketimi giyiyorum, hava soğuk.
+> Prima faccio la doccia, poi mi vesto. | Önce duş alırım, sonra giyinirim.
+> Sei sempre molto veloce! | Hep çok hızlısın!
+## Mi sento bene
+! Duygular da böyle: **mi sento** stanco (kendimi yorgun hissediyorum), **mi annoio** (sıkılıyorum), **ci divertiamo** (eğleniyoruz).
+sentirsi | (kendini) hissetmek | to feel
+annoiarsi | sıkılmak | to get bored
+divertirsi | eğlenmek | to have fun
+arrabbiarsi | sinirlenmek | to get angry
+felice | mutlu | happy
+triste | üzgün | sad
+quando | ne zaman, -ince | when
+> Oggi non [mi|ti|ci] sento bene. | Bugün kendimi iyi hissetmiyorum.
+> [Si|Mi|Vi] annoia a scuola. | Okulda sıkılıyor.
+> Alla festa ci divertiamo sempre. | Partide hep eğleniriz.
+> Perché sei triste? | Neden üzgünsün?
+> Mia madre si arrabbia quando torno tardi. | Geç dönünce annem kızar.
+## Devo alzarmi
+! Mastarla birlikte olunca küçük kelime sona yapışır: devo alzar**mi** ya da başa gelir: **mi** devo alzare. İkisi de doğru.
+addormentarsi | uyuyakalmak, uykuya dalmak | to fall asleep
+riposarsi | dinlenmek | to rest
+tardi | geç | late
+la notte | gece | night
+la sveglia | alarm, çalar saat | alarm clock
+finalmente | sonunda, nihayet | finally
+di solito | genelde | usually
+> Domani devo [alzarmi|alzarsi|mi alzo] presto. | Yarın erken kalkmam lazım.
+> Voglio [riposarmi|riposarsi|mi riposo] un po'. | Biraz dinlenmek istiyorum.
+> Di solito mi addormento tardi. | Genelde geç uykuya dalarım.
+> Non sento la sveglia la mattina! | Sabahları alarmı duymuyorum!
+> Finalmente è venerdì. | Nihayet cuma.
+## Dalla mattina alla sera
+! Gününü sırayla anlat: **prima** (önce), **poi** (sonra), **dopo** (-den sonra), **alla fine** (en sonunda). Hepsi sıradan bir günü hikâyeye çevirir.
+alla fine | en sonunda | in the end
+il pomeriggio | öğleden sonra | afternoon
+mentre | -iken | while
+l'autobus | otobüs | bus
+la riunione | toplantı | meeting
+pronto | hazır; alo | ready; hello
+circa | yaklaşık | about
+> [Mentre|Dopo|Poi] faccio colazione ascolto la radio. | Kahvaltı ederken radyo dinlerim.
+> Il pomeriggio ho una riunione. | Öğleden sonra toplantım var.
+> Prendo l'autobus alle otto circa. | Yaklaşık sekizde otobüse binerim.
+> Alla fine sono stanco ma felice. | Sonunda yorgun ama mutluyum.
+> Sei pronta? Andiamo! | Hazır mısın? Gidelim!
+@ Erkenci
+Paolo: A che ora ti alzi la mattina? | Sabah kaçta kalkıyorsun?
+Derya: Alle sei. Faccio la doccia e mi vesto in dieci minuti. | Altıda. On dakikada duş alıp giyiniyorum.
+Paolo: Alle sei? Io mi addormento alle due! | Altıda mı? Ben ikide uyuyorum!
+Derya: E non ti senti stanco? | Kendini yorgun hissetmiyor musun?
+Paolo: Sempre! Ma la notte mi diverto con i giochi. | Hep! Ama geceleri oyunlarla eğleniyorum.
+Derya: Devi riposarti. Domani hai la riunione! | Dinlenmen lazım. Yarın toplantın var!
+Paolo: Hai ragione. Dov'è la sveglia? | Haklısın. Çalar saat nerede?
+? Derya kaçta kalkıyor? | Altıda | İkide | Onda
+? Paolo geceleri ne yapıyor? | Oyun oynuyor | Çalışıyor | Dinleniyor
+
+# 14 | A1 | Dün ne yaptın? | Geçmişi anlatmaya başlarsın
+## Ho mangiato
+! Geçmiş zaman iki parça: **avere + -ato/-uto/-ito**. ho mangi**ato**, İngilizcedeki "I have eaten" gibi ama düz "yedim" demektir. -are → ato, -ere → uto, -ire → ito.
+ho mangiato | yedim | I ate
+ho lavorato | çalıştım | I worked
+ho dormito | uyudum | I slept
+ho venduto | sattım | I sold
+ieri sera | dün akşam | last night
+la settimana scorsa | geçen hafta | last week
+già | zaten, çoktan, -di bile | already
+> Ieri ho [mangiato|mangiare|mangiata] una pizza. | Dün pizza yedim.
+> [Hai|Sei|Ho] dormito bene? | İyi uyudun mu?
+> Ieri sera abbiamo guardato un film. | Dün akşam film izledik.
+> Ho già finito il lavoro. | İşi çoktan bitirdim.
+> Marco ha venduto la macchina la settimana scorsa. | Marco geçen hafta arabayı sattı.
+## Sono andato
+! Gitme, gelme, değişme fiilleri **essere** ile yapılır: **sono** andato. O zaman son harf kişiye uyar: Anna è andat**a**, noi siamo andat**i**.
+sono andato | gittim (erkek) | I went
+sono andata | gittim (kadın) | I went
+è arrivato | vardı, geldi (erkek) | he arrived
+è tornata | döndü (kadın) | she returned
+il viaggio | yolculuk, seyahat | trip
+il mese | ay | month
+scorso | geçen | last
+> Anna è [andata|andato|andate] a Roma. | Anna Roma'ya gitti.
+> Ieri [sono|ho|ha] andato al cinema. | Dün sinemaya gittim.
+> Siamo tornati a mezzanotte. | Gece yarısı döndük.
+> Il treno è arrivato in ritardo. | Tren geç geldi.
+> Il mese scorso sono andata in Turchia. | Geçen ay Türkiye'ye gittim.
+## Ho fatto, ho visto
+! En sık kullanılan fiiller düzensizdir, ezberlenir: fare → **fatto**, vedere → **visto**, prendere → **preso**, scrivere → **scritto**, leggere → **letto**, dire → **detto**.
+ho fatto | yaptım | I did
+ho visto | gördüm | I saw
+ho preso | aldım | I took
+ho scritto | yazdım | I wrote
+ho letto | okudum | I read
+ho detto | dedim, söyledim | I said
+la lettera | mektup, harf | letter
+> Che cosa hai [fatto|fare|faciuto] ieri? | Dün ne yaptın?
+> Ho [visto|veduta|vede] Marco in centro. | Marco'yu merkezde gördüm.
+> Ha preso l'autobus. | Otobüse bindi.
+> Cosa hai detto? | Ne dedin?
+> Abbiamo letto lo stesso libro. | Aynı kitabı okuduk.
+## Sono stato, sono nato
+! essere'nin ve stare'nin geçmişi aynı: **stato**. **Sono stato a Roma** = Roma'da bulundum. Doğum da essere ile: **Sono nato nel 2001**.
+sono stato | oldum, bulundum (erkek) | I have been
+sono nato | doğdum (erkek) | I was born
+sono uscito | dışarı çıktım (erkek) | I went out
+è successo | oldu, gerçekleşti | it happened
+la vacanza | tatil | holiday
+fa | önce (zaman) | ago
+la volta | kere, sefer | time
+> Dove sei [nato|nata di|nascere]? - Sono nato a Izmir. | Nerede doğdun? - İzmir'de doğdum.
+> Sono stato in Italia due anni [fa|prima di|scorso]. | İki yıl önce İtalya'daydım.
+> Che cosa è successo? | Ne oldu?
+> Sei mai stata a Venezia? | Hiç Venedik'te bulundun mu?
+> Ieri non siamo usciti. | Dün dışarı çıkmadık.
+## Mi sono alzato
+! Kendi üzerinde yapılan fiiller geçmişte hep **essere** alır: **mi sono** alzato, Anna **si è** svegliata, **ci siamo** divertiti.
+mi sono svegliato | uyandım (erkek)
+ci siamo divertiti | eğlendik
+si è arrabbiata | sinirlendi (kadın)
+niente | hiçbir şey | nothing
+nessuno | hiç kimse | nobody
+ancora | hâlâ, henüz, daha | still, yet
+perdere | kaybetmek, kaçırmak | to lose
+> Oggi mi [sono|ho|è] svegliato tardi. | Bugün geç uyandım.
+> Alla festa ci [siamo|abbiamo|sono] divertiti molto. | Partide çok eğlendik.
+> Non ho fatto niente ieri. | Dün hiçbir şey yapmadım.
+> Ho perso il treno! | Treni kaçırdım!
+> Non è ancora arrivato nessuno. | Henüz kimse gelmedi.
+@ Pazartesi sohbeti
+Chiara: Com'è andato il fine settimana? | Hafta sonu nasıl geçti?
+Burak: Bene! Sabato siamo andati al mare. | İyi! Cumartesi denize gittik.
+Chiara: Che bello! Avete nuotato? | Ne güzel! Yüzdünüz mü?
+Burak: No, abbiamo mangiato il pesce e abbiamo dormito! E tu? | Hayır, balık yedik ve uyuduk! Ya sen?
+Chiara: Io ho lavorato. Ieri però ho visto un bel film. | Ben çalıştım. Ama dün güzel bir film izledim.
+Burak: Ti sei divertita? | Eğlendin mi?
+Chiara: Sì, ma ho perso l'ultimo autobus e sono tornata a piedi! | Evet, ama son otobüsü kaçırdım ve yürüyerek döndüm!
+? Burak denizde ne yapmadı? | Yüzmedi | Yemedi | Uyumadı
+? Chiara eve nasıl döndü? | Yürüyerek | Otobüsle | Arabayla
+
+# 15 | A1 | A1 bitiyor | Temel ihtiyaçların için konuşursun
+## Che tempo fa?
+! Hava için **fare**: **fa caldo** (sıcak), **fa freddo** (soğuk). Yağmur ve kar kendi fiiliyle: **piove**, **nevica**. Özne yok, Türkçedeki "yağıyor" gibi.
+che tempo fa | hava nasıl | what's the weather like
+fa caldo | hava sıcak | it's hot
+fa freddo | hava soğuk | it's cold
+piove | yağmur yağıyor | it's raining
+il sole | güneş | sun
+il vento | rüzgâr | wind
+l'ombrello | şemsiye | umbrella
+> Oggi [fa|è|ha] molto caldo. | Bugün hava çok sıcak.
+> [Piove|Piovono|Piovere], prendi l'ombrello. | Yağmur yağıyor, şemsiyeni al.
+> C'è il sole ma fa freddo. | Güneş var ama hava soğuk.
+> Ieri c'era molto vento. | Dün çok rüzgâr vardı.
+> Che tempo fa a Istanbul? | İstanbul'da hava nasıl?
+## Le stagioni e i mesi
+! Mevsimle **in** veya **d'**: in primavera, d'estate. Ayla **a**: a gennaio. Tarih: **il 5 maggio**, ayın biri için **il primo** maggio.
+la primavera | ilkbahar | spring
+l'estate | yaz | summer
+l'autunno | sonbahar | autumn
+l'inverno | kış | winter
+gennaio, febbraio, marzo | ocak, şubat, mart
+aprile, maggio, giugno | nisan, mayıs, haziran
+il compleanno | doğum günü | birthday
+> [D'estate|All'estate|Da estate] andiamo al mare. | Yazın denize gideriz.
+> Il mio compleanno è [a|il|al] maggio. | Doğum günüm mayısta.
+> Quando è il tuo compleanno? - Il primo aprile. | Doğum günün ne zaman? - Bir nisan.
+> In inverno nevica in montagna. | Kışın dağda kar yağar.
+> Mi piace l'autunno perché non fa caldo. | Sonbaharı severim çünkü sıcak olmaz.
+## Da luglio a dicembre
+! **da ... a ...** = -den -e kadar: da luglio **a** settembre. **per** süre: per tre mesi = üç ay boyunca. **tra / fra** = içinde, sonra: tra due giorni = iki gün sonra.
+luglio, agosto | temmuz, ağustos
+settembre, ottobre | eylül, ekim
+novembre, dicembre | kasım, aralık
+tra | arasında; (zaman) sonra | between, in
+per | için; boyunca | for
+prossimo | gelecek, sıradaki | next
+la data | tarih | date
+> Parto [tra|fa|da] due giorni. | İki gün sonra yola çıkıyorum.
+> Ho abitato a Torino [per|tra|da] tre mesi. | Torino'da üç ay oturdum.
+> Il negozio è chiuso da luglio a settembre. | Dükkân temmuzdan eylüle kadar kapalı.
+> La settimana prossima ho un esame. | Gelecek hafta sınavım var.
+> Che data è oggi? - È il due novembre. | Bugün ayın kaçı? - İki kasım.
+## Aiuto!
+! Zor anlar için: **Aiuto!** (imdat), **Ho bisogno di** (ihtiyacım var), **Può parlare più piano?** (daha yavaş konuşur musunuz). Acil numara **112**.
+aiuto | imdat, yardım | help
+ho bisogno di | -e ihtiyacım var | I need
+più piano | daha yavaş | more slowly
+ripetere | tekrar etmek | to repeat
+l'ospedale | hastane | hospital
+la polizia | polis | police
+il documento | belge, kimlik | document
+> Ho bisogno [di|a|per] aiuto. | Yardıma ihtiyacım var.
+> Può parlare più [piano|lento di|poco], per favore? | Daha yavaş konuşabilir misiniz lütfen?
+> Ho perso i documenti. | Kimliklerimi kaybettim.
+> Dov'è l'ospedale più vicino? | En yakın hastane nerede?
+> Devo chiamare la polizia. | Polisi aramam lazım.
+## Mi presento
+! Artık kendini baştan sona tanıtabilirsin: ad, nereli, iş, aile, zevk, geçmiş. Aşağıdaki cümleleri kendine göre değiştirip yüksek sesle söyle.
+presentarsi | kendini tanıtmak | to introduce oneself
+vivere | yaşamak | to live
+il motivo | sebep | reason
+l'esperienza | deneyim | experience
+difficile | zor | difficult
+facile | kolay | easy
+sperare | ummak | to hope
+> [Mi|Si|Ti] presento: sono Emre e vivo a Bologna. | Kendimi tanıtayım: Ben Emre, Bologna'da yaşıyorum.
+> Sono arrivato in Italia un anno [fa|prossimo|tra]. | İtalya'ya bir yıl önce geldim.
+> L'italiano non è difficile, mi piace molto. | İtalyanca zor değil, çok seviyorum.
+> Nel tempo libero vado in palestra e cucino. | Boş zamanımda spor salonuna gider, yemek yaparım.
+> Spero di parlare bene tra un anno. | Bir yıl sonra iyi konuşmayı umuyorum.
+@ İş görüşmesi, kısa
+Direttrice: Buongiorno, si presenti. | Günaydın, kendinizi tanıtın.
+Emre: Buongiorno, mi chiamo Emre Kaya. Ho ventiquattro anni. | Günaydın, adım Emre Kaya. Yirmi dört yaşındayım.
+Direttrice: Da quanto tempo vive in Italia? | Ne zamandır İtalya'da yaşıyorsunuz?
+Emre: Sono arrivato un anno fa. | Bir yıl önce geldim.
+Direttrice: Ha esperienza? | Deneyiminiz var mı?
+Emre: Sì, ho lavorato in un ristorante per due anni. | Evet, bir restoranda iki yıl çalıştım.
+Direttrice: Può lavorare il fine settimana? | Hafta sonu çalışabilir misiniz?
+Emre: Certo. Quando posso iniziare? | Tabii. Ne zaman başlayabilirim?
+? Emre ne kadar çalışmış? | İki yıl | Bir yıl | Üç ay
+? Hafta sonu çalışabilir mi? | Evet | Hayır | Sadece pazar
