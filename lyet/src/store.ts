@@ -82,7 +82,7 @@ export const drop = () => put(null);
 export const startFrom = (u: number, level: number | null = settings.value.level) => { setSettings({ from: u, level }); drop() };
 
 // —— Yedek ——
-export const exportData = () => JSON.stringify({ app: 'lyet', v: 1, at: Date.now(), cards: [...cards.value.values()], days: [...days.value.values()], done: [...done.value.values()], settings: settings.value });
+export const exportData = (me?: unknown) => JSON.stringify({ app: 'lyet', v: 1, me, at: Date.now(), cards: [...cards.value.values()], days: [...days.value.values()], done: [...done.value.values()], settings: settings.value });
 const isN = (x: unknown) => typeof x === 'number' && Number.isFinite(x);
 export async function importData(text: string) {
   let d: any; try { d = JSON.parse(text) } catch { throw new Error('Bu dosya okunamadı.') }
@@ -93,6 +93,6 @@ export async function importData(text: string) {
   for (const c of cs) if ((mc.get(c.id)?.at ?? 0) <= c.at) mc.set(c.id, c); for (const x of ds) if ((md.get(x.d)?.pts ?? -1) <= x.pts) md.set(x.d, x); for (const x of fs) if (!mf.has(x.id)) mf.set(x.id, x);
   for (const [k, v] of mc) await db.put('cards', k, v); for (const [k, v] of md) await db.put('days', k, v); for (const [k, v] of mf) await db.put('done', k, v);
   batch(() => { cards.value = mc; days.value = md; done.value = mf; if (isN(d.settings?.from) && (settings.value.from ?? 1) < d.settings.from) setSettings({ from: d.settings.from, level: d.settings.level ?? null }); else if (settings.value.from === null) setSettings({ from: 1 }) });
-  return fs.length;
+  return { days: fs.length, me: d.me };
 }
 export async function wipe() { await Promise.all(['cards', 'days', 'done'].map(s => db.clear(s))); batch(() => { cards.value = new Map(); days.value = new Map(); done.value = new Map(); drop(); setSettings({ from: null, level: null }) }) }
