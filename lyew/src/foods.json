@@ -126,6 +126,7 @@
 {"id":"iskender-kebab","n":"İskender kebab","tr":"iskender kebap","it":"iskender kebab con yogurt e burro","c":"Meat & fish","v":[179,12.2,13.8,8.2],"g":400,"e":1},
 {"id":"doner-plate","n":"Döner plate","tr":"porsiyon döner et döner","it":"piatto kebab döner","c":"Meat & fish","v":[153,15.7,9.9,5.1],"g":280,"e":1},
 {"id":"beyti-kebab","n":"Beyti kebab","tr":"beyti kebap","it":"beyti kebab","c":"Meat & fish","v":[217,13.6,12.6,12.2],"g":330,"e":1},
+{"id":"cag-kebab","n":"Cağ kebab","tr":"cağ kebabı oltu","it":"cağ kebab spiedini di agnello","c":"Meat & fish","v":[283,24.8,0,19.7],"g":100,"u":"piece","q":2,"e":1},
 {"id":"lamb-shish","n":"Lamb shish","tr":"kuzu şiş et şiş","it":"spiedini di agnello shish kebab","c":"Meat & fish","v":[204,25.6,0.5,10.4],"g":160,"e":1},
 {"id":"lamb-chops","n":"Lamb chops","tr":"kuzu pirzola","it":"costolette d'agnello scottadito","c":"Meat & fish","v":[316,25.2,0,23.1],"g":55,"u":"piece","q":4},
 {"id":"roast-lamb","n":"Roast lamb","tr":"kuzu tandır fırın kuzu","it":"agnello arrosto al forno","c":"Meat & fish","v":[225,26.4,0,12.5],"g":180},

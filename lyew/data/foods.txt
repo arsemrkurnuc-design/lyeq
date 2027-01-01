@@ -129,6 +129,7 @@ Adana kebab | adana urfa kebap | adana kebab spiedino di carne macinata piccante
 İskender kebab | iskender kebap | iskender kebab con yogurt e burro | 400 | lamb 75 lambfat 60 pita 85 yogurt 90 sauce 55 butter 20 tomato 15 | iskender kebab with yogurt and tomato sauce
 Döner plate | porsiyon döner et döner | piatto kebab döner | 280 | lamb 80 lambfat 70 rice 90 tomato 25 onion 15 | doner kebab meat on a plate
 Beyti kebab | beyti kebap | beyti kebab | 330 | lambmince 140 pita 65 yogurt 70 sauce 40 butter 10 kasar 5 | beyti kebab
+Cağ kebab | cağ kebabı oltu | cağ kebab spiedini di agnello | piece 100x2 | lambmince 100 | cag kebab, horizontal doner lamb slices on a metal skewer
 Lamb shish | kuzu şiş et şiş | spiedini di agnello shish kebab | 160 | lamb 145 oil 7 onion 8 | lamb shish kebab
 Lamb chops | kuzu pirzola | costolette d'agnello scottadito | piece 55x4 | =lchop | lamb chops
 Roast lamb | kuzu tandır fırın kuzu | agnello arrosto al forno | 180 | =lambfat | roast lamb
